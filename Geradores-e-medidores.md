@@ -20,6 +20,8 @@ Os medidores ajudam a acompanhar nível, canais e espectro. Observe a mudança a
 
 **CLIP**, sobrecarga ou nível elevado indicam que vale reduzir o sinal da etapa anterior. A posição de um ponteiro e o brilho de um visor não devem ser tratados como volume acústico real.
 
+Os ponteiros têm inércia: sobem suavemente com o sinal e retornam mais devagar quando o nível cai. Por isso, uma agulha pode levar um breve intervalo para repousar após pausar a fonte. Com movimento reduzido ativado no sistema ou navegador, a indicação acompanha o nível sem essa transição visual.
+
 ## Espectro e correlação
 
 O espectro mostra a distribuição do conteúdo por frequência. Uma região com pouca energia pode estar ausente na fonte; não significa necessariamente falha na caixa.

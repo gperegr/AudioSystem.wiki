@@ -8,6 +8,25 @@ O **Modo contemplação** reduz os elementos da interface para observar a montag
 
 A opção **Exibir Visão do Sistema** controla a presença desse painel. Quando visível, clique no título para expandir ou recolher. A preferência acompanha o projeto.
 
+## Móveis e bancadas
+
+Na categoria **Móveis**, adicione um rack, nicho ou a **Mesa de Áudio**. Aproxime a base de um equipamento de uma prateleira ou tampo para encaixá-lo. Os aparelhos compatíveis acionam os pezinhos automaticamente quando apoiados e os recolhem ao perder o apoio. O encaixe ocorre sem animação de descida.
+
+Para personalizar a bancada:
+
+1. Selecione a **Mesa de Áudio** e abra **Ambiente da bancada** no painel lateral.
+2. Em **Superfície**, escolha **Madeira**, **Feltro** ou **Estúdio**. O controle **Material** continua disponível para a estrutura do móvel.
+3. Marque ou desmarque **Fundo discreto**.
+4. Ative separadamente **Discos**, **Capas**, **CDs** e **Luminária**; é possível combinar os objetos ou deixar a bancada sem decoração.
+
+A decoração acompanha o móvel e não captura os cliques ou arrastes destinados aos equipamentos. As escolhas da bancada são incluídas no salvamento automático e na exportação do projeto. **RESTAURAR CONFIGURAÇÕES** retorna à superfície de madeira, com fundo discreto e sem objetos decorativos.
+
+## Movimentos dos aparelhos
+
+Os movimentos ficam concentrados nos componentes dos aparelhos: ponteiros com inércia, rolos de fita em reprodução e prato do toca-discos com partida e parada graduais. A interface inteira não pulsa com a música.
+
+A preferência de **movimento reduzido** do sistema ou navegador é respeitada: a rotação decorativa é suspensa e os ponteiros continuam indicando o nível, sem a transição de inércia.
+
 ## Som e ambiente
 
 O controle dos sons da interface ajusta os efeitos de interação. Para alterar a música, use os volumes e ganhos dos equipamentos.

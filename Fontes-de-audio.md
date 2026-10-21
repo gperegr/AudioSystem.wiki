@@ -28,6 +28,12 @@ Se houver um arquivo carregado, o painel mostra seu nome. Use **REMOVER ARQUIVO*
 
 PHONO em LINE tende a produzir áudio fraco e tonalidade inadequada. LINE em PHONO pode sobrecarregar a entrada. Um adaptador de plugue não corrige essa diferença.
 
+## Movimento do prato e dos rolos
+
+O prato do toca-discos acelera ao iniciar e desacelera gradualmente ao parar. Esse breve movimento após a parada é visual; não significa que a fonte continua reproduzindo áudio.
+
+No tape deck, os rolos giram durante a reprodução e acompanham o avanço da fita. A preferência de movimento reduzido do sistema ou navegador suspende a rotação decorativa.
+
 ## Bluetooth e rádio
 
 O pareamento Bluetooth ocorre entre os equipamentos virtuais compatíveis. Não é o pareamento do computador com um dispositivo físico. A sintonia FM faz parte da experiência simulada; não pressupõe a recepção de emissoras reais pelo computador.
