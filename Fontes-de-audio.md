@@ -30,9 +30,11 @@ PHONO em LINE tende a produzir áudio fraco e tonalidade inadequada. LINE em PHO
 
 ## Vista e tampa dos toca-discos
 
-Os dois modelos mostram o topo em perspectiva, com o prato, o disco, o braço e o ajuste de pitch visíveis. A frente permanece reta, com os botões e as saídas RCA acessíveis.
+Os dois modelos são vistos totalmente de frente: o prato e o disco aparecem em perfil, com o braço visível acima deles. O slider **PITCH** fica no painel frontal, junto aos botões; as saídas RCA também ficam na frente.
 
-Use o botão **Abrir tampa**, no canto superior direito do aparelho, para levantar a tampa de acrílico. O mesmo botão passa a indicar **Fechar tampa**. A posição da tampa acompanha o projeto salvo.
+O **PITCH** ajusta a velocidade de reprodução entre −8% e +8%. Arraste o cursor ou use as setas do teclado com o controle em foco. Um duplo clique retorna a 0%.
+
+Use o botão **Abrir tampa**, no canto superior direito do aparelho, para levantar a tampa de acrílico para trás, a partir das dobradiças na borda traseira. O mesmo botão passa a indicar **Fechar tampa**. A posição da tampa acompanha o projeto salvo.
 
 ## Movimento do prato e dos rolos
 

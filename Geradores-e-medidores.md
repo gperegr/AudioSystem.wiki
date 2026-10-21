@@ -16,7 +16,7 @@ Sons muito graves ou agudos podem não ser percebidos. Isso depende da audição
 
 ## Medidores de bancada e visores dos aparelhos
 
-Os medidores ajudam a acompanhar nível, canais e espectro. Observe a mudança ao ajustar um equalizador ou trocar a fonte. Compare a mesma passagem musical ou o mesmo sinal de teste.
+Os medidores incorporados aos aparelhos ajudam a acompanhar nível, canais e espectro. Observe a mudança ao ajustar um equalizador ou trocar a fonte. Compare a mesma passagem musical ou o mesmo sinal de teste.
 
 **CLIP**, sobrecarga ou nível elevado indicam que vale reduzir o sinal da etapa anterior. A posição de um ponteiro e o brilho de um visor não devem ser tratados como volume acústico real.
 

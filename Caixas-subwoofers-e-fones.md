@@ -14,6 +14,10 @@ Estes são os equipamentos de escuta. A entrada correta depende de haver ou não
 
 A entrada **P10 da Caixa Ativa · Precisão é mono**. Não presuma que todo conector P10 seja estéreo: confira a identificação e o destino do canal.
 
+## Categorias no catálogo
+
+A **Caixa Passiva Moderna** e a **Caixa Passiva Vintage** ficam em **Caixas Passivas · Bookshelf**, junto aos outros modelos bookshelf. Os modelos de piso ficam em **Caixas Passivas · Piso**. A organização no catálogo não altera as ligações: ambas continuam exigindo sinal amplificado.
+
 ## Modelos e caráter sonoro
 
 As caixas e os fones apresentam diferenças de equilíbrio entre graves, médios e agudos. Compare o mesmo trecho musical, com volumes próximos. Uma caixa maior ou mais potente não é automaticamente melhor para toda montagem.
