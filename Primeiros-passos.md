@@ -13,8 +13,7 @@ Uma tela ampla facilita montar sistemas maiores. Em telas de toque, abra os pain
 | Catálogo | Busque aparelhos e arraste-os para a montagem. No toque, toque no nome para adicionar. |
 | Área de montagem | Organize os aparelhos e arraste entre conectores para criar cabos. |
 | Painel lateral | Selecione um aparelho para ver informações e alterar seus ajustes. |
-| Configurações | Ajuste a apresentação, acesse o aprendizado e os recursos de projeto. |
-| Visão do Sistema | Confira os aparelhos, os estados e o percurso do sinal. |
+| Configurações | Ajuste a iluminação, o fundo e a grade e acesse os recursos de projeto. |
 
 Knobs e faders podem ser arrastados. Os controles compatíveis aceitam teclado quando estão em foco. Comece com ajustes baixos e altere um parâmetro de cada vez.
 
@@ -34,7 +33,7 @@ As fontes musicais usam um som de demonstração quando não há arquivo própri
 
 Use zoom, **Centralizar** e **Ajustar para exibir tudo**. **Shift + clique/arraste** permite selecionar vários aparelhos. Móveis e racks ajudam a organizar a apresentação; eles não substituem as conexões de áudio.
 
-O **Modo de aprendizado**, em Configurações, oferece atividades guiadas. Para continuar sozinho, veja os [exemplos de montagem](Exemplos-de-montagem).
+Para explorar outras cadeias de áudio, veja os [exemplos de montagem](Exemplos-de-montagem).
 
 ---
 

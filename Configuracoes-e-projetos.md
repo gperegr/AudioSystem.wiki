@@ -2,15 +2,21 @@
 
 ## Apresentação e navegação
 
-Em **Configurações**, ajuste o tema e a grade da área de montagem. Use zoom, Centralizar e Ajustar para exibir tudo para navegar sem desmontar o sistema.
+Em **Configurações**, ajuste o tema e a grade da área de montagem. Ao arrastar, o equipamento acompanha o cursor com uma sombra discreta. A roda do mouse aproxima ou afasta mantendo o ponto sob o cursor. **Centralizar** e **Ajustar para exibir tudo** usam transições suaves, interrompidas por um novo gesto.
 
 O **Modo contemplação** reduz os elementos da interface para observar a montagem. Pressione **Esc** para sair.
 
-A opção **Exibir Visão do Sistema** controla a presença desse painel. Quando visível, clique no título para expandir ou recolher. A preferência acompanha o projeto.
+Novas montagens usam **Luz neutra**, fundo **Sépia** e grade de **Pontos**. Ajuste essas opções em **Configurações**. A opção **Luz quente**, em **Iluminação**, acrescenta uma luz suave e estável, sem pulsar com a música. Projetos salvos preservam suas escolhas de apresentação.
+
+## Controles dos aparelhos
+
+Os knobs de ajuste mantêm dez passos fixos. A rotação entre os passos tem uma transição curta e suave; o valor numérico aparece durante o ajuste. A marca de centro ajuda a reconhecer o ponto neutro dos controles de tonalidade e balanço. Seletores de entrada e sintonia preservam seus passos específicos.
+
+**RESTAURAR CONFIGURAÇÕES** aparece apenas nos equipamentos com ajustes restauráveis. Caixas passivas e outros modelos sem ajustes próprios não exibem esse botão. Os controles de escuta **SOLO**, **MUTE** e **LIMPAR SOLO E MUTE** continuam disponíveis nas saídas compatíveis.
 
 ## Móveis e bancadas
 
-Na categoria **Móveis**, adicione um rack, nicho ou a **Mesa de Áudio**. Aproxime a base de um equipamento de uma prateleira ou tampo para encaixá-lo. Os aparelhos compatíveis exibem pezinhos somente quando há um pequeno espaço entre a base do equipamento e a superfície de apoio. A altura dos pezinhos acompanha esse espaço, sempre atrás do aparelho. Ao encostar na superfície, eles desaparecem imediatamente. O encaixe ocorre sem animação de descida.
+Na categoria **Móveis**, adicione um rack, nicho ou a **Mesa de Áudio**. Aproxime a base de um equipamento de uma prateleira ou tampo para encaixá-lo. Os aparelhos compatíveis exibem pezinhos automáticos somente quando há um pequeno espaço entre a base do equipamento e a superfície de apoio. A altura dos pezinhos acompanha esse espaço, sempre atrás do aparelho. Ao encostar na superfície, os pezinhos automáticos desaparecem imediatamente. O encaixe ocorre sem animação de descida. Nos toca-discos, os pés originais reaparecem; quando o apoio automático é necessário, ele começa no gabinete, sem deixar um vão entre o aparelho e os pés.
 
 Para personalizar a bancada:
 
@@ -25,7 +31,7 @@ A decoração acompanha o móvel e não captura os cliques ou arrastes destinado
 
 ## Movimentos dos aparelhos
 
-Os movimentos ficam concentrados nos componentes dos aparelhos: ponteiros com inércia, rolos de fita em reprodução e prato do toca-discos com partida e parada graduais. A interface inteira não pulsa com a música.
+Os movimentos ficam concentrados nos componentes dos aparelhos: ponteiros com inércia, rolos de fita em reprodução e prato do toca-discos com partida e parada graduais. Os LEDs usam brilho discreto e a interface inteira não pulsa com a música.
 
 A preferência de **movimento reduzido** do sistema ou navegador é respeitada: a rotação decorativa é suspensa e os ponteiros continuam indicando o nível, sem a transição de inércia.
 
@@ -52,10 +58,6 @@ Antes de compartilhar, considere que a exportação pode conter suas músicas. C
 Use **Abrir projeto** e escolha uma cópia exportada. A montagem aberta substitui a atual: exporte antes o que desejar preservar. Depois da restauração, as fontes ficam pausadas; retome a reprodução quando estiver pronto.
 
 Se aparecer um aviso sobre áudio ou conexões, confira a fonte, os cabos e o nome do arquivo carregado. Uma cópia que não contém um áudio necessário pode exigir que você o carregue novamente.
-
-## Aprendizado
-
-O **Modo de aprendizado** oferece desafios para praticar montagem, conexões e diagnóstico. Leia o objetivo, faça os ajustes pedidos e acompanhe o progresso apresentado pelo programa.
 
 ---
 

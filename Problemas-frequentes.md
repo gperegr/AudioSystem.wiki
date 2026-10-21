@@ -40,10 +40,6 @@ O armazenamento é local e depende do navegador e endereço usados. Confira se a
 
 Verifique o acesso à internet e se as pastas da aplicação foram mantidas juntas ao extrair o ZIP. A interface usa recursos externos de estilo, enquanto as fontes dos equipamentos e as texturas também dependem dos arquivos que acompanham o programa.
 
-## Não encontro a Visão do Sistema
-
-Ative **Configurações → Exibir Visão do Sistema**. Clique no título do painel para expandi-lo.
-
 ## Posso usar os números como medição de um aparelho real?
 
 Não. As leituras pertencem ao simulador. Elas ajudam a entender relações e comportamentos; não substituem medições, especificações do fabricante ou projeto de instalação.
