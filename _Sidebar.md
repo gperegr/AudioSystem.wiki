@@ -1,0 +1,16 @@
+# Navegação
+
+- [Wiki do Audio System Simulator](Home)
+- [Primeiros passos](Primeiros-passos)
+- [Fontes de áudio](Fontes-de-audio)
+- [Amplificação](Amplificacao)
+- [Caixas, subwoofers e fones](Caixas-subwoofers-e-fones)
+- [Equalizadores, mixers e crossovers](Processadores-de-audio)
+- [Seletores e adaptadores](Seletores-e-adaptadores)
+- [Geradores e medidores](Geradores-e-medidores)
+- [Sinais e conexões](Sinais-e-conexoes)
+- [Potência, impedância e limites](Potencia-e-impedancia)
+- [Exemplos de montagem](Exemplos-de-montagem)
+- [Configurações e projetos](Configuracoes-e-projetos)
+- [Problemas frequentes](Problemas-frequentes)
+- [Glossário](Glossario)

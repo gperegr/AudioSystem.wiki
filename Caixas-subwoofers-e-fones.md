@@ -1,0 +1,43 @@
+# Caixas, subwoofers e fones
+
+Estes são os equipamentos de escuta. A entrada correta depende de haver ou não amplificação própria.
+
+## Ativas e passivas
+
+| Tipo | Recebe | Exemplo de caminho |
+| --- | --- | --- |
+| Caixa ativa | Sinal de linha, com volume e energia próprios conforme o modelo. | Fonte → LINE da caixa ativa. |
+| Caixa passiva | Sinal amplificado. | Fonte → integrado → SPEAKER IN da caixa. |
+| Subwoofer ativo | Sinal de linha, normalmente SUB/LFE ou entrada identificada. | SUB OUT → entrada do sub ativo. |
+| Subwoofer passivo | Saída amplificada adequada. | Amplificação → entrada do sub passivo. |
+| Fones | Saída própria para fones. | PHONES → fones compatíveis. |
+
+A entrada **P10 da Caixa Ativa · Precisão é mono**. Não presuma que todo conector P10 seja estéreo: confira a identificação e o destino do canal.
+
+## Modelos e caráter sonoro
+
+As caixas e os fones apresentam diferenças de equilíbrio entre graves, médios e agudos. Compare o mesmo trecho musical, com volumes próximos. Uma caixa maior ou mais potente não é automaticamente melhor para toda montagem.
+
+![Bookshelf Coaxial com conjunto de alto-falantes exposto](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/bookshelf-coaxial.png)
+
+As Bookshelf Coaxial e Tweeter Superior, a Caixa Ativa Precisão e os três modelos de piso ficam sem grade. Nos modelos com grade removível, use a própria grade ou a opção do menu para retirar e recolocar.
+
+![Caixa Ativa Vintage com tecido e gabinete de madeira](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/caixa-vintage.png)
+
+Retirar a grade permite observar a frente do equipamento. Use os controles de áudio para comparar ajustes; a troca de aparência não deve ser interpretada como uma medição acústica.
+
+## Subwoofers
+
+O crossover determina a região de frequências destinada ao sub. Comece com volume moderado e compare com e sem o reforço de graves. Um sub ativo continua precisando de energia e seleção ou ajuste compatível com sua entrada.
+
+SUB/LFE é uma função de áudio mono em nível de linha. Não ligue essa saída diretamente a um sub passivo que exige amplificação.
+
+## Fones e impedância
+
+A impedância dos fones influencia a interação com a saída. Só o valor em ohms não informa o volume percebido ou a qualidade. Use uma saída PHONES adequada e evite presumir que um adaptador transforme LINE em amplificador de fones.
+
+Veja [Potência e impedância](Potencia-e-impedancia) para entender cargas e limites.
+
+---
+
+[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
