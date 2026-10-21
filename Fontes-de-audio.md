@@ -28,6 +28,12 @@ Se houver um arquivo carregado, o painel mostra seu nome. Use **REMOVER ARQUIVO*
 
 PHONO em LINE tende a produzir áudio fraco e tonalidade inadequada. LINE em PHONO pode sobrecarregar a entrada. Um adaptador de plugue não corrige essa diferença.
 
+## Vista e tampa dos toca-discos
+
+Os dois modelos mostram o topo em perspectiva, com o prato, o disco, o braço e o ajuste de pitch visíveis. A frente permanece reta, com os botões e as saídas RCA acessíveis.
+
+Use o botão **Abrir tampa**, no canto superior direito do aparelho, para levantar a tampa de acrílico. O mesmo botão passa a indicar **Fechar tampa**. A posição da tampa acompanha o projeto salvo.
+
 ## Movimento do prato e dos rolos
 
 O prato do toca-discos acelera ao iniciar e desacelera gradualmente ao parar. Esse breve movimento após a parada é visual; não significa que a fonte continua reproduzindo áudio.

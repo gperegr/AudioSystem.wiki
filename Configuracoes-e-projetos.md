@@ -10,7 +10,7 @@ A opção **Exibir Visão do Sistema** controla a presença desse painel. Quando
 
 ## Móveis e bancadas
 
-Na categoria **Móveis**, adicione um rack, nicho ou a **Mesa de Áudio**. Aproxime a base de um equipamento de uma prateleira ou tampo para encaixá-lo. Os aparelhos compatíveis acionam os pezinhos automaticamente quando apoiados e os recolhem ao perder o apoio. O encaixe ocorre sem animação de descida.
+Na categoria **Móveis**, adicione um rack, nicho ou a **Mesa de Áudio**. Aproxime a base de um equipamento de uma prateleira ou tampo para encaixá-lo. Os aparelhos compatíveis exibem pezinhos somente quando há um pequeno espaço entre a base do equipamento e a superfície de apoio. A altura dos pezinhos acompanha esse espaço, sempre atrás do aparelho. Ao encostar na superfície, eles desaparecem imediatamente. O encaixe ocorre sem animação de descida.
 
 Para personalizar a bancada:
 
@@ -18,6 +18,8 @@ Para personalizar a bancada:
 2. Em **Superfície**, escolha **Madeira**, **Feltro** ou **Estúdio**. O controle **Material** continua disponível para a estrutura do móvel.
 3. Marque ou desmarque **Fundo discreto**.
 4. Ative separadamente **Discos**, **Capas**, **CDs** e **Luminária**; é possível combinar os objetos ou deixar a bancada sem decoração.
+
+O acessório **Discos** mostra um LP, e **Capas** traz capas de tamanho correspondente. **CDs** mostra um disco menor em estojo transparente; a **Luminária** tem base e haste articulada. Os objetos ficam apoiados visualmente no tampo.
 
 A decoração acompanha o móvel e não captura os cliques ou arrastes destinados aos equipamentos. As escolhas da bancada são incluídas no salvamento automático e na exportação do projeto. **RESTAURAR CONFIGURAÇÕES** retorna à superfície de madeira, com fundo discreto e sem objetos decorativos.
 
