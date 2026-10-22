@@ -16,7 +16,9 @@ A entrada **P10 da Caixa Ativa · Precisão é mono**. Não presuma que todo con
 
 ## Categorias no catálogo
 
-A **Caixa Passiva Moderna** e a **Caixa Passiva Vintage** ficam em **Caixas Passivas · Bookshelf**, junto aos outros modelos bookshelf. Os modelos de piso ficam em **Caixas Passivas · Piso**. A organização no catálogo não altera as ligações: ambas continuam exigindo sinal amplificado.
+A **Caixa Passiva Moderna** e a **Caixa Passiva Vintage** ficam em **Caixas Passivas · Bookshelf**, junto aos outros modelos bookshelf. As caixas preta e laranja de três vias estão em **Caixas Passivas · Três vias**; os modelos de piso ficam em **Caixas Passivas · Piso**. A organização no catálogo não altera as ligações: todas continuam exigindo sinal amplificado.
+
+As caixas de três vias mostram um tweeter, dois transdutores de médios e um woofer, com crossover passivo dentro do gabinete. Um único par de fios recebe o sinal amplificado e a rede interna distribui as faixas aos alto-falantes. A grade frontal pode ser removida para observar os componentes.
 
 ## Modelos e caráter sonoro
 
