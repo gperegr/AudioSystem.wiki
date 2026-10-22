@@ -79,6 +79,37 @@ Conecte uma fonte às entradas estéreo **AUX**, **TUNER**, **TAPE** ou **PHONO*
 
 As funções atuam no áudio real da simulação. A coloração suave é uma interpretação sonora, sem compromisso com medições de um aparelho físico. Seleção, volume, tonalidade, balanço e todas as chaves acompanham o projeto salvo. **Restaurar Configurações** repõe a entrada AUX, volume 8/10, ajustes centrais e chaves de processamento desligadas. As animações respeitam movimento reduzido.
 
+## Ganho inicial das potências
+
+As potências começam com ganho **5/10**. Nos modelos com canais A/B ajustáveis, ambos iniciam em 5/10; o comando **Restaurar Configurações** retorna a esse padrão. Um projeto salvo com ganhos próprios preserva os valores gravados. Esse ajuste de controle não significa entregar metade dos watts nominais.
+
+![Painel da Potência · Visor Circular com os ganhos iniciais A/B em 5/10](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/ganho-potencia.png)
+
+## Comportamento sonoro dos modelos
+
+**Comportamento sonoro** compara graves, agudos, saturação e harmônicos pares do modelo de amplificação. A bolinha preenchida ocupa uma escala de sete posições, com os mesmos limites entre modelos. O centro de graves/agudos é neutro; saturação e harmônicos vão de sutis/discretos a mais marcantes/presentes.
+
+Não confunda esse resumo com a [Assinatura sonora](Assinatura-sonora) de caixas e fones, que usa cinco posições e a média do gráfico por faixa.
+
+## Separar pré e potência
+
+![Diagrama de Amplificacao](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/amplificacao-01.png)
+
+<details>
+<summary>Ver o código Mermaid do diagrama</summary>
+
+```mermaid
+flowchart LR
+    F["Fonte de linha"] --> PRE["Pré: seleção e volume"]
+    PRE -->|"LINE OUT L/R"| P["Potência: ganho"]
+    P -->|"SPEAKERS L"| E["Caixa passiva L"]
+    P -->|"SPEAKERS R"| D["Caixa passiva R"]
+```
+
+</details>
+
+No integrado, as etapas de seleção/volume e amplificação estão reunidas. Confira a identificação das saídas: LINE/PRE, SPEAKERS e PHONES têm destinos diferentes.
+
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)

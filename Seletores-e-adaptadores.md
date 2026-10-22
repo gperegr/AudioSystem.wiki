@@ -27,6 +27,29 @@ Um cabo que encaixa pode transportar o sinal errado para a entrada. Confira a or
 
 Leia também [Sinais e conexões](Sinais-e-conexoes).
 
+## Escolher a peça pelo trecho da cadeia
+
+![Diagrama de Seletores e adaptadores](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/seletores-e-adaptadores-01.png)
+
+<details>
+<summary>Ver o código Mermaid do diagrama</summary>
+
+```mermaid
+flowchart LR
+    F["Fonte de linha"] --> S["Seletor RCA A/B"]
+    S -->|"A · linha"| A["Cadeia de amplificação A"]
+    S -->|"B · linha"| B["Cadeia de amplificação B"]
+    P["Saída SPEAKERS"] --> SC["Seletor de caixas"]
+    SC -->|"A · amplificado"| CA["Par de caixas A"]
+    SC -->|"B · amplificado"| CB["Par de caixas B"]
+```
+
+</details>
+
+O seletor não converte o nível recebido: use o RCA no trecho de interligação e o seletor de caixas no trecho amplificado. Na matriz, habilitar várias saídas pode tornar várias escutas audíveis; use SOLO/MUTE para isolar a comparação.
+
+Para organizar uma cadeia maior, nomeie e colore os cabos em [Configurações e projetos](Configuracoes-e-projetos). Ocultar um cabo não desliga a ligação.
+
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)

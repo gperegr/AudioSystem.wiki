@@ -30,7 +30,7 @@ PHONO em LINE tende a produzir áudio fraco e tonalidade inadequada. LINE em PHO
 
 ## Vista e tampa dos toca-discos
 
-Os dois modelos são vistos totalmente de frente: o prato e o disco aparecem em perfil, com o braço visível acima deles. O slider **PITCH** fica no painel frontal, junto aos botões; as saídas RCA também ficam na frente.
+Os modelos de braço articulado são vistos totalmente de frente: o prato e o disco aparecem em perfil, com o braço visível acima deles. O slider **PITCH** fica no painel frontal, junto aos botões; as saídas RCA também ficam na frente.
 
 O **PITCH** ajusta a velocidade de reprodução entre −8% e +8%. Arraste o cursor ou use as setas do teclado com o controle em foco. Um duplo clique retorna a 0%.
 
@@ -59,6 +59,37 @@ No tape deck, os rolos giram durante a reprodução e acompanham o avanço da fi
 O pareamento Bluetooth ocorre entre os equipamentos virtuais compatíveis. Não é o pareamento do computador com um dispositivo físico. A sintonia FM faz parte da experiência simulada; não pressupõe a recepção de emissoras reais pelo computador.
 
 Para sons de teste, consulte [Geradores e medidores](Geradores-e-medidores).
+
+## Ícones de ruído e oscilação
+
+Nos três toca-discos, **Ruído do vinil** oferece quatro botões: sem ruído, baixo, médio e alto. A densidade do desenho aumenta com o nível. O padrão é médio; ele controla a textura de ruído da reprodução.
+
+![Quatro ícones de ruído do vinil com o nível médio selecionado](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/vinil-ruido.png)
+
+No tape deck, **Ruído de fita** usa quatro ícones equivalentes. **Oscilação da fita** oferece três ondas de amplitude crescente: baixa, média e alta. Oscilação altera a estabilidade da reprodução e não é o mesmo controle que o ruído. Os níveis iniciais de ambos são médios. O nível de saída tem ajuste próprio e começa em 80%.
+
+![Tape deck: nível de saída e grupos de ícones de ruído e oscilação](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/tape-controles.png)
+
+O botão ativo fica iluminado. Passe o mouse ou navegue pelo teclado para identificar o nome de cada nível. Os ajustes acompanham o projeto e podem ser restaurados pelo painel.
+
+## Dois caminhos corretos para vinil
+
+![Diagrama de Fontes de audio](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/fontes-de-audio-01.png)
+
+<details>
+<summary>Ver o código Mermaid do diagrama</summary>
+
+```mermaid
+flowchart LR
+    L["Toca-discos em LINE"] -->|"Linha"| IL["Entrada LINE"]
+    P["Toca-discos em PHONO"] -->|"Phono"| IP["Entrada PHONO com RIAA"]
+    P -->|"Phono"| C["Conversor PHONO → LINHA"]
+    C -->|"Linha"| IL
+```
+
+</details>
+
+Ao abrir um projeto, a reprodução volta pausada. No tangencial, disco, tampa e ajustes são preservados, mas o transporte é restaurado em repouso.
 
 ---
 

@@ -50,6 +50,41 @@ Verifique o acesso à internet e se as pastas da aplicação foram mantidas junt
 
 Não. As leituras pertencem ao simulador. Elas ajudam a entender relações e comportamentos; não substituem medições, especificações do fabricante ou projeto de instalação.
 
+## Diagnóstico visual de falta de som
+
+![Diagrama de Problemas frequentes](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/problemas-frequentes-01.png)
+
+<details>
+<summary>Ver o código Mermaid do diagrama</summary>
+
+```mermaid
+flowchart TD
+    A{"Fonte em reprodução?"} -->|"Não"| B["Clique/toque e inicie a fonte"]
+    A -->|"Sim"| C{"Medidores mostram sinal?"}
+    C -->|"Não"| D["Confira entrada, energia, cabos e arquivo"]
+    C -->|"Sim"| E{"Escuta sem mute e sem proteção?"}
+    E -->|"Não"| F["Revise SOLO/MUTE, carga e avisos"]
+    E -->|"Sim"| G["Confira volume, saída do dispositivo e aba"]
+```
+
+</details>
+
+## O menu direito sumiu ou mudou de título
+
+A seta ao lado de **Configurações** recolhe/reabre o painel no desktop. O topo usa o nome do aparelho selecionado; não procure um cartão separado chamado Equipamento. No celular, use o ícone de Propriedades. O painel usa espaçamento compacto fixo.
+
+## As bolinhas parecem diferentes de um pico do gráfico
+
+Em **Assinatura sonora**, cada bolinha representa a média de uma faixa, não seu pico. Graves usam 60–200 Hz, médios 300–2.500 Hz e agudos 5.000–12.000 Hz. A linha e as bolinhas compartilham a referência de 0 dB, sem compensação global de volume. Consulte os [exemplos visuais](Assinatura-sonora).
+
+## Os botões de ruído não têm texto
+
+Os desenhos escolhem o nível: quatro ícones de ruído, do silencioso ao alto, e três ondas de oscilação, da baixa à alta. Passe o mouse ou navegue pelo teclado para identificar cada botão; o ativo fica iluminado.
+
+## Desfazer não restaura um ajuste de áudio
+
+O histórico da barra é **Desfazer/Refazer movimento**. Ele restaura posições, incluindo grupos apoiados em móveis. Para voltar ajustes de um aparelho ao padrão, use **Restaurar Configurações**; para preservar a montagem inteira, exporte uma cópia.
+
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)

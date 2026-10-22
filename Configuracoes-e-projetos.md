@@ -4,7 +4,7 @@
 
 Em **Configurações**, ajuste o tema e a grade da área de montagem. Ao arrastar, o equipamento acompanha o cursor com uma sombra discreta. A roda do mouse aproxima ou afasta mantendo o ponto sob o cursor. **Centralizar** e **Ajustar para exibir tudo** usam transições suaves, interrompidas por um novo gesto.
 
-No desktop, as barras laterais de equipamentos e propriedades deslizam para fora da tela ao recolher, mantendo uma alça visível para reabri-las e preservando a largura do conteúdo. No celular, os painéis abrem como gavetas com botão de fechar e toque fora para dispensar. A busca do catálogo encontra equipamentos por nome, função, conector ou sinal. Em dispositivos de toque, pressione e segure um equipamento para movê-lo, ou ative **Modo Touch** para arrastar imediatamente. O controle também aparece em computadores com tela sensível ao toque: o ícone fica aceso quando ativo e apagado quando desligado.
+No desktop, recolha o catálogo pela seta no seu cabeçalho e reabra pela alça. Para o painel direito, use a seta **ao lado de Configurações, na barra superior**. Ele desliza para fora da tela sem comprimir o conteúdo e mantém largura fixa ao alternar equipamentos. No celular, os painéis abrem como gavetas com botão de fechar e toque fora para dispensar. A busca do catálogo encontra equipamentos por nome, função, conector ou sinal. Em dispositivos de toque, pressione e segure um equipamento para movê-lo, ou ative **Modo Touch** para arrastar imediatamente. O controle também aparece em computadores com tela sensível ao toque: o ícone fica aceso quando ativo e apagado quando desligado.
 
 Os menus mantêm a rolagem nativa por toque e também oferecem suavidade e inércia com a roda do mouse. Nas extremidades, os itens acompanham um leve recuo elástico antes de retornar ao lugar.
 
@@ -12,7 +12,7 @@ Novas montagens usam **Luz neutra**, fundo **Sépia** e grade de **Pontos**. Aju
 
 A iluminação, o fundo, a grade, o zoom e a posição do canvas também ficam lembrados para a próxima visita no mesmo navegador e endereço.
 
-Em **Configurações**, desative **Avisos de conexão e ajuda contextual** para experimentar conexões incompatíveis sem dicas ou realces. Isso não remove a barreira física que impede conectar plugues diferentes. Com a ajuda ativa, as explicações de mouseover aparecem após um segundo sobre o item; ao navegar pelo teclado, elas aparecem ao focar o controle.
+Em **Configurações**, desative **Orientação de conexões** para experimentar conexões incompatíveis sem dicas ou realces. Isso não remove a barreira física que impede conectar plugues diferentes. Com a ajuda ativa, as explicações de mouseover aparecem após um segundo sobre o item; ao navegar pelo teclado, elas aparecem ao focar o controle.
 
 ## Controles dos aparelhos
 
@@ -20,7 +20,7 @@ Os knobs de ajuste mantêm dez passos fixos. A rotação entre os passos tem uma
 
 **RESTAURAR CONFIGURAÇÕES** aparece apenas nos equipamentos com ajustes restauráveis. Caixas passivas e outros modelos sem ajustes próprios não exibem esse botão. Os controles de escuta **SOLO**, **MUTE** e **LIMPAR SOLO E MUTE** continuam disponíveis nas saídas compatíveis.
 
-O botão com **ícone de espaçamento**, no cabeçalho de **Propriedades**, alterna entre os modos confortável e compacto. O conteúdo e os textos usam um zoom rápido e suave durante a mudança, e o ícone também se anima. A escolha fica lembrada. O botão fica oculto enquanto o painel está recolhido.
+O painel direito usa **espaçamento compacto fixo**, inclusive em telas menores. O topo mostra o nome do equipamento selecionado; alimentação e estado ligado/desligado ficam identificados no botão do aparelho. Não há seletor de espaçamento no cabeçalho.
 
 ## Móveis e bancadas
 
@@ -40,6 +40,8 @@ Para personalizar a bancada:
 O acessório **Discos** mostra um LP, e **Capas** traz capas de tamanho correspondente. **CDs** mostra um disco menor em estojo transparente; a **Luminária** tem base e haste articulada. Os objetos ficam apoiados visualmente no tampo.
 
 A decoração acompanha o móvel e não captura os cliques ou arrastes destinados aos equipamentos. As escolhas da bancada são incluídas no salvamento automático e na exportação do projeto. **RESTAURAR CONFIGURAÇÕES** retorna à superfície de madeira, com fundo discreto e sem objetos decorativos.
+
+Na categoria **Móveis**, os painéis acústicos **Horizontal** e **Vertical** medem **760 × 760 px**, seguindo a largura padrão dos equipamentos. A espuma grafite tem frisos em relevo; na Mesa de Áudio, o painel combina módulos com orientações alternadas. Os painéis ficam atrás dos aparelhos e suas posições acompanham o projeto salvo.
 
 ## Movimentos dos aparelhos
 
@@ -71,9 +73,35 @@ Use **Abrir projeto** e escolha uma cópia exportada. A montagem aberta substitu
 
 Se aparecer um aviso sobre áudio ou conexões, confira a fonte, os cabos e o nome do arquivo carregado. Uma cópia que não contém um áudio necessário pode exigir que você o carregue novamente.
 
+## Cabos e histórico de posições
+
+Selecione um cabo para abrir **Organizar cabo**: atribua uma etiqueta e uma cor, escolha visibilidade e selecione folga **Esticado**, **Normal** ou **Solto**. Ocultar muda apenas a aparência; a ligação continua transportando áudio. Os ajustes acompanham o projeto.
+
+![Controles reais de etiqueta, cor, visibilidade e folga do cabo](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/organizar-cabo.png)
+
+As setas **Desfazer movimento** e **Refazer movimento** da barra superior restauram posições, incluindo o grupo transportado por um móvel. Atalhos: **Ctrl/Cmd + Z**, **Ctrl/Cmd + Shift + Z**; **Ctrl + Y** também refaz. Esse histórico não desfaz ajustes de áudio, remoções ou todas as edições do projeto.
+
+## Escolher onde guardar a montagem
+
+![Diagrama de Configuracoes e projetos](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/configuracoes-e-projetos-01.png)
+
+<details>
+<summary>Ver o código Mermaid do diagrama</summary>
+
+```mermaid
+flowchart TD
+    M["Montagem e ajustes"] -->|"Salvamento automático"| N["Mesmo navegador e endereço"]
+    M -->|"Exportar projeto"| F["Arquivo de projeto e áudios disponíveis"]
+    F -->|"Abrir projeto"| R["Substitui a montagem atual"]
+    R --> P["Fontes pausadas: iniciar manualmente"]
+```
+
+</details>
+
+O status de salvamento informa quando não foi possível confirmar o áudio armazenado. A exportação é a cópia que você pode guardar fora do navegador; mudar apenas o endereço da aplicação não transfere o armazenamento local.
+
+![Menu atual de Configurações e ações de projeto](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/configuracoes.png)
+
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
-
-
-Na categoria **Móveis**, os painéis acústicos **Horizontal** e **Vertical** medem **760 × 760 px**, seguindo a largura padrão dos equipamentos. A espuma grafite tem frisos em relevo; na Mesa de Áudio, o painel combina módulos com orientações alternadas. Os painéis ficam atrás dos aparelhos e suas posições acompanham o projeto salvo.

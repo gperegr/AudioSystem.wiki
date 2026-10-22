@@ -54,6 +54,27 @@ A impedância dos fones influencia a interação com a saída. Só o valor em oh
 
 Veja [Potência e impedância](Potencia-e-impedancia) para entender cargas e limites.
 
+## Assinatura e isolamento da escuta
+
+Os modelos com **Assinatura sonora** mostram uma curva tonal e três indicadores derivados da mesma resposta. A linha de 0 dB é a referência neutra; a compensação global de volume não desloca as bolinhas. Veja a [explicação completa e exemplos](Assinatura-sonora).
+
+![Bookshelf · Tweeter Superior: graves e médios neutros, agudos com realce forte](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/assinatura-agudos.png)
+
+Use **SOLO** para ouvir somente as saídas marcadas e **MUTE** para silenciar uma delas. **LIMPAR SOLO E MUTE** restaura a escuta conjunta. Esses controles não retiram a carga elétrica conectada ao amplificador.
+
+## Conexão dos fones
+
+| Modelo | Ligação disponível |
+| --- | --- |
+| Over-Ear | P10 estéreo na ponta do cabo ou Bluetooth virtual |
+| Studio | P2 estéreo na ponta do cabo ou Bluetooth virtual |
+| Max | Bluetooth virtual; não possui entrada de áudio por cabo |
+| Clássico Vinyl, Monitor, Kuba Disco 2, Aberto · Anelar, Aberto · Cúpula e Planar | P2 estéreo na ponta do cabo |
+
+Nos modelos com cabo, o conector fica abaixo do divisor em Y. O pareamento ocorre somente entre aparelhos virtuais compatíveis. O Kuba Disco 2 permite trocar a madeira do arco entre Tauari, Nogueira e Ébano; a alteração é visual, e sua assinatura permanece neutra.
+
+Nos subwoofers passivos com entradas L/R, as entradas representam **bobinas eletricamente isoladas**. A impedância é indicada por bobina; a estimativa de potência total soma as duas. Não una saídas de amplificadores entre si.
+
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)

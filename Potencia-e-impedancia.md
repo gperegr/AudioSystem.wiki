@@ -39,6 +39,32 @@ Caixas reais têm impedância que varia com a frequência. Sensibilidade, sala, 
 
 Para comparar dentro do simulador, mantenha a fonte e o nível semelhantes e altere um elemento por vez.
 
+## Os controles não são uma leitura em watts
+
+O ganho padrão das potências é **5/10**, mas essa posição não equivale a 50% dos watts nominais. A potência depende do sinal, dos níveis na cadeia e da carga. O painel mostra características fixas do modelo e o estado de carga por canal.
+
+![Diagrama de Potencia e impedancia](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/potencia-e-impedancia-01.png)
+
+<details>
+<summary>Ver o código Mermaid do diagrama</summary>
+
+```mermaid
+flowchart TD
+    E["Sinal de entrada"] --> G["Volume e ganho"]
+    G --> S["Tensão de saída dentro dos limites do modelo"]
+    C["Carga nominal por canal"] --> P["Potência estimada: tensão RMS² / carga"]
+    S --> P
+    C --> V{"Carga abaixo do mínimo?"}
+    V -->|"Sim"| R["Proteção pode silenciar o canal"]
+    V -->|"Não"| N["Operação conforme os limites simulados"]
+```
+
+</details>
+
+**SOLO** e **MUTE** alteram o que é ouvido, mas não desconectam a carga. Não conclua que uma caixa deixou de exigir corrente apenas porque foi silenciada. Saída sem carga corresponde a circuito aberto, com potência entregue zero; não é uma caixa fictícia de 8 Ω.
+
+Nos fones, tensão máxima, corrente disponível e resistência de saída interagem com a impedância nominal. Um adaptador de plugue não modifica esses limites.
+
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)

@@ -30,6 +30,29 @@ A correlação ajuda a observar a relação entre L e R. Valores próximos de +1
 
 Os medidores de linha observam o sinal nesse ponto. O visor de potência observa a etapa amplificada correspondente. Leituras em pontos diferentes não são diretamente equivalentes.
 
+## Um teste que pode ser repetido
+
+![Diagrama de Geradores e medidores](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/geradores-e-medidores-01.png)
+
+<details>
+<summary>Ver o código Mermaid do diagrama</summary>
+
+```mermaid
+flowchart LR
+    G["Gerador: senoide ou varredura"] -->|"Linha L/R"| EQ["EQ ou processamento em teste"]
+    EQ -->|"Linha L/R"| M["Medidor de bancada"]
+    M -->|"Linha L/R"| A["Amplificação e escuta"]
+```
+
+</details>
+
+1. Comece com nível baixo; a configuração inicial do gerador é **2/10**.
+2. Em **Senoide**, selecione uma frequência e teste **Somente L**, depois **Somente R**.
+3. Em **Varredura**, escolha 10, 20, 30 ou 60 segundos: o percurso é logarítmico de 20 Hz a 20 kHz e se repete.
+4. Observe os níveis antes e depois do processamento, mantendo os ajustes de escuta iguais.
+
+O medidor de bancada oferece passagem de linha para continuar a cadeia; confira IN/OUT L/R. A prévia de onda do gerador é ilustrativa. O espectro do medidor observa o sinal; a [Assinatura sonora](Assinatura-sonora) observa o perfil tonal do modelo, mesmo sem música.
+
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)

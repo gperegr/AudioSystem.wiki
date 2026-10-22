@@ -1,35 +1,53 @@
 # Wiki do Audio System Simulator
 
-Monte sistemas de som virtuais, compare equipamentos e entenda como o áudio chega da fonte às caixas ou aos fones. Esta Wiki explica o uso do programa e os conceitos de áudio necessários para experimentar com mais segurança e clareza.
+Monte sistemas virtuais, compare equipamentos e acompanhe o caminho do áudio da fonte até caixas ou fones. Os guias abaixo usam a interface atual e capturas do próprio programa.
+
+![Interface atual com catálogo, sistema estéreo conectado e painel do integrado](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
 
 ## Comece por aqui
 
-1. [Primeiros passos](Primeiros-passos): abrir o programa, conhecer a tela e ouvir sua primeira montagem.
-2. [Sinais e conexões](Sinais-e-conexoes): escolher entradas, saídas e adaptadores.
-3. [Exemplos de montagem](Exemplos-de-montagem): sistemas completos para reproduzir e comparar.
+1. [Primeiros passos](Primeiros-passos): abrir, navegar e ouvir sua primeira montagem.
+2. [Sinais e conexões](Sinais-e-conexoes): identificar níveis, canais e conectores.
+3. [Exemplos de montagem](Exemplos-de-montagem): percursos completos com diagramas.
+
+![Diagrama de Home](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/home-01.png)
+
+<details>
+<summary>Ver o código Mermaid do diagrama</summary>
+
+```mermaid
+flowchart LR
+    F["Fonte"] -->|"Linha"| I["Integrado ou receiver"]
+    I -->|"Amplificado L/R"| C["Caixas passivas"]
+    F -->|"Linha"| H["Amplificador de fones"]
+    H -->|"PHONES"| O["Fones"]
+```
+
+</details>
 
 ## Equipamentos
 
-| Categoria | O que você encontra |
+| Guia | Conteúdo |
 | --- | --- |
-| [Fontes de áudio](Fontes-de-audio) | Toca-discos, CD Player, Streamer, tape, rádio e Bluetooth. |
-| [Amplificação](Amplificacao) | Prés, integrados, receivers, potências e amplificadores de fones. |
-| [Caixas, subwoofers e fones](Caixas-subwoofers-e-fones) | Escolha entre ativos e passivos, modelos de escuta e saídas adequadas. |
-| [Equalizadores, mixers e crossovers](Processadores-de-audio) | Ajuste tonal, combinação de fontes e divisão de frequências. |
-| [Seletores e adaptadores](Seletores-e-adaptadores) | Troca de caminhos, matrizes, adaptação de conectores e conversão de níveis. |
-| [Geradores e medidores](Geradores-e-medidores) | Sinais de teste, potência, níveis e espectro. |
+| [Fontes de áudio](Fontes-de-audio) | Toca-discos, CD, streamer, tape, FM e Bluetooth virtual |
+| [Amplificação](Amplificacao) | Prés, integrados, receivers, potências e amplificadores de fones |
+| [Caixas, subwoofers e fones](Caixas-subwoofers-e-fones) | Ativos/passivos, conexões, grades e modelos de fones |
+| [Processadores de áudio](Processadores-de-audio) | Equalizadores de sete bandas, mixers e crossovers |
+| [Seletores e adaptadores](Seletores-e-adaptadores) | A/B, matriz RCA, adaptação de plugues e conversão de níveis |
+| [Geradores e medidores](Geradores-e-medidores) | Sinais de teste, espectro, níveis e canais |
 
-## Uso e conceitos
+## Interface e conceitos
 
+- [Assinatura sonora: indicadores e gráficos](Assinatura-sonora)
 - [Potência, impedância e limites](Potencia-e-impedancia)
-- [Configurações e projetos](Configuracoes-e-projetos)
+- [Configurações, móveis e projetos](Configuracoes-e-projetos)
 - [Problemas frequentes](Problemas-frequentes)
 - [Glossário](Glossario)
 
+O painel direito tem largura fixa, usa o nome do aparelho no topo e recolhe pela seta ao lado de Configurações. Os guias incluem os ícones atuais de ruído/oscilação, o ganho inicial de 5/10 das potências e a referência comum entre indicadores e curvas de assinatura.
+
 ## Como interpretar a simulação
 
-Os aparelhos representam comportamentos de áudio aproximados. É possível ouvir diferenças de ajustes e observar efeitos de conexões, níveis e cargas. As leituras não são medições de equipamentos reais nem uma previsão exata do volume na sala.
+Os aparelhos têm comportamentos aproximados. Os números não medem equipamentos físicos nem preveem o volume acústico da sala. Comece com o volume do computador baixo e use as especificações dos fabricantes ao montar um sistema real.
 
-Comece com o volume do computador baixo. Ao montar um sistema físico, siga as especificações e instruções dos fabricantes.
-
-As imagens desta Wiki são capturas do próprio simulador. A aparência pode mudar nas próximas versões; os rótulos dos conectores e o painel de propriedades ajudam a identificar cada função.
+As imagens são capturas da versão revisada em **22 de outubro de 2026**. Os diagramas representam caminhos de sinal, não instruções de fiação de equipamentos físicos. Para voltar ao projeto, abra o [README](https://github.com/gperegr/AudioSystem#readme).

@@ -2,6 +2,14 @@
 
 | Termo | Significado para usar o simulador |
 | --- | --- |
+| Assinatura sonora | Perfil tonal do modelo; curva e indicadores por faixa compartilham a referência de 0 dB. |
+| Comportamento sonoro | Resumo relativo de graves, agudos, saturação e harmônicos do modelo de amplificação. |
+| dBFS | Nível digital relativo à escala completa; não é uma leitura de pressão sonora da sala. |
+| Espectro | Distribuição por frequência do sinal observado em um ponto da cadeia. |
+| Mute | Silencia a escuta de uma saída sem desconectar sua carga elétrica. |
+| Neutro | Referência de 0 dB; nos indicadores de assinatura, média entre −1 e +1 dB. |
+| Oscilação da fita | Variação simulada da estabilidade temporal da reprodução; diferente do ruído de fita. |
+| Solo | Restringe a escuta às saídas marcadas, respeitando os demais controles. |
 | A/B | Identificação de caminhos ou saídas alternativas em seletores. |
 | Ativa | Caixa com amplificação própria; recebe o sinal apropriado à sua entrada de linha. |
 | Balanço | Ajuste da relação entre os canais esquerdo e direito. |
@@ -33,6 +41,24 @@
 | Tweeter | Transdutor destinado principalmente às frequências altas. |
 | Varredura | Sinal cuja frequência percorre uma faixa ao longo do tempo. |
 | Woofer | Transdutor destinado principalmente às frequências baixas. |
+
+## Da fonte à escuta
+
+![Diagrama de Glossario](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/glossario-01.png)
+
+<details>
+<summary>Ver o código Mermaid do diagrama</summary>
+
+```mermaid
+flowchart LR
+    F["Fonte: origina o sinal"] --> P["Pré ou processamento: controla linha"]
+    P --> A["Amplificação: atende a carga"]
+    A --> E["Escuta: caixas ou fones"]
+```
+
+</details>
+
+Um integrado reúne etapas; caixas ativas já têm amplificação própria. Para escolher portas e sinais, veja [Sinais e conexões](Sinais-e-conexoes).
 
 ---
 

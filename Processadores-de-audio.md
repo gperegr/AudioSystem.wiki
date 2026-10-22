@@ -36,6 +36,28 @@ Confira os nomes das saídas e os ajustes no painel lateral. Frequência de cort
 
 Para um exemplo com equalizador, veja [Exemplos de montagem](Exemplos-de-montagem).
 
+## Onde inserir o processamento
+
+![Diagrama de Processadores de audio](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/processadores-de-audio-01.png)
+
+<details>
+<summary>Ver o código Mermaid do diagrama</summary>
+
+```mermaid
+flowchart LR
+    A["Fonte 1"] -->|"Linha · canal 1"| M["Mixer"]
+    B["Fonte 2"] -->|"Linha · canal 2"| M
+    M -->|"Linha L/R"| EQ["Equalizador"]
+    EQ -->|"Linha L/R"| I["Integrado"]
+    I -->|"Amplificado"| C["Caixas passivas"]
+```
+
+</details>
+
+Não coloque uma saída SPEAKERS na entrada do EQ ou mixer: esses equipamentos trabalham em linha. O ganho de um fader de EQ não é o ganho da potência. Ao somar fontes ou reforçar frequências, confira os níveis antes da etapa seguinte.
+
+Nos crossovers, as saídas **GRAVES**, **MÉDIOS** e **AGUDOS** são caminhos de linha separados. A divisão indicada no painel é abaixo de 250 Hz, entre 250 Hz e 2,5 kHz e acima de 2,5 kHz. Cada caminho exige amplificação ou caixa ativa compatível; as transições de filtro não são cortes abruptos. Não confunda esse processador com o crossover passivo interno de uma caixa de três vias.
+
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)

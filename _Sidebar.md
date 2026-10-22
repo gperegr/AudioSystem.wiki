@@ -9,6 +9,7 @@
 - [Seletores e adaptadores](Seletores-e-adaptadores)
 - [Geradores e medidores](Geradores-e-medidores)
 - [Sinais e conexões](Sinais-e-conexoes)
+- [Assinatura sonora: indicadores e gráficos](Assinatura-sonora)
 - [Potência, impedância e limites](Potencia-e-impedancia)
 - [Exemplos de montagem](Exemplos-de-montagem)
 - [Configurações e projetos](Configuracoes-e-projetos)
