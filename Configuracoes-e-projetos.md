@@ -4,7 +4,9 @@
 
 Em **Configurações**, ajuste o tema e a grade da área de montagem. Ao arrastar, o equipamento acompanha o cursor com uma sombra discreta. A roda do mouse aproxima ou afasta mantendo o ponto sob o cursor. **Centralizar** e **Ajustar para exibir tudo** usam transições suaves, interrompidas por um novo gesto.
 
-As barras laterais de equipamentos e propriedades podem ser expandidas ou recolhidas; no celular, os painéis abrem como gavetas com botão de fechar e toque fora para dispensar. A busca do catálogo encontra equipamentos por nome, função, conector ou sinal. Em dispositivos de toque, pressione e segure um equipamento para movê-lo, ou ative **Modo Touch** para arrastar imediatamente. O controle só aparece em dispositivos de toque.
+No desktop, as barras laterais de equipamentos e propriedades deslizam para fora da tela ao recolher, mantendo uma alça visível para reabri-las e preservando a largura do conteúdo. No celular, os painéis abrem como gavetas com botão de fechar e toque fora para dispensar. A busca do catálogo encontra equipamentos por nome, função, conector ou sinal. Em dispositivos de toque, pressione e segure um equipamento para movê-lo, ou ative **Modo Touch** para arrastar imediatamente. O controle também aparece em computadores com tela sensível ao toque: o ícone fica aceso quando ativo e apagado quando desligado.
+
+Os menus mantêm a rolagem nativa por toque e também oferecem suavidade e inércia com a roda do mouse. Nas extremidades, os itens acompanham um leve recuo elástico antes de retornar ao lugar.
 
 Novas montagens usam **Luz neutra**, fundo **Sépia** e grade de **Pontos**. Ajuste essas opções em **Configurações**. A opção **Luz quente**, em **Iluminação**, acrescenta uma luz suave e estável, sem pulsar com a música. Projetos salvos preservam suas escolhas de apresentação.
 
@@ -18,7 +20,7 @@ Os knobs de ajuste mantêm dez passos fixos. A rotação entre os passos tem uma
 
 **RESTAURAR CONFIGURAÇÕES** aparece apenas nos equipamentos com ajustes restauráveis. Caixas passivas e outros modelos sem ajustes próprios não exibem esse botão. Os controles de escuta **SOLO**, **MUTE** e **LIMPAR SOLO E MUTE** continuam disponíveis nas saídas compatíveis.
 
-O botão **Compacto**, no cabeçalho de **Propriedades**, reduz espaçamento e tipografia para mostrar mais ajustes por vez. A escolha fica lembrada.
+O botão com **ícone de espaçamento**, no cabeçalho de **Propriedades**, alterna entre os modos confortável e compacto. O conteúdo e os textos usam um zoom rápido e suave durante a mudança, e o ícone também se anima. A escolha fica lembrada. O botão fica oculto enquanto o painel está recolhido.
 
 ## Móveis e bancadas
 
@@ -47,7 +49,7 @@ A preferência de **movimento reduzido** do sistema ou navegador é respeitada: 
 
 ## Som e ambiente
 
-O controle **Sons de interação** ajusta os efeitos de botões, encaixes e movimentos ou os silencia. O nível inicial desses efeitos foi elevado. O volume geral de reprodução também foi aumentado; use o volume e os ganhos dos equipamentos para ajustar a escuta da montagem.
+O controle **Sons de interação** ajusta os efeitos de botões, encaixes e movimentos ou os silencia. Ao rolar o catálogo com mouse ou toque, um som leve de engrenamento acompanha a velocidade: os cliques aceleram com a lista e se espaçam e suavizam durante a desaceleração e a inércia. O efeito para quando a lista para e fica silencioso com o volume de interação em zero. O nível inicial desses efeitos foi elevado. O volume geral de reprodução também foi aumentado; use o volume e os ganhos dos equipamentos para ajustar a escuta da montagem.
 
 O **Ambiente sonoro** acrescenta reverberação à escuta final. Com intensidade zero, esse efeito fica ausente. Ele não é uma previsão acústica de uma sala real.
 
