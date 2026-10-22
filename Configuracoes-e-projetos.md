@@ -4,9 +4,13 @@
 
 Em **Configurações**, ajuste o tema e a grade da área de montagem. Ao arrastar, o equipamento acompanha o cursor com uma sombra discreta. A roda do mouse aproxima ou afasta mantendo o ponto sob o cursor. **Centralizar** e **Ajustar para exibir tudo** usam transições suaves, interrompidas por um novo gesto.
 
-O **Modo contemplação** reduz os elementos da interface para observar a montagem. Pressione **Esc** para sair.
+As barras laterais de equipamentos e propriedades podem ser expandidas ou recolhidas; no celular, os painéis abrem como gavetas com botão de fechar e toque fora para dispensar. A busca do catálogo encontra equipamentos por nome, função, conector ou sinal. Em dispositivos de toque, pressione e segure um equipamento para movê-lo, ou ative **Mover** para iniciar o arraste imediatamente.
 
 Novas montagens usam **Luz neutra**, fundo **Sépia** e grade de **Pontos**. Ajuste essas opções em **Configurações**. A opção **Luz quente**, em **Iluminação**, acrescenta uma luz suave e estável, sem pulsar com a música. Projetos salvos preservam suas escolhas de apresentação.
+
+A iluminação, o fundo, a grade, o zoom e a posição do canvas também ficam lembrados para a próxima visita no mesmo navegador e endereço.
+
+Em **Configurações**, desative **Avisos de conexão e ajuda contextual** para experimentar conexões incompatíveis sem dicas ou realces. Isso não remove a barreira física que impede conectar plugues diferentes. Com a ajuda ativa, passe o cursor ou foque um controle para ver explicações discretas.
 
 ## Controles dos aparelhos
 
@@ -14,9 +18,13 @@ Os knobs de ajuste mantêm dez passos fixos. A rotação entre os passos tem uma
 
 **RESTAURAR CONFIGURAÇÕES** aparece apenas nos equipamentos com ajustes restauráveis. Caixas passivas e outros modelos sem ajustes próprios não exibem esse botão. Os controles de escuta **SOLO**, **MUTE** e **LIMPAR SOLO E MUTE** continuam disponíveis nas saídas compatíveis.
 
+O botão **Compacto**, no cabeçalho de **Propriedades**, reduz espaçamento e tipografia para mostrar mais ajustes por vez. A escolha fica lembrada.
+
 ## Móveis e bancadas
 
 Na categoria **Móveis**, adicione um rack, nicho ou a **Mesa de Áudio**. Posicione os equipamentos nas prateleiras ou no tampo. Não há atração magnética dos móveis: mantenha o espaço desejado para os pés, respeitando a grade. Os aparelhos compatíveis exibem pezinhos automáticos somente quando há um pequeno espaço entre a base do equipamento e a superfície de apoio. A altura dos pezinhos acompanha esse espaço, sempre atrás do aparelho. Ao encostar na superfície, os pezinhos automáticos desaparecem imediatamente. O posicionamento ocorre sem animação de descida. Nos toca-discos, os pés originais reaparecem; quando o apoio automático é necessário, ele começa no gabinete, sem deixar um vão entre o aparelho e os pés.
+
+**Rack de Áudio** e **Rack com 6 Prateleiras** oferecem vãos livres de 194 px, adequados para equipamentos baixos e médios. **Rack com Vãos Altos** tem quatro vãos livres de 244 px, e **Rack com Vãos Altos · 6 Prateleiras** oferece seis vãos dessa altura para equipamentos médios e altos. Os racks aparecem juntos no catálogo.
 
 Ao arrastar um móvel, todos os aparelhos inteiramente dentro dos vãos ou apoiados nas superfícies acompanham o grupo, incluindo contato direto e espaços de até 20 px. As pilhas sobre esses aparelhos também acompanham o movimento, mesmo com vários níveis. Nichos apoiados em outro móvel levam seu próprio conteúdo. As distâncias relativas são preservadas ao mover e nos limites da área de trabalho; aparelhos próximos sem vínculo de apoio ficam no lugar.
 
@@ -39,7 +47,7 @@ A preferência de **movimento reduzido** do sistema ou navegador é respeitada: 
 
 ## Som e ambiente
 
-O controle dos sons da interface ajusta os efeitos de interação. Para alterar a música, use os volumes e ganhos dos equipamentos.
+O controle **Sons de interação** ajusta os efeitos de botões, encaixes e movimentos ou os silencia. O nível inicial desses efeitos foi elevado. O volume geral de reprodução também foi aumentado; use o volume e os ganhos dos equipamentos para ajustar a escuta da montagem.
 
 O **Ambiente sonoro** acrescenta reverberação à escuta final. Com intensidade zero, esse efeito fica ausente. Ele não é uma previsão acústica de uma sala real.
 

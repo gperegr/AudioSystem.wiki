@@ -44,11 +44,7 @@ O **Kuba Disco 2** é visto totalmente de frente, com conchas simétricas e almo
 
 Conecte o P2 na ponta do cabo, abaixo do divisor em Y, a uma saída de fones. A escuta desse modelo não adiciona coloração tonal; o desenho não implica reprodução de medições acústicas do produto físico.
 
-O Fone Monitor usa conchas vistas de lado, com a profundidade da carcaça e a almofada voltada para dentro, em vez de mostrar a face externa diretamente.
-
-O **Fone Aberto · Cúpula** também apresenta as conchas de lado. A arte mostra as grades abertas, os aros metálicos e as almofadas espessas com texturas de couro e metal.
-
-Os fones **Over-Ear**, **Over-Ear Studio**, **Clássico Vinyl**, **Max** e **Aberto · Anelar** seguem a mesma vista lateral. Cada um preserva seu acabamento, com o casco, as articulações, a grade e a profundidade das almofadas visíveis.
+Os fones, com exceção do Kuba Disco 2, usam vista frontal e conchas vistas de lado, com a profundidade da carcaça e a almofada voltada para dentro. As proporções são compactas no suporte comum, e cada arco, articulação, grade e espuma mantém detalhes próprios. O **Monitor** tem couro com pregas, hastes articuladas e conchas texturizadas; o **Aberto · Cúpula** combina aros metálicos, grade aberta e almofadas espessas; o **Planar** usa grandes conchas gradeadas e arco acolchoado. O **Studio**, **Clássico Vinyl**, **Max**, **Aberto · Anelar** e **Over-Ear** também mantêm construção e acabamento individuais.
 
 ## Fones e impedância
 

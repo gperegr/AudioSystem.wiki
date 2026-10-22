@@ -8,18 +8,18 @@ Uma tela ampla facilita montar sistemas maiores. Em telas de toque, abra os pain
 
 ## Celular e tablet
 
-Use **Equipamentos** e **Propriedades**, na barra superior, para abrir os painéis sobre o canvas. Feche pelo botão do painel ou toque fora dele. O catálogo apresenta duas colunas; tocar no nome adiciona o aparelho e ajusta o enquadramento para mantê-lo visível acima da barra de ferramentas. Arraste pelo ícone para escolher a posição manualmente.
+Use **Equipamentos** e **Propriedades**, na barra superior, para abrir os painéis sobre o canvas. O botão de fechar permanece visível enquanto você rola o painel; toque fora dele para dispensá-lo. O catálogo apresenta duas colunas; tocar no nome adiciona o aparelho e ajusta o enquadramento para mantê-lo visível acima da barra de ferramentas. Arraste pelo ícone para escolher a posição manualmente. A busca também aceita função, conector e tipo de sinal.
 
-Use dois dedos para mover e dar zoom. Para mover um equipamento no toque, pressione-o por um instante e só então arraste; um movimento iniciado antes desse tempo fica disponível para passar fios sem pegar o aparelho. Os controles inferiores, as configurações e os painéis se adaptam a retrato, paisagem e à altura disponível quando o teclado abre. Os campos de busca e ajustes têm tamanho adequado ao toque. Tablets com tela de toque também usam esses painéis em paisagem; a interface de desktop mantém o layout original.
+Use dois dedos para mover e dar zoom. Para mover um equipamento no toque, pressione-o por um instante e só então arraste; um movimento iniciado antes desse tempo fica disponível para passar fios sem pegar o aparelho. O botão **Mover** ativa o arraste imediato. Os controles inferiores, as configurações e os painéis se adaptam a retrato, paisagem e à altura disponível quando o teclado abre. Os campos de busca e ajustes têm tamanho adequado ao toque. Tablets com tela de toque também usam esses painéis em paisagem; a interface de desktop mantém o layout original.
 
 ## Conheça a tela
 
 | Área | Como usar |
 | --- | --- |
-| Catálogo | Busque aparelhos e arraste-os para a montagem. No toque, toque no nome para adicionar. |
+| Catálogo | Busque por nome, função, conector ou sinal e arraste aparelhos para a montagem. No toque, toque no nome para adicionar. |
 | Área de montagem | Organize os aparelhos e arraste entre conectores para criar cabos. |
 | Painel lateral | Selecione um aparelho para ver informações e alterar seus ajustes. |
-| Configurações | Ajuste a iluminação, o fundo e a grade e acesse os recursos de projeto. |
+| Configurações | Ajuste iluminação, fundo, grade, sons de interação e ajuda de conexões; acesse os recursos de projeto. |
 
 Knobs e faders podem ser arrastados. Os controles compatíveis aceitam teclado quando estão em foco. Comece com ajustes baixos e altere um parâmetro de cada vez.
 
