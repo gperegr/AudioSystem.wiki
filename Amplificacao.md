@@ -40,7 +40,13 @@ Antes de acrescentar caixas, leia [Potência e impedância](Potencia-e-impedanci
 
 Combina uma fonte interna, entrada RCA de linha e amplificação estéreo de 40 W por canal / 8 Ω na simulação. Ligue caixas passivas a **SPEAKERS L/R**; **PRE OUT** mantém volume variável. A conexão de fones P2 silencia as caixas automaticamente.
 
-O grande disco superior iluminado controla o volume em dez passos, com transição suave. Um duplo clique silencia. A tela colorida mostra título, artista, álbum e capa de MP3/FLAC quando disponíveis, tempo, progresso e volume. O menu frontal escolhe **Música** (demonstração ou arquivo próprio) ou **Linha**. Os botões permitem reprodução/pausa e deslocamento de 10 segundos. Os dados PCM exibidos vêm do áudio decodificado pelo navegador; a fonte interna não acessa serviços externos de streaming.
+A vista é totalmente frontal, sem mostrar o plano superior do chassi. O grande disco superior iluminado aparece em perfil; suas ranhuras e um indicador lateral acompanham a rotação durante o ajuste. O botão fica atrás de todo o housing e da face frontal, que cobrem sua parte inferior; a borda exposta continua acessível para arraste e duplo clique. Todo o conjunto, incluindo botão, gabinete, conectores e pés, ocupa a altura alta de 240 px. Ele controla o volume em dez passos, com transição suave. Um duplo clique silencia. A tela colorida mostra título, artista, álbum e capa quadrada de MP3/FLAC quando disponíveis, tempo, progresso e volume. O menu frontal escolhe **Música** (demonstração ou arquivo próprio) ou **Linha**. Os botões permitem reprodução/pausa e deslocamento de 10 segundos. Os dados PCM exibidos vêm do áudio decodificado pelo navegador; a fonte interna não acessa serviços externos de streaming.
+
+O menu Música/Linha tem ícones e legendas centralizados. O botão de play mantém o triângulo fixo e se ilumina enquanto reproduz. Na tela **Linha**, o espectro azul mostra a entrada **L** e o laranja a entrada **R**, com escala logarítmica de frequência e atualização conforme o áudio real de cada canal. As leituras são da entrada RCA, antes do volume e do mute. Desligar o equipamento zera os gráficos. As saídas de caixas ficam sem brilho decorativo.
+
+![Menu de entradas do streamer](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/streamer-menu-input.png)
+
+![Espectros independentes L/R na entrada de linha](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/streamer-linha-espectros.png)
 
 ## Integrado · Essencial
 

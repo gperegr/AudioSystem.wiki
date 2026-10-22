@@ -6,6 +6,12 @@ Se você recebeu um endereço da aplicação, abra-o em um navegador atualizado.
 
 Uma tela ampla facilita montar sistemas maiores. Em telas de toque, abra os painéis pelos botões de equipamentos e propriedades.
 
+## Celular e tablet
+
+Use **Equipamentos** e **Propriedades**, na barra superior, para abrir os painéis sobre o canvas. Feche pelo botão do painel ou toque fora dele. O catálogo apresenta duas colunas; tocar no nome adiciona o aparelho e ajusta o enquadramento para mantê-lo visível acima da barra de ferramentas. Arraste pelo ícone para escolher a posição manualmente.
+
+Use dois dedos para mover e dar zoom. Para mover um equipamento no toque, pressione-o por um instante e só então arraste; um movimento iniciado antes desse tempo fica disponível para passar fios sem pegar o aparelho. Os controles inferiores, as configurações e os painéis se adaptam a retrato, paisagem e à altura disponível quando o teclado abre. Os campos de busca e ajustes têm tamanho adequado ao toque. Tablets com tela de toque também usam esses painéis em paisagem; a interface de desktop mantém o layout original.
+
 ## Conheça a tela
 
 | Área | Como usar |

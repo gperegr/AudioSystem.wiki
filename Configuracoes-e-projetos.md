@@ -16,13 +16,15 @@ Os knobs de ajuste mantêm dez passos fixos. A rotação entre os passos tem uma
 
 ## Móveis e bancadas
 
-Na categoria **Móveis**, adicione um rack, nicho ou a **Mesa de Áudio**. Aproxime a base de um equipamento de uma prateleira ou tampo para encaixá-lo. Os aparelhos compatíveis exibem pezinhos automáticos somente quando há um pequeno espaço entre a base do equipamento e a superfície de apoio. A altura dos pezinhos acompanha esse espaço, sempre atrás do aparelho. Ao encostar na superfície, os pezinhos automáticos desaparecem imediatamente. O encaixe ocorre sem animação de descida. Nos toca-discos, os pés originais reaparecem; quando o apoio automático é necessário, ele começa no gabinete, sem deixar um vão entre o aparelho e os pés.
+Na categoria **Móveis**, adicione um rack, nicho ou a **Mesa de Áudio**. Posicione os equipamentos nas prateleiras ou no tampo. Não há atração magnética dos móveis: mantenha o espaço desejado para os pés, respeitando a grade. Os aparelhos compatíveis exibem pezinhos automáticos somente quando há um pequeno espaço entre a base do equipamento e a superfície de apoio. A altura dos pezinhos acompanha esse espaço, sempre atrás do aparelho. Ao encostar na superfície, os pezinhos automáticos desaparecem imediatamente. O posicionamento ocorre sem animação de descida. Nos toca-discos, os pés originais reaparecem; quando o apoio automático é necessário, ele começa no gabinete, sem deixar um vão entre o aparelho e os pés.
+
+Ao arrastar um móvel, todos os aparelhos inteiramente dentro dos vãos ou apoiados nas superfícies acompanham o grupo, incluindo contato direto e espaços de até 20 px. As pilhas sobre esses aparelhos também acompanham o movimento, mesmo com vários níveis. Nichos apoiados em outro móvel levam seu próprio conteúdo. As distâncias relativas são preservadas ao mover e nos limites da área de trabalho; aparelhos próximos sem vínculo de apoio ficam no lugar.
 
 Para personalizar a bancada:
 
 1. Selecione a **Mesa de Áudio** e abra **Ambiente da bancada** no painel lateral.
 2. Em **Superfície**, escolha **Madeira**, **Feltro** ou **Estúdio**. O controle **Material** continua disponível para a estrutura do móvel.
-3. Marque ou desmarque **Fundo discreto**.
+3. Marque ou desmarque **Painel acústico**.
 4. Ative separadamente **Discos**, **Capas**, **CDs** e **Luminária**; é possível combinar os objetos ou deixar a bancada sem decoração.
 
 O acessório **Discos** mostra um LP, e **Capas** traz capas de tamanho correspondente. **CDs** mostra um disco menor em estojo transparente; a **Luminária** tem base e haste articulada. Os objetos ficam apoiados visualmente no tampo.
@@ -62,3 +64,6 @@ Se aparecer um aviso sobre áudio ou conexões, confira a fonte, os cabos e o no
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+
+
+Na categoria **Móveis**, os painéis acústicos **Horizontal** e **Vertical** medem **760 × 760 px**, seguindo a largura padrão dos equipamentos. A espuma grafite tem frisos em relevo; na Mesa de Áudio, o painel combina módulos com orientações alternadas. Os painéis ficam atrás dos aparelhos e suas posições acompanham o projeto salvo.

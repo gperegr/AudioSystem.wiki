@@ -44,6 +44,8 @@ O **Kuba Disco 2** é visto totalmente de frente, com conchas simétricas e almo
 
 Conecte o P2 na ponta do cabo, abaixo do divisor em Y, a uma saída de fones. A escuta desse modelo não adiciona coloração tonal; o desenho não implica reprodução de medições acústicas do produto físico.
 
+O Fone Monitor usa conchas vistas de lado, com a profundidade da carcaça e a almofada voltada para dentro, em vez de mostrar a face externa diretamente.
+
 ## Fones e impedância
 
 A impedância dos fones influencia a interação com a saída. Só o valor em ohms não informa o volume percebido ou a qualidade. Use uma saída PHONES adequada e evite presumir que um adaptador transforme LINE em amplificador de fones.
