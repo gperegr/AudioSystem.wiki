@@ -4,7 +4,7 @@
 
 Em **Configurações**, ajuste o tema e a grade da área de montagem. Ao arrastar, o equipamento acompanha o cursor com uma sombra discreta. A roda do mouse aproxima ou afasta mantendo o ponto sob o cursor. **Centralizar** e **Ajustar para exibir tudo** usam transições suaves, interrompidas por um novo gesto.
 
-As barras laterais de equipamentos e propriedades podem ser expandidas ou recolhidas; no celular, os painéis abrem como gavetas com botão de fechar e toque fora para dispensar. A busca do catálogo encontra equipamentos por nome, função, conector ou sinal. Em dispositivos de toque, pressione e segure um equipamento para movê-lo, ou ative **Mover** para iniciar o arraste imediatamente.
+As barras laterais de equipamentos e propriedades podem ser expandidas ou recolhidas; no celular, os painéis abrem como gavetas com botão de fechar e toque fora para dispensar. A busca do catálogo encontra equipamentos por nome, função, conector ou sinal. Em dispositivos de toque, pressione e segure um equipamento para movê-lo, ou ative **Modo Touch** para arrastar imediatamente. O controle só aparece em dispositivos de toque.
 
 Novas montagens usam **Luz neutra**, fundo **Sépia** e grade de **Pontos**. Ajuste essas opções em **Configurações**. A opção **Luz quente**, em **Iluminação**, acrescenta uma luz suave e estável, sem pulsar com a música. Projetos salvos preservam suas escolhas de apresentação.
 
