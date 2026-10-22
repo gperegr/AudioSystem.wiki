@@ -10,7 +10,7 @@ Novas montagens usam **Luz neutra**, fundo **Sépia** e grade de **Pontos**. Aju
 
 A iluminação, o fundo, a grade, o zoom e a posição do canvas também ficam lembrados para a próxima visita no mesmo navegador e endereço.
 
-Em **Configurações**, desative **Avisos de conexão e ajuda contextual** para experimentar conexões incompatíveis sem dicas ou realces. Isso não remove a barreira física que impede conectar plugues diferentes. Com a ajuda ativa, passe o cursor ou foque um controle para ver explicações discretas.
+Em **Configurações**, desative **Avisos de conexão e ajuda contextual** para experimentar conexões incompatíveis sem dicas ou realces. Isso não remove a barreira física que impede conectar plugues diferentes. Com a ajuda ativa, as explicações de mouseover aparecem após um segundo sobre o item; ao navegar pelo teclado, elas aparecem ao focar o controle.
 
 ## Controles dos aparelhos
 
