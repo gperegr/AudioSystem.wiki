@@ -56,6 +56,23 @@ Pré compacto de metal escovado com quatro entradas de linha, seleção rotativa
 
 O modulômetro acompanha o áudio real nas saídas, em dBFS, com agulhas independentes: preta para L e vermelha para R. A resposta tem inércia e respeita movimento reduzido. Configurações e ganho acompanham o projeto salvo.
 
+## Pré · Vidro Clássico
+
+![Pré · Vidro Clássico no simulador](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/pre-vidro-classico.png)
+
+Painel de vidro preto com inscrições verdes discretas, tampas laterais de alumínio escovado, cinco knobs prateados canelados e oito alavancas metálicas. A iluminação é estável e acompanha a chave POWER. Os knobs de ajuste mantêm dez passos com transição suave; o seletor possui quatro posições.
+
+Conecte uma fonte às entradas estéreo **AUX**, **TUNER**, **TAPE** ou **PHONO** e selecione-a em INPUT. PHONO aplica ganho e equalização RIAA; use uma saída PHONO de toca-discos nessa entrada. Ligue **LINE OUT**, com volume variável, a uma potência ou caixas ativas.
+
+- **BASS / TREBLE / BALANCE:** graves, agudos e balanço entre L/R.
+- **MONO:** combina os canais; **PHASE:** inverte a polaridade dos dois canais; **MUTE:** silencia.
+- **LOW FILTER:** atenua a região abaixo de 35 Hz.
+- **HIGH FILTER:** suaviza a região acima de 7 kHz.
+- **LOUDNESS:** reforça discretamente graves e agudos, com maior efeito em volumes baixos.
+- **TONE DEFEAT:** ignora os ajustes de graves e agudos; filtros e loudness continuam ativos.
+
+As funções atuam no áudio real da simulação. A coloração suave é uma interpretação sonora, sem compromisso com medições de um aparelho físico. Seleção, volume, tonalidade, balanço e todas as chaves acompanham o projeto salvo. **Restaurar Configurações** repõe a entrada AUX, volume 8/10, ajustes centrais e chaves de processamento desligadas. As animações respeitam movimento reduzido.
+
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)

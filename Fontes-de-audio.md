@@ -38,7 +38,9 @@ Use o botão **Abrir tampa**, no canto superior direito do aparelho, para levant
 
 ## Toca-discos Tangencial
 
-A vista frontal elevada mostra o carro com dois braços paralelos e o prato com tiras radiais. Escolha **30 cm · LP**, **17 cm · Single** ou **Sem disco** no painel lateral. INICIAR detecta o diâmetro simulado, escolhe 33⅓ ou 45 rpm e baixa a agulha antes de liberar áudio. Sem disco, o braço retorna sem tocar.
+![Toca-discos Tangencial em vista totalmente frontal](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/toca-discos-tangencial-frontal.png)
+
+A vista totalmente frontal mostra o prato e o disco em perfil, o carro sobre a guia horizontal e as extremidades dos dois braços paralelos: leitura e detecção. Os comandos e os ajustes finos ficam na face vertical de alumínio escovado, com moldura de madeira. O aro do prato indica a rotação discretamente, sem girar o perfil do disco. Escolha **30 cm · LP**, **17 cm · Single** ou **Sem disco** no painel lateral. INICIAR detecta o diâmetro simulado, escolhe 33⅓ ou 45 rpm e baixa a agulha antes de liberar áudio. Sem disco, o braço retorna sem tocar.
 
 As teclas de velocidade alteram a rotação; os ajustes finos frontais guardam correções independentes de até ±3%. Elevar a agulha pausa a leitura, mantendo o prato girando. Segure as setas para mover o carro; Shift acelera. Baixar retoma a escuta. PARAR ou o fim da faixa eleva e retorna o braço e para o motor. A tampa abre para trás. Disco, velocidade, ajustes e tampa são salvos; a restauração mantém o aparelho em repouso.
 

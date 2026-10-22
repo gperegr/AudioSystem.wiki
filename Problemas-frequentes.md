@@ -3,10 +3,16 @@
 ## Não há som
 
 1. Clique ou toque na aplicação e inicie a reprodução. O navegador pode bloquear áudio até a primeira interação.
-2. Confira a saída de áudio e o volume do computador, além de verificar se a aba está silenciada.
+2. Confira a saída de áudio e o volume de mídia do dispositivo, além de verificar se a aba está silenciada.
 3. Veja se fonte, amplificador e caixas ativas estão ligados.
 4. Confira volume, ganho, mute e entrada selecionada.
 5. Siga o percurso da fonte à escuta. Procure conexões ausentes, sinais inadequados e avisos de proteção.
+
+## Safari no iPhone ou iPad
+
+Toque em **Reproduzir** na fonte para ativar o áudio. O desbloqueio responde ao fim do toque, clique e teclado e funciona mesmo com os sons de interação desligados. A aplicação solicita uma sessão de reprodução de mídia no Safari compatível; versões antigas usam um áudio silencioso local para selecionar a mesma rota de mídia, sem alterar o circuito de som da montagem.
+
+Ao voltar de outra aba ou desbloquear a tela, a aplicação tenta retomar a sessão se ela já tinha sido ativada. Se o sistema mantiver o áudio bloqueado, toque novamente em Reproduzir. Confira o volume de mídia e se a saída selecionada está nos alto-falantes, fones ou em outro dispositivo Bluetooth/AirPlay. As fontes de um projeto restaurado começam pausadas.
 
 ## Só um lado toca
 

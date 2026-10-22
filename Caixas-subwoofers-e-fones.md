@@ -38,7 +38,9 @@ SUB/LFE é uma função de áudio mono em nível de linha. Não ligue essa saíd
 
 ## Fone com arco de madeira
 
-O **Kuba Disco 2** oferece arco clássico de madeira laminada, trilhos de regulagem, conchas com relevos concêntricos e almofadas XL costuradas. Selecione Tauari, Nogueira ou Ébano no painel lateral. O acabamento acompanha o projeto salvo.
+![Fone de arco de madeira em vista frontal, com encaixes centralizados e suporte comum](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/fone-arco-madeira-frontal.png)
+
+O **Kuba Disco 2** é visto totalmente de frente, com conchas simétricas e almofadas voltadas para dentro, e usa o mesmo suporte de madeira dos demais fones. Oferece arco clássico de madeira laminada, trilhos de regulagem que acompanham a curvatura do arco, encaixes laterais alinhados ao centro das conchas, conchas com relevos concêntricos e almofadas XL costuradas. Selecione Tauari, Nogueira ou Ébano no painel lateral. O acabamento acompanha o projeto salvo.
 
 Conecte o P2 na ponta do cabo, abaixo do divisor em Y, a uma saída de fones. A escuta desse modelo não adiciona coloração tonal; o desenho não implica reprodução de medições acústicas do produto físico.
 
