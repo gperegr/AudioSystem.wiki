@@ -34,6 +34,28 @@ O modelo valvulado tem aquecimento visual e entrada progressiva do áudio. Esse 
 
 Antes de acrescentar caixas, leia [Potência e impedância](Potencia-e-impedancia).
 
+## Streamer Integrado
+
+![Streamer Integrado no simulador](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/streamer-integrado.png)
+
+Combina uma fonte interna, entrada RCA de linha e amplificação estéreo de 40 W por canal / 8 Ω na simulação. Ligue caixas passivas a **SPEAKERS L/R**; **PRE OUT** mantém volume variável. A conexão de fones P2 silencia as caixas automaticamente.
+
+O grande disco superior iluminado controla o volume em dez passos, com transição suave. Um duplo clique silencia. A tela colorida mostra título, artista, álbum e capa de MP3/FLAC quando disponíveis, tempo, progresso e volume. O menu frontal escolhe **Música** (demonstração ou arquivo próprio) ou **Linha**. Os botões permitem reprodução/pausa e deslocamento de 10 segundos. Os dados PCM exibidos vêm do áudio decodificado pelo navegador; a fonte interna não acessa serviços externos de streaming.
+
+## Integrado · Essencial
+
+![Integrado · Essencial no simulador](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/integrado-essencial.png)
+
+Modelo cinza-oliva com controles de plástico, 20 W por canal / 8 Ω nominais, entradas AUX, TUNER, TAPE e PHONO. Graves, agudos e balanço são independentes. **TONE DEFEAT** ignora a tonalidade; **LOUDNESS** reforça graves e agudos em volumes baixos; **MONO** combina L/R. Os pequenos LEDs acompanham a potência simulada entregue às caixas.
+
+## Pré · Precisão
+
+![Pré · Precisão no simulador](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/pre-precisao.png)
+
+Pré compacto de metal escovado com quatro entradas de linha, seleção rotativa, volume, balanço e saída RCA estéreo para potência ou caixas ativas. A chave **GAIN** alterna 0, +6 e +12 dB. As outras chaves selecionam MUTE, MONO e PHASE (inversão de polaridade).
+
+O modulômetro acompanha o áudio real nas saídas, em dBFS, com agulhas independentes: preta para L e vermelha para R. A resposta tem inércia e respeita movimento reduzido. Configurações e ganho acompanham o projeto salvo.
+
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)

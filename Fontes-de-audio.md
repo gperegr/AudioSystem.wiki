@@ -36,6 +36,16 @@ O **PITCH** ajusta a velocidade de reprodução entre −8% e +8%. Arraste o cur
 
 Use o botão **Abrir tampa**, no canto superior direito do aparelho, para levantar a tampa de acrílico para trás, a partir das dobradiças na borda traseira. O mesmo botão passa a indicar **Fechar tampa**. A posição da tampa acompanha o projeto salvo.
 
+## Toca-discos Tangencial
+
+A vista frontal elevada mostra o carro com dois braços paralelos e o prato com tiras radiais. Escolha **30 cm · LP**, **17 cm · Single** ou **Sem disco** no painel lateral. INICIAR detecta o diâmetro simulado, escolhe 33⅓ ou 45 rpm e baixa a agulha antes de liberar áudio. Sem disco, o braço retorna sem tocar.
+
+As teclas de velocidade alteram a rotação; os ajustes finos frontais guardam correções independentes de até ±3%. Elevar a agulha pausa a leitura, mantendo o prato girando. Segure as setas para mover o carro; Shift acelera. Baixar retoma a escuta. PARAR ou o fim da faixa eleva e retorna o braço e para o motor. A tampa abre para trás. Disco, velocidade, ajustes e tampa são salvos; a restauração mantém o aparelho em repouso.
+
+## Streamer com amplificação
+
+O **Streamer Integrado** fica em **Amplificadores integrados**. Usa demonstração ou arquivo próprio e pode alimentar caixas passivas diretamente. A tela exibe metadados e capa de MP3/FLAC quando presentes, progresso, tempo e volume. Consulte [Amplificação](Amplificacao) para entradas, saídas e operação.
+
 ## Movimento do prato e dos rolos
 
 O prato do toca-discos acelera ao iniciar e desacelera gradualmente ao parar. Esse breve movimento após a parada é visual; não significa que a fonte continua reproduzindo áudio.

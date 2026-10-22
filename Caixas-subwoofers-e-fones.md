@@ -36,6 +36,12 @@ O crossover determina a região de frequências destinada ao sub. Comece com vol
 
 SUB/LFE é uma função de áudio mono em nível de linha. Não ligue essa saída diretamente a um sub passivo que exige amplificação.
 
+## Fone com arco de madeira
+
+O **Kuba Disco 2** oferece arco clássico de madeira laminada, trilhos de regulagem, conchas com relevos concêntricos e almofadas XL costuradas. Selecione Tauari, Nogueira ou Ébano no painel lateral. O acabamento acompanha o projeto salvo.
+
+Conecte o P2 na ponta do cabo, abaixo do divisor em Y, a uma saída de fones. A escuta desse modelo não adiciona coloração tonal; o desenho não implica reprodução de medições acústicas do produto físico.
+
 ## Fones e impedância
 
 A impedância dos fones influencia a interação com a saída. Só o valor em ohms não informa o volume percebido ou a qualidade. Use uma saída PHONES adequada e evite presumir que um adaptador transforme LINE em amplificador de fones.
