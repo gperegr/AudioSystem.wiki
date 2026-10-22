@@ -48,6 +48,8 @@ O Fone Monitor usa conchas vistas de lado, com a profundidade da carcaça e a al
 
 O **Fone Aberto · Cúpula** também apresenta as conchas de lado. A arte mostra as grades abertas, os aros metálicos e as almofadas espessas com texturas de couro e metal.
 
+Os fones **Over-Ear**, **Over-Ear Studio**, **Clássico Vinyl**, **Max** e **Aberto · Anelar** seguem a mesma vista lateral. Cada um preserva seu acabamento, com o casco, as articulações, a grade e a profundidade das almofadas visíveis.
+
 ## Fones e impedância
 
 A impedância dos fones influencia a interação com a saída. Só o valor em ohms não informa o volume percebido ou a qualidade. Use uma saída PHONES adequada e evite presumir que um adaptador transforme LINE em amplificador de fones.
