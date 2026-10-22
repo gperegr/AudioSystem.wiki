@@ -7,7 +7,7 @@ Em caixas e fones com este painel, a curva mostra o perfil tonal aplicado pelo m
 - O eixo horizontal vai de **20 Hz a 20 kHz**, em escala logarítmica.
 - O eixo vertical mostra ganho relativo em **dB**; confira seus limites, que podem variar por modelo.
 - Acima de **0 dB** há reforço; abaixo há atenuação; a linha de zero é neutra.
-- **L = R** significa que o mesmo perfil é aplicado aos dois canais. Não significa que a música dos dois canais seja idêntica.
+- O mesmo perfil tonal é aplicado aos dois canais sem misturar o áudio L/R.
 - O gráfico é o perfil do modelo, não um espectro da música em reprodução e nem a resposta medida de um produto físico.
 
 ## O que cada bolinha resume
