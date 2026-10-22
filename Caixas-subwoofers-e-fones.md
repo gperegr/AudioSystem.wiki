@@ -46,6 +46,8 @@ Conecte o P2 na ponta do cabo, abaixo do divisor em Y, a uma saída de fones. A 
 
 O Fone Monitor usa conchas vistas de lado, com a profundidade da carcaça e a almofada voltada para dentro, em vez de mostrar a face externa diretamente.
 
+O **Fone Aberto · Cúpula** também apresenta as conchas de lado. A arte mostra as grades abertas, os aros metálicos e as almofadas espessas com texturas de couro e metal.
+
 ## Fones e impedância
 
 A impedância dos fones influencia a interação com a saída. Só o valor em ohms não informa o volume percebido ou a qualidade. Use uma saída PHONES adequada e evite presumir que um adaptador transforme LINE em amplificador de fones.
