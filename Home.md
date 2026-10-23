@@ -46,8 +46,10 @@ flowchart LR
 
 O painel direito tem largura fixa, usa o nome do aparelho no topo e recolhe pela seta ao lado de Configurações. Os guias incluem os ícones atuais de ruído/oscilação, o ganho inicial de 5/10 das potências e a referência comum entre indicadores e curvas de assinatura.
 
+O fundo **Cenário** oferece cinco salas ilustradas, pisos selecionáveis e iluminação própria. Equipamentos e móveis conservam a vista frontal, com profundidade concentrada nos controles e sombras. O cenário e o piso respondem ao deslocamento e ao zoom do canvas com paralaxe; o ponto de luz móvel fica na categoria **DEBUG** para testes. Consulte [Configurações e projetos](Configuracoes-e-projetos).
+
 ## Como interpretar a simulação
 
 Os aparelhos têm comportamentos aproximados. Os números não medem equipamentos físicos nem preveem o volume acústico da sala. Comece com o volume do computador baixo e use as especificações dos fabricantes ao montar um sistema real.
 
-As imagens são capturas da versão revisada em **22 de outubro de 2026**. Os diagramas representam caminhos de sinal, não instruções de fiação de equipamentos físicos. Para voltar ao projeto, abra o [README](https://github.com/gperegr/AudioSystem#readme).
+As imagens são capturas da interface em **22 de outubro de 2026** e podem mostrar o visual anterior aos cenários. Os diagramas representam caminhos de sinal, não instruções de fiação de equipamentos físicos. Para voltar ao projeto, abra o [README](https://github.com/gperegr/AudioSystem#readme).

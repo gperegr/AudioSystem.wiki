@@ -19,7 +19,7 @@ Use dois dedos para mover e dar zoom. Para mover um equipamento no toque, pressi
 | Catálogo | Busque por nome, função, conector ou sinal e arraste aparelhos para a montagem. No toque, toque no nome para adicionar. |
 | Área de montagem | Organize os aparelhos e arraste entre conectores para criar cabos. |
 | Painel lateral | Selecione um aparelho: o título mostra seu nome, e os ajustes aparecem em espaçamento compacto fixo. |
-| Configurações | Ajuste iluminação, fundo, grade, sons de interação e ajuda de conexões; acesse os recursos de projeto. |
+| Configurações | Escolha fundo, cenário, piso, grade, sons de interação e ajuda de conexões; acesse os recursos de projeto. |
 
 Knobs e faders podem ser arrastados. Os controles compatíveis aceitam teclado quando estão em foco. Comece com ajustes baixos e altere um parâmetro de cada vez.
 

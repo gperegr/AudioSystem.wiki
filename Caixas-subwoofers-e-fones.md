@@ -26,7 +26,7 @@ As caixas e os fones apresentam diferenças de equilíbrio entre graves, médios
 
 ![Bookshelf Coaxial com conjunto de alto-falantes exposto](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/bookshelf-coaxial.png)
 
-As Bookshelf Coaxial e Tweeter Superior, a Caixa Ativa Precisão e os três modelos de piso ficam sem grade. Nos modelos com grade removível, use a própria grade ou a opção do menu para retirar e recolocar.
+As Bookshelf Coaxial e Tweeter Superior, a Caixa Ativa Precisão e os três modelos de piso ficam sem grade. Nos modelos com grade removível, clique na grade para retirá-la. Depois, use o pequeno botão quadrado com ícone de grade no gabinete ou a opção do painel para recolocá-la.
 
 ![Caixa Ativa Vintage com tecido e gabinete de madeira](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/caixa-vintage.png)
 

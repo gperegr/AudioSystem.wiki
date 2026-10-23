@@ -8,9 +8,13 @@ No desktop, recolha o catálogo pela seta no seu cabeçalho e reabra pela alça.
 
 Os menus mantêm a rolagem nativa por toque e também oferecem suavidade e inércia com a roda do mouse. Nas extremidades, os itens acompanham um leve recuo elástico antes de retornar ao lugar.
 
-Novas montagens usam **Luz neutra**, fundo **Sépia** e grade de **Pontos**. Ajuste essas opções em **Configurações**. A opção **Luz quente**, em **Iluminação**, acrescenta uma luz suave e estável, sem pulsar com a música. Projetos salvos preservam suas escolhas de apresentação.
+Novas montagens usam **Cenário** como fundo, **Estúdio** como ambiente, piso de **Madeira** e grade de **Pontos**. Em **Configurações → Fundo**, os outros fundos são **Claro**, **Grafite**, **Azul noturno** e **Sépia**. Ao escolher **Cenário**, aparecem os menus **Cenário** e **Piso**. Há cinco ambientes: **Estúdio**, **Sala de audição**, **Loft**, **Biblioteca Hi-Fi** e **Sala noturna**. O piso pode ser **Madeira**, **Carpete**, **Concreto** ou **Sem piso**.
 
-A iluminação, o fundo, a grade, o zoom e a posição do canvas também ficam lembrados para a próxima visita no mesmo navegador e endereço.
+Cada ambiente ilustrado tem pontos de luz próprios, com cor e intensidade adequadas a luminárias, janelas e outros detalhes. As luzes criam reflexos e sombras nos controles, equipamentos e móveis. Knobs, teclas, sliders e plugues usam alturas distintas e uma pequena sombra de contato. Prateleiras e laterais escurecem o interior dos móveis; aparelhos colocados nos vãos permanecem visualmente à frente do fundo do rack. O efeito é visual e mantém a vista frontal e as conexões de áudio.
+
+Ao deslocar ou ampliar o canvas, o cenário, os detalhes da sala e o piso acompanham a navegação em velocidades diferentes dos equipamentos. O movimento do cursor sozinho não altera essa paralaxe. O piso encontra a parede sem desaparecer em um degradê; os equipamentos podem avançar um pouco sobre ele, mas permanecem dentro dos limites da área de montagem.
+
+O ponto de luz móvel é opcional: adicione **Ponto de luz · Teste** na categoria **DEBUG**, ao lado de **Modelo · Controles**. Arraste-o, ajuste cor e intensidade no próprio objeto e use clique duplo para alternar a comparação visual. Os pontos de luz do cenário continuam disponíveis sem esse objeto. Fundo, cenário, piso, grade, zoom e posição do canvas também ficam lembrados para a próxima visita no mesmo navegador e endereço; projetos salvos preservam essas escolhas.
 
 Em **Configurações**, desative **Orientação de conexões** para experimentar conexões incompatíveis sem dicas ou realces. Isso não remove a barreira física que impede conectar plugues diferentes. Com a ajuda ativa, as explicações de mouseover aparecem após um segundo sobre o item; ao navegar pelo teclado, elas aparecem ao focar o controle.
 
