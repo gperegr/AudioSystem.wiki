@@ -111,3 +111,5 @@ O status de salvamento informa quando não foi possível confirmar o áudio arma
 ---
 
 [Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+
+A **Luminária pendente** fica na categoria Móveis. Arraste-a pela cúpula; o cabo se estende automaticamente até o teto do cenário. A lâmpada de filamento emite luz amarela intensa, e a cúpula bloqueia a incidência acima e fora da abertura inferior. A posição é salva com o projeto.
