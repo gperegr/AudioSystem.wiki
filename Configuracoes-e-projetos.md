@@ -14,7 +14,7 @@ Cada ambiente ilustrado é vetorial. Paredes, madeira, painéis acústicos, tijo
 
 O visual combina materiais mid-century com desenho vetorial de jogo indie, iluminação âmbar e profundidade discreta. O fundo mantém contraste e nitidez ligeiramente menores que os equipamentos para destacar knobs, botões e displays.
 
-Ao deslocar ou ampliar o canvas, o cenário, os detalhes da sala e o piso acompanham a navegação em velocidades diferentes dos equipamentos. O movimento do cursor sozinho não altera essa paralaxe. A sala e o piso têm cerca de 20% mais área útil, sem alterar as dimensões dos móveis e equipamentos. O piso encontra a parede sem desaparecer em um degradê; os equipamentos podem avançar um pouco sobre ele, mas permanecem dentro dos limites da área de montagem.
+Ao deslocar ou ampliar o canvas, o cenário, os detalhes da sala e o piso acompanham a navegação em velocidades diferentes dos equipamentos. O movimento do cursor sozinho não altera essa paralaxe. A arte da sala e do piso cobre uma área maior para permitir zoom-out de 50% em telas amplas, sem alterar as dimensões dos móveis e equipamentos. O piso encontra a parede sem desaparecer em um degradê; os equipamentos podem avançar um pouco sobre ele, mas permanecem dentro dos limites da área de montagem.
 
 O ponto de luz móvel é opcional: adicione **Ponto de luz · Teste** na categoria **DEBUG**, ao lado de **Modelo · Controles**. Arraste-o, ajuste cor e intensidade no próprio objeto e use clique duplo para alternar a comparação visual. Os pontos de luz do cenário continuam disponíveis sem esse objeto. Fundo, cenário, hora do dia, piso, grade, zoom e posição do canvas também ficam lembrados para a próxima visita no mesmo navegador e endereço; projetos salvos preservam essas escolhas.
 
