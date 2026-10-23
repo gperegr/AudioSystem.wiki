@@ -43,7 +43,7 @@ Para personalizar a bancada:
 3. Marque **Painel acústico** se quiser adicioná-lo; a mesa começa sem esse painel.
 4. Ative separadamente **Discos**, **Capas**, **CDs** e **Luminária**; é possível combinar os objetos ou deixar a bancada sem decoração.
 
-O acessório **Discos** mostra um LP, e **Capas** traz capas de tamanho correspondente. **CDs** mostra um disco menor em estojo transparente; a **Luminária** tem base e haste articulada. Os objetos ficam apoiados visualmente no tampo.
+O acessório **Discos** mostra um LP, e **Capas** traz capas de tamanho correspondente. **CDs** mostra um disco menor em estojo transparente; a **Luminária** tem base e haste articulada. Os objetos ficam apoiados visualmente no tampo. Ao ativar a Luminária, ela emite uma luz amarela intensa que acompanha a mesa e afeta reflexos e sombras dos equipamentos; ao removê-la, a fonte de luz desaparece.
 
 A decoração acompanha o móvel e não captura os cliques ou arrastes destinados aos equipamentos. As escolhas da bancada são incluídas no salvamento automático e na exportação do projeto. **RESTAURAR CONFIGURAÇÕES** retorna à superfície de madeira, sem painel acústico nem objetos decorativos.
 
