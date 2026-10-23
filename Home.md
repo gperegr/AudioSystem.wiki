@@ -46,7 +46,7 @@ flowchart LR
 
 O painel direito tem largura fixa, usa o nome do aparelho no topo e recolhe pela seta ao lado de Configurações. Os guias incluem os ícones atuais de ruído/oscilação, o ganho inicial de 5/10 das potências e a referência comum entre indicadores e curvas de assinatura.
 
-O fundo **Cenário** oferece cinco salas ilustradas, pisos selecionáveis e iluminação própria. Equipamentos e móveis conservam a vista frontal, com profundidade concentrada nos controles e sombras. O cenário e o piso respondem ao deslocamento e ao zoom do canvas com paralaxe; o ponto de luz móvel fica na categoria **DEBUG** para testes. Consulte [Configurações e projetos](Configuracoes-e-projetos).
+O fundo **Cenário** oferece três salas em imagens ilustradas: Estúdio, Sala de audição e Loft industrial. Cada sala inclui seu piso e iluminação para Nascer do dia, Fim de tarde e Noite. Equipamentos e móveis conservam a vista frontal, com profundidade nos controles e sombras. O cenário responde ao deslocamento e ao zoom do canvas com paralaxe. Consulte [Configurações e projetos](Configuracoes-e-projetos).
 
 ## Como interpretar a simulação
 
