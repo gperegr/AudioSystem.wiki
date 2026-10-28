@@ -1,8 +1,13 @@
-# Wiki do Audio System Simulator
+# Wiki do Audio Lab
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/audio-lab-logo-inverse.svg">
+  <img src="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/audio-lab-logo.svg" alt="Audio Lab" width="360">
+</picture>
 
 Monte sistemas virtuais, compare equipamentos e acompanhe o caminho do áudio da fonte até caixas ou fones. Os guias abaixo usam a interface atual e capturas do próprio programa.
 
-![Interface atual com catálogo, sistema estéreo conectado e painel do integrado](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
+![Audio Lab com catálogo permanente e montagem estéreo conectada](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
 
 ## Comece por aqui
 
@@ -43,8 +48,9 @@ flowchart LR
 - [Configurações, móveis e projetos](Configuracoes-e-projetos)
 - [Problemas frequentes](Problemas-frequentes)
 - [Glossário](Glossario)
+- [Identidade visual e arquivos do logo](Identidade-visual)
 
-O painel direito tem largura fixa, usa o nome do aparelho no topo e recolhe pela seta ao lado de Configurações. Os guias incluem os ícones atuais de ruído/oscilação, o ganho inicial de 5/10 das potências e a referência comum entre indicadores e curvas de assinatura.
+O catálogo à esquerda fica sempre visível. Selecionar um único aparelho abre suas propriedades em um painel flutuante dentro do canvas; deselecionar ou selecionar vários aparelhos fecha esse painel. **Ajustar seleção** (**C**) enquadra os equipamentos selecionados ou, sem seleção, todos os equipamentos.
 
 O fundo **Cenário** oferece três salas em imagens ilustradas: Estúdio, Sala de audição e Loft industrial. Cada sala inclui seu piso e iluminação para Nascer do dia, Fim de tarde e Noite. Equipamentos e móveis conservam a vista frontal, com profundidade nos controles e sombras. O cenário responde ao deslocamento e ao zoom do canvas com paralaxe. Consulte [Configurações e projetos](Configuracoes-e-projetos).
 
@@ -52,4 +58,4 @@ O fundo **Cenário** oferece três salas em imagens ilustradas: Estúdio, Sala d
 
 Os aparelhos têm comportamentos aproximados. Os números não medem equipamentos físicos nem preveem o volume acústico da sala. Comece com o volume do computador baixo e use as especificações dos fabricantes ao montar um sistema real.
 
-As imagens são capturas da interface em **22 de outubro de 2026** e podem mostrar o visual anterior aos cenários. Os diagramas representam caminhos de sinal, não instruções de fiação de equipamentos físicos. Para voltar ao projeto, abra o [README](https://github.com/gperegr/AudioSystem#readme).
+As capturas de visão geral, configurações e celular foram atualizadas em **28 de outubro de 2026** com a marca Audio Lab. As demais capturas são de **22 de outubro de 2026** e podem mostrar a identidade anterior. Os diagramas representam caminhos de sinal, não instruções de fiação de equipamentos físicos. Para voltar ao projeto, abra o [README](https://github.com/gperegr/AudioSystem#readme).

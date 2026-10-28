@@ -4,13 +4,13 @@
 
 Se você recebeu um endereço da aplicação, abra-o em um navegador atualizado. Para usar a cópia do GitHub, escolha **Code → Download ZIP**, extraia todo o conteúdo e abra **index.html**, mantendo as pastas juntas. Chrome ou Edge atualizados são boas opções. Mantenha internet disponível para os estilos e as fontes externas da interface.
 
-Uma tela ampla facilita montar sistemas maiores. Em telas de toque, abra os painéis pelos botões de equipamentos e propriedades.
+Uma tela ampla facilita montar sistemas maiores. O catálogo permanece visível; selecione um equipamento para consultar suas propriedades.
 
 ## Celular e tablet
 
-Use os ícones de **Equipamentos** e **Propriedades**, na barra superior, para abrir os painéis sobre o canvas. Em uma tela estreita, deslize a barra superior horizontalmente para acessar todos os controles. O botão de fechar permanece visível enquanto você rola o painel; toque fora dele para dispensá-lo. O catálogo apresenta duas colunas; tocar no nome adiciona o aparelho e ajusta o enquadramento para mantê-lo visível acima da barra de ferramentas. Arraste pelo ícone para escolher a posição manualmente. A busca também aceita função, conector e tipo de sinal.
+No celular, o catálogo fica visível à esquerda em uma coluna. Toque no nome para adicionar o aparelho ou arraste pelo ícone para escolher a posição. O botão de **Propriedades** abre os ajustes do equipamento selecionado. O painel ocupa apenas o espaço do canvas, preservando as barras superior e esquerda. A busca também aceita função, conector e tipo de sinal.
 
-Use dois dedos para mover e dar zoom. Para mover um equipamento no toque, pressione-o por um instante e só então arraste; um movimento iniciado antes desse tempo fica disponível para passar fios sem pegar o aparelho. **Modo Touch** ativa o arraste imediato e também aparece em computadores com tela sensível ao toque. Seu ícone fica aceso quando ativo e apagado quando desligado. A barra de ferramentas, as configurações e os painéis se adaptam a retrato, paisagem e à altura disponível quando o teclado abre. Os campos de busca e ajustes têm tamanho adequado ao toque. Tablets com tela de toque também usam esses painéis em paisagem. No desktop, a seta no cabeçalho recolhe o catálogo. O painel direito recolhe pela seta ao lado de **Configurações**, na barra superior. Ambos deslizam sem comprimir o conteúdo; o painel direito mantém a mesma largura ao trocar de aparelho.
+Use dois dedos para mover e dar zoom. Para mover um equipamento no toque, pressione-o por um instante e só então arraste; um movimento iniciado antes desse tempo fica disponível para passar fios sem pegar o aparelho. **Modo Touch** ativa o arraste imediato e também aparece em computadores com tela sensível ao toque. Seu ícone fica aceso quando ativo e apagado quando desligado. A barra de ferramentas, as configurações e os painéis se adaptam a retrato, paisagem e à altura disponível quando o teclado abre. Os campos de busca e ajustes têm tamanho adequado ao toque. Tablets com tela de toque também usam esses painéis em paisagem. No desktop, o catálogo é permanente e as propriedades aparecem em um painel flutuante dentro do canvas, sem cobrir as barras superior e esquerda.
 
 ## Conheça a tela
 
@@ -18,7 +18,7 @@ Use dois dedos para mover e dar zoom. Para mover um equipamento no toque, pressi
 | --- | --- |
 | Catálogo | Busque por nome, função, conector ou sinal e arraste aparelhos para a montagem. No toque, toque no nome para adicionar. |
 | Área de montagem | Organize os aparelhos e arraste entre conectores para criar cabos. |
-| Painel lateral | Selecione um aparelho: o título mostra seu nome, e os ajustes aparecem em espaçamento compacto fixo. |
+| Propriedades | Selecione um único aparelho: o título mostra seu nome, e os ajustes aparecem em um painel flutuante. |
 | Configurações | Escolha fundo, cenário, hora do dia, grade, sons de interação e ajuda de conexões; acesse os recursos de projeto. |
 
 Knobs e faders podem ser arrastados. Os controles compatíveis aceitam teclado quando estão em foco. Comece com ajustes baixos e altere um parâmetro de cada vez.
@@ -37,19 +37,19 @@ As fontes musicais usam um som de demonstração quando não há arquivo própri
 
 ## Organize e navegue
 
-Use zoom, **Centralizar** e **Ajustar para exibir tudo**. **Shift + clique/arraste** permite selecionar vários aparelhos. Móveis e racks ajudam a organizar a apresentação; eles não substituem as conexões de áudio.
+Use zoom e **Ajustar seleção** (**C**) para enquadrar os selecionados ou, sem seleção, todos os aparelhos. **Shift + clique/arraste** permite selecionar vários; o painel de propriedades fica fechado durante a seleção múltipla. Móveis e racks ajudam a organizar a apresentação; eles não substituem as conexões de áudio.
 
 Para explorar outras cadeias de áudio, veja os [exemplos de montagem](Exemplos-de-montagem).
 
 ## A tela atual
 
-![Catálogo à esquerda, montagem estéreo com cabos e painel do equipamento à direita](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
+![Audio Lab com catálogo permanente e montagem estéreo conectada](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
 
-O estado ligado/desligado aparece no botão do aparelho. O painel não repete um cartão de equipamento: seu nome já está no topo. Na barra superior ficam Configurações, a seta do painel e as ferramentas da montagem.
+O estado ligado/desligado aparece no botão do aparelho. O painel não repete um cartão de equipamento: seu nome já está no topo. Na barra superior ficam a marca Audio Lab, Configurações e as ferramentas da montagem.
 
 <img src="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/painel-mobile.png" alt="Painel direito aberto no celular" width="320">
 
-No celular, o botão **Ocultar propriedades** permanece acessível no topo da gaveta. [Configurações e projetos](Configuracoes-e-projetos) detalha cabos, atalhos e salvamento.
+O painel fecha ao deselecionar o equipamento. [Configurações e projetos](Configuracoes-e-projetos) detalha cabos, atalhos e salvamento.
 
 ---
 
