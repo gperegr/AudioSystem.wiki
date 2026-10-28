@@ -1,115 +1,115 @@
-# Amplificação
+# Amplification
 
-Amplificar significa preparar o sinal para a próxima etapa. Um pré, uma potência e um amplificador de fones atendem a necessidades diferentes.
+Amplification prepares a signal for the next stage. A preamp, power amplifier, and headphone amplifier serve different purposes.
 
-![Receiver Moderno com seleção de entradas, volume e sintonia](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/receiver-moderno.png)
+![Modern receiver with input selection, volume, and tuning](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/receiver-moderno.png)
 
-## Qual aparelho usar?
+## Which device should I use?
 
-| Tipo | Função | Destino típico |
+| Type | Function | Typical destination |
 | --- | --- | --- |
-| Pré-amplificador | Seleciona fontes e ajusta o nível de linha; os recursos variam por modelo. | Potência ou caixas ativas. |
-| Amplificador integrado | Reúne seleção, controle de volume e amplificação para caixas. | Caixas passivas; fones quando há saída própria. |
-| Receiver | Oferece amplificação e seleção de fontes, além da sintonia FM. | Caixas passivas e outras saídas identificadas no aparelho. |
-| Amplificador de potência | Recebe linha e alimenta caixas passivas. | Entradas SPEAKER IN. |
-| Amplificador de fones | Prepara o sinal para a carga dos fones. | Fones nas saídas PHONES. |
+| Preamplifier | Selects sources and adjusts line level; features vary by model. | Power amplifier or active speakers |
+| Integrated amplifier | Combines source selection, volume control, and speaker amplification. | Passive speakers; headphones when an output is provided |
+| Receiver | Provides amplification and source selection, plus FM tuning. | Passive speakers and other labeled outputs |
+| Power amplifier | Accepts line level and drives passive speakers. | SPEAKER IN |
+| Headphone amplifier | Prepares the signal for a headphone load. | Headphones connected to PHONES |
 
-## Entradas e saídas
+## Inputs and outputs
 
-Escolha a entrada que corresponde ao cabo conectado. Um aparelho ligado e com volume aberto pode continuar sem som se estiver ouvindo outra fonte.
+Choose the input that matches the connected cable. A powered device with its volume up can still be silent if it is listening to a different source.
 
-**PRE OUT** e **LINE OUT** são sinais de linha, destinados à próxima etapa adequada. **SPEAKERS** é saída amplificada: não a conecte diretamente a LINE, PHONO ou PHONES. **PHONES** é a saída própria para fones.
+**PRE OUT** and **LINE OUT** carry line-level signals to a suitable next stage. **SPEAKERS** is amplified output; do not connect it directly to LINE, PHONO, or PHONES. **PHONES** is the dedicated headphone output.
 
-## Volume, ganho e tonalidade
+## Volume, gain, and tone
 
-Volume e ganho alteram o nível do sinal. Mais ganho não significa necessariamente mais qualidade: pode faltar margem e surgir distorção. Ajuste aos poucos e observe os medidores.
+Volume and gain change signal level. More gain does not necessarily mean better quality; it can reduce headroom and add distortion. Adjust gradually and watch the meters.
 
-Os modelos com graves, agudos, balanço ou Direct oferecem diferentes possibilidades de operação. Use o painel lateral para conferir os ajustes disponíveis e compare mantendo volumes semelhantes.
+Models with bass, treble, balance, or Direct controls offer different ways to operate. Check the side panel for each model's adjustments and compare at similar listening levels.
 
-![Potência de Visor Circular; o ganho fica no painel lateral](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/potencia-circular.png)
+![Circular-display power amp; gain is adjusted in the side panel](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/potencia-circular.png)
 
-Na **Potência · Visor Circular**, os ganhos A/B são ajustados exclusivamente no menu lateral. O visor acompanha a potência de saída simulada do canal com maior nível.
+On the **Circular-gauge power amplifier**, A/B gain is adjusted only in the side panel. Its meter follows the simulated output power of the louder channel.
 
-O modelo valvulado tem aquecimento visual e entrada progressiva do áudio. Esse tempo é parte da representação virtual.
+The tube model has a visual warm-up and a gradual audio fade-in. This is part of the virtual representation.
 
-Antes de acrescentar caixas, leia [Potência e impedância](Potencia-e-impedancia).
+Before adding speakers, read [Power and impedance](Potencia-e-impedancia).
 
-## Streamer Integrado
+## Integrated Streamer
 
-![Streamer Integrado no simulador](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/streamer-integrado.png)
+![Integrated Streamer in Audio Lab](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/streamer-integrado.png)
 
-Combina uma fonte interna, entrada RCA de linha e amplificação estéreo de 40 W por canal / 8 Ω na simulação. Ligue caixas passivas a **SPEAKERS L/R**; **PRE OUT** mantém volume variável. A conexão de fones P2 silencia as caixas automaticamente.
+It combines an internal source, RCA line input, and simulated stereo amplification rated at 40 W per channel / 8 Ω. Connect passive speakers to **SPEAKERS L/R**; **PRE OUT** has variable volume. Connecting P2 headphones mutes the speakers automatically.
 
-A vista é totalmente frontal, sem mostrar o plano superior do chassi. O grande disco superior iluminado aparece em perfil; suas ranhuras e um indicador lateral acompanham a rotação durante o ajuste. O botão fica atrás de todo o housing e da face frontal, que cobrem sua parte inferior; a borda exposta continua acessível para arraste e duplo clique. Todo o conjunto, incluindo botão, gabinete, conectores e pés, ocupa a altura alta de 240 px. Ele controla o volume em dez passos, com transição suave. Um duplo clique silencia. A tela colorida mostra título, artista, álbum e capa quadrada de MP3/FLAC quando disponíveis, tempo, progresso e volume. O menu frontal escolhe **Música** (demonstração ou arquivo próprio) ou **Linha**. Os botões permitem reprodução/pausa e deslocamento de 10 segundos. Os dados PCM exibidos vêm do áudio decodificado pelo navegador; a fonte interna não acessa serviços externos de streaming.
+The device is shown directly from the front, without its top surface. A large illuminated top dial appears in profile; its grooves and a side indicator move during adjustment. The dial sits behind the housing and faceplate, which cover its lower portion; the exposed edge remains available for dragging and double-clicking. The complete unit, including dial, chassis, connectors, and feet, is 240 px tall. The dial controls volume in ten smooth steps; double-click to mute.
 
-O menu Música/Linha tem ícones e legendas centralizados. O botão de play mantém o triângulo fixo e se ilumina enquanto reproduz. Na tela **Linha**, o espectro azul mostra a entrada **L** e o laranja a entrada **R**, com escala logarítmica de frequência e atualização conforme o áudio real de cada canal. As leituras são da entrada RCA, antes do volume e do mute. Desligar o equipamento zera os gráficos. As saídas de caixas ficam sem brilho decorativo.
+The color display shows title, artist, album, square MP3/FLAC cover art when available, time, progress, and volume. The front menu selects **Music** (demo or personal file) or **Line**. Transport controls play/pause and seek by 10 seconds. Displayed PCM data comes from browser-decoded audio; the internal source does not access external streaming services.
 
-![Menu de entradas do streamer](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/streamer-menu-input.png)
+The Music/Line menu has centered icons and labels. The play triangle stays fixed and lights during playback. On the **Line** screen, a blue spectrum shows input **L** and orange shows input **R**, on a logarithmic frequency scale that updates from each channel's actual audio. Readings are from the RCA input, before volume and mute. Powering off clears the graphs. Speaker outputs have no decorative glow.
 
-![Espectros independentes L/R na entrada de linha](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/streamer-linha-espectros.png)
+![Integrated Streamer input menu](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/streamer-menu-input.png)
 
-## Integrado · Essencial
+![Independent L/R spectra on the line input](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/streamer-linha-espectros.png)
 
-![Integrado · Essencial no simulador](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/integrado-essencial.png)
+## Essential Integrated Amplifier
 
-Modelo cinza-oliva com controles de plástico, 20 W por canal / 8 Ω nominais, entradas AUX, TUNER, TAPE e PHONO. Graves, agudos e balanço são independentes. **TONE DEFEAT** ignora a tonalidade; **LOUDNESS** reforça graves e agudos em volumes baixos; **MONO** combina L/R. Os pequenos LEDs acompanham a potência simulada entregue às caixas.
+![Essential Integrated Amplifier in Audio Lab](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/integrado-essencial.png)
 
-## Pré · Precisão
+This olive-gray model has plastic controls, a nominal rating of 20 W per channel / 8 Ω, and AUX, TUNER, TAPE, and PHONO inputs. Bass, treble, and balance are independent. **TONE DEFEAT** bypasses tone controls; **LOUDNESS** boosts bass and treble at low levels; **MONO** combines L/R. Small LEDs follow simulated power delivered to the speakers.
 
-![Pré · Precisão no simulador](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/pre-precisao.png)
+## Precision Preamp
 
-Pré compacto de metal escovado com quatro entradas de linha, seleção rotativa, volume, balanço e saída RCA estéreo para potência ou caixas ativas. A chave **GAIN** alterna 0, +6 e +12 dB. As outras chaves selecionam MUTE, MONO e PHASE (inversão de polaridade).
+![Precision Preamp in Audio Lab](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/pre-precisao.png)
 
-O modulômetro acompanha o áudio real nas saídas, em dBFS, com agulhas independentes: preta para L e vermelha para R. A resposta tem inércia e respeita movimento reduzido. Configurações e ganho acompanham o projeto salvo.
+This compact brushed-metal preamp has four line inputs, rotary selection, volume, balance, and stereo RCA outputs for a power amp or active speakers. The **GAIN** switch selects 0, +6, or +12 dB. Other switches select MUTE, MONO, and PHASE (polarity inversion).
 
-## Pré · Vidro Clássico
+Its modulometer follows actual output audio in dBFS using separate needles: black for L and red for R. It responds with inertia and respects reduced motion. Settings and gain are saved with the project.
 
-![Pré · Vidro Clássico no simulador](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/pre-vidro-classico.png)
+## Classic Glass Preamp
 
-Painel de vidro preto com inscrições verdes discretas, tampas laterais de alumínio escovado, cinco knobs prateados canelados e oito alavancas metálicas. A iluminação é estável e acompanha a chave POWER. Os knobs de ajuste mantêm dez passos com transição suave; o seletor possui quatro posições.
+![Classic Glass Preamp in Audio Lab](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/pre-vidro-classico.png)
 
-Conecte uma fonte às entradas estéreo **AUX**, **TUNER**, **TAPE** ou **PHONO** e selecione-a em INPUT. PHONO aplica ganho e equalização RIAA; use uma saída PHONO de toca-discos nessa entrada. Ligue **LINE OUT**, com volume variável, a uma potência ou caixas ativas.
+This model has a black glass panel with subtle green markings, brushed-aluminum side caps, five fluted silver knobs, and eight metal toggle switches. Lighting stays steady and follows the POWER switch. Adjustment knobs use ten smooth steps; the input selector has four positions.
 
-- **BASS / TREBLE / BALANCE:** graves, agudos e balanço entre L/R.
-- **MONO:** combina os canais; **PHASE:** inverte a polaridade dos dois canais; **MUTE:** silencia.
-- **LOW FILTER:** atenua a região abaixo de 35 Hz.
-- **HIGH FILTER:** suaviza a região acima de 7 kHz.
-- **LOUDNESS:** reforça discretamente graves e agudos, com maior efeito em volumes baixos.
-- **TONE DEFEAT:** ignora os ajustes de graves e agudos; filtros e loudness continuam ativos.
+Connect a source to the stereo **AUX**, **TUNER**, **TAPE**, or **PHONO** input and select it with INPUT. PHONO applies gain and RIAA equalization; use a turntable's PHONO output. Connect variable-volume **LINE OUT** to a power amp or active speakers.
 
-As funções atuam no áudio real da simulação. A coloração suave é uma interpretação sonora, sem compromisso com medições de um aparelho físico. Seleção, volume, tonalidade, balanço e todas as chaves acompanham o projeto salvo. **Restaurar Configurações** repõe a entrada AUX, volume 8/10, ajustes centrais e chaves de processamento desligadas. As animações respeitam movimento reduzido.
+- **BASS / TREBLE / BALANCE:** bass, treble, and L/R balance.
+- **MONO:** combines the channels; **PHASE:** reverses both channels' polarity; **MUTE:** silences.
+- **LOW FILTER:** attenuates frequencies below 35 Hz.
+- **HIGH FILTER:** softens frequencies above 7 kHz.
+- **LOUDNESS:** subtly boosts bass and treble, with a stronger effect at low volume.
+- **TONE DEFEAT:** bypasses bass and treble controls; filters and loudness remain active.
 
-## Ganho inicial das potências
+These functions affect the simulation's actual audio. The gentle coloration is a sonic interpretation, not a measurement of a physical unit. Input, volume, tone, balance, and all switches are saved with the project. **Restore Settings** returns AUX, volume 8/10, centered controls, and processing switches off. Animations respect reduced motion.
 
-As potências começam com ganho **5/10**. Nos modelos com canais A/B ajustáveis, ambos iniciam em 5/10; o comando **Restaurar Configurações** retorna a esse padrão. Um projeto salvo com ganhos próprios preserva os valores gravados. Esse ajuste de controle não significa entregar metade dos watts nominais.
+## Default power-amplifier gain
 
-![Painel da Potência · Visor Circular com os ganhos iniciais A/B em 5/10](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/ganho-potencia.png)
+Power amplifiers start at gain **5/10**. Models with adjustable A/B channels start both at 5/10; **Restore Settings** returns to this default. A saved project preserves its own values. This control setting does not mean half of the rated watts.
 
-## Comportamento sonoro dos modelos
+![Circular-gauge power amplifier property panel with initial A/B gain at 5/10](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/ganho-potencia.png)
 
-**Comportamento sonoro** compara graves, agudos, saturação e harmônicos pares do modelo de amplificação. A bolinha preenchida ocupa uma escala de sete posições, com os mesmos limites entre modelos. O centro de graves/agudos é neutro; saturação e harmônicos vão de sutis/discretos a mais marcantes/presentes.
+## Sonic behavior of the models
 
-Não confunda esse resumo com a [Assinatura sonora](Assinatura-sonora) de caixas e fones, que usa cinco posições e a média do gráfico por faixa.
+**Sonic behavior** compares a model's bass, treble, saturation, and even harmonics. The filled marker uses a seven-position scale with the same limits across models. Bass/treble center is neutral; saturation and harmonics range from subtle to pronounced.
 
-## Separar pré e potência
+This summary is different from the [Sound signature](Assinatura-sonora) for speakers and headphones, which uses five positions and the average response in each frequency band.
 
-![Diagrama de Amplificacao](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/amplificacao-01.png)
+## Separate preamp and power amp
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the signal-path diagram</summary>
 
 ```mermaid
 flowchart LR
-    F["Fonte de linha"] --> PRE["Pré: seleção e volume"]
-    PRE -->|"LINE OUT L/R"| P["Potência: ganho"]
-    P -->|"SPEAKERS L"| E["Caixa passiva L"]
-    P -->|"SPEAKERS R"| D["Caixa passiva R"]
+    F["Line source"] --> PRE["Preamp: selection and volume"]
+    PRE -->|"LINE OUT L/R"| P["Power amp: gain"]
+    P -->|"SPEAKERS L"| E["Left passive speaker"]
+    P -->|"SPEAKERS R"| D["Right passive speaker"]
 ```
 
 </details>
 
-No integrado, as etapas de seleção/volume e amplificação estão reunidas. Confira a identificação das saídas: LINE/PRE, SPEAKERS e PHONES têm destinos diferentes.
+An integrated amplifier combines source selection, volume, and amplification. Check the output labels: LINE/PRE, SPEAKERS, and PHONES have different destinations.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

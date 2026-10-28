@@ -1,70 +1,68 @@
-# Potência, impedância e limites
+# Power, impedance, and limits
 
-## O que significam os números?
+## What do the numbers mean?
 
-- **Tensão (V):** ajuda a expressar o nível elétrico do sinal.
-- **Potência (W):** representa energia entregue à carga ao longo do tempo.
-- **Impedância (Ω):** descreve a carga apresentada ao amplificador. O simulador usa valores nominais simplificados.
-- **Ganho:** altera o nível entre a entrada e a saída de uma etapa.
+- **Voltage (V):** helps express the electrical signal level.
+- **Power (W):** describes energy delivered to a load over time.
+- **Impedance (Ω):** describes the load presented to an amplifier. Audio Lab uses simplified nominal values.
+- **Gain:** changes level between the input and output of a stage.
 
-A potência nominal de um amplificador não é o que ele entrega o tempo todo. O sinal reproduzido, o ajuste de nível e a carga influenciam a potência efetiva.
+An amplifier's rated power is not what it delivers continuously. The program material, level settings, and connected load all affect actual power.
 
-## Impedância menor exige mais corrente
+## Lower impedance requires more current
 
-Uma carga menor costuma exigir mais corrente para a mesma tensão. Se a carga ficar abaixo do mínimo aceito pelo amplificador, o programa pode avisar e representar a atuação da proteção, silenciando o canal.
+A lower load usually requires more current at the same voltage. If it falls below the amplifier's supported minimum, the app may warn you and simulate protection by muting the channel.
 
-Duas caixas de **8 Ω em paralelo no mesmo canal** resultam em uma carga nominal de **4 Ω** na aproximação resistiva. Isso é diferente de uma caixa de 8 Ω no canal L e outra no R: os canais são avaliados separadamente.
+Two **8 Ω speakers in parallel on the same channel** produce a nominal **4 Ω** load in this resistive approximation. This differs from connecting one 8 Ω speaker to L and another to R: the channels are evaluated separately.
 
-Essa comparação explica a carga; não é uma recomendação para unir saídas ou improvisar fiação.
+This illustrates load behavior; it is not a recommendation to combine outputs or improvise wiring.
 
-## Potência maior não significa dano automático
+## Higher rated power does not cause automatic damage
 
-Um amplificador com mais potência nominal pode ter reserva. O esforço real depende do nível entregue à caixa. Da mesma forma, aumentar ganho e volume indiscriminadamente pode causar saturação e distorção.
+An amplifier with a higher power rating may have reserve. Actual effort depends on the level delivered to the speaker. Likewise, raising gain and volume indiscriminately can cause saturation and distortion.
 
-A recomendação de amplificação de uma caixa não deve ser interpretada como uma previsão exata do instante em que ela falhará. A simulação não calcula aquecimento de bobinas nem desgaste térmico acumulado.
+A speaker's recommended amplifier range does not predict the exact point of failure. The simulation does not calculate voice-coil heating or cumulative thermal wear.
 
-## Distorção, proteção e dano são coisas diferentes
+## Distortion, protection, and damage are different
 
-| Situação | Como interpretar |
+| Situation | Interpretation |
 | --- | --- |
-| Distorção ou clipping | A etapa chegou a um limite; reduza o nível e reveja os ajustes. |
-| Proteção por carga | O amplificador pode silenciar um canal diante de uma carga inadequada. |
-| Dano simulado | Representa uma ligação deliberadamente incompatível confirmada no aviso; pode exigir substituir o aparelho virtual. |
+| Distortion or clipping | A stage has reached a limit; lower its level and review settings. |
+| Load protection | An amplifier may mute a channel when it encounters an unsupported load. |
+| Simulated damage | Represents confirming a deliberately incompatible connection in its warning; the virtual device may need replacement. |
 
-Uma saída sem caixa conectada não tem uma carga de caixa fictícia. Modelos como o valvulado podem apresentar alertas próprios de operação sem carga adequada.
+An output with no speaker connected has no invented speaker load. Some models, such as the tube amplifier, have their own warnings about operating without a suitable load.
 
-## Limites da representação
+## Limits of the model
 
-Caixas reais têm impedância que varia com a frequência. Sensibilidade, sala, posição, distância, resposta direcional e muitos outros fatores influenciam a escuta real. Os valores em W e Ω do programa não permitem prever sozinhos o volume acústico no seu ambiente.
+Real speaker impedance changes with frequency. Sensitivity, room, placement, distance, directivity, and many other factors affect real listening. Audio Lab's W and Ω values alone cannot predict acoustic volume in your room.
 
-Para comparar dentro do simulador, mantenha a fonte e o nível semelhantes e altere um elemento por vez.
+For comparisons inside the app, use the same source and similar level, changing one element at a time.
 
-## Os controles não são uma leitura em watts
+## Gain controls are not watt meters
 
-O ganho padrão das potências é **5/10**, mas essa posição não equivale a 50% dos watts nominais. A potência depende do sinal, dos níveis na cadeia e da carga. O painel mostra características fixas do modelo e o estado de carga por canal.
-
-![Diagrama de Potencia e impedancia](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/potencia-e-impedancia-01.png)
+Power amplifiers default to gain **5/10**, but that position does not equal 50% of rated watts. Power depends on the signal, chain levels, and load. The panel shows fixed model characteristics and per-channel load status.
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the power and load diagram</summary>
 
 ```mermaid
 flowchart TD
-    E["Sinal de entrada"] --> G["Volume e ganho"]
-    G --> S["Tensão de saída dentro dos limites do modelo"]
-    C["Carga nominal por canal"] --> P["Potência estimada: tensão RMS² / carga"]
+    E["Input signal"] --> G["Volume and gain"]
+    G --> S["Output voltage within model limits"]
+    C["Nominal load per channel"] --> P["Estimated power: RMS voltage² / load"]
     S --> P
-    C --> V{"Carga abaixo do mínimo?"}
-    V -->|"Sim"| R["Proteção pode silenciar o canal"]
-    V -->|"Não"| N["Operação conforme os limites simulados"]
+    C --> V{"Load below minimum?"}
+    V -->|"Yes"| R["Protection may mute the channel"]
+    V -->|"No"| N["Operation within simulated limits"]
 ```
 
 </details>
 
-**SOLO** e **MUTE** alteram o que é ouvido, mas não desconectam a carga. Não conclua que uma caixa deixou de exigir corrente apenas porque foi silenciada. Saída sem carga corresponde a circuito aberto, com potência entregue zero; não é uma caixa fictícia de 8 Ω.
+**SOLO** and **MUTE** change what you hear, but they do not disconnect the load. Muting a speaker does not mean it stops drawing current. No load is an open circuit with zero delivered power, not a fictional 8 Ω speaker.
 
-Nos fones, tensão máxima, corrente disponível e resistência de saída interagem com a impedância nominal. Um adaptador de plugue não modifica esses limites.
+For headphones, maximum voltage, available current, output resistance, and nominal impedance interact. A plug adapter does not change these limits.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

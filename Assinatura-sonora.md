@@ -1,81 +1,79 @@
-# Assinatura sonora: indicadores e gráficos
+# Sound signature: indicators and graphs
 
-Em caixas e fones com este painel, a curva mostra o perfil tonal aplicado pelo modelo da simulação. Os indicadores de graves, médios e agudos resumem **a mesma curva**, com a mesma referência de 0 dB.
+For speakers and headphones with this panel, the curve shows the tonal profile applied by the simulated model. Bass, midrange, and treble indicators summarize **the same curve** against the same 0 dB reference.
 
-## Como ler
+## How to read the graph
 
-- O eixo horizontal vai de **20 Hz a 20 kHz**, em escala logarítmica.
-- O eixo vertical mostra ganho relativo em **dB**; confira seus limites, que podem variar por modelo.
-- Acima de **0 dB** há reforço; abaixo há atenuação; a linha de zero é neutra.
-- O mesmo perfil tonal é aplicado aos dois canais sem misturar o áudio L/R.
-- O gráfico é o perfil do modelo, não um espectro da música em reprodução e nem a resposta medida de um produto físico.
+- The horizontal axis spans **20 Hz to 20 kHz** on a logarithmic scale.
+- The vertical axis shows relative gain in **dB**; check its limits, which may vary by model.
+- Above **0 dB** is boost; below it is cut. The zero line is neutral.
+- The same tonal profile is applied to both channels without mixing L/R audio.
+- The graph describes a model profile. It is not the spectrum of the music playing or a measured response of a physical product.
 
-## O que cada bolinha resume
+## What each marker summarizes
 
-| Indicador | Faixa usada na média |
+| Indicator | Frequency band averaged |
 | --- | --- |
-| Graves | 60–200 Hz |
-| Médios | 300–2.500 Hz |
-| Agudos | 5.000–12.000 Hz |
+| Bass | 60–200 Hz |
+| Midrange | 300–2,500 Hz |
+| Treble | 5,000–12,000 Hz |
 
-A média é calculada em dB nos pontos da curva distribuídos em frequência logarítmica dentro da faixa. Não é a altura do maior pico. Uma queda abaixo de 60 Hz, por exemplo, pode aparecer claramente no gráfico sem deslocar o indicador de graves na mesma proporção.
+The average is calculated in dB from curve points distributed logarithmically across the band's frequencies. It is not the highest peak. For example, a dip below 60 Hz can be clear on the graph without shifting the bass indicator by the same amount.
 
-| Posição, da esquerda para a direita | Média da faixa |
+| Marker position, left to right | Band average |
 | --- | --- |
-| Recuo forte | Menor ou igual a −4 dB |
-| Recuo leve | Acima de −4 e abaixo de −1 dB |
-| Neutro | De −1 a +1 dB, inclusive |
-| Realce leve | Acima de +1 e abaixo de +4 dB |
-| Realce forte | Maior ou igual a +4 dB |
-
-![Diagrama de Assinatura sonora](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/assinatura-sonora-01.png)
+| Strong cut | At or below −4 dB |
+| Mild cut | Above −4 and below −1 dB |
+| Neutral | From −1 through +1 dB |
+| Mild boost | Above +1 and below +4 dB |
+| Strong boost | At or above +4 dB |
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the indicator diagram</summary>
 
 ```mermaid
 flowchart TD
-    F["Filtros tonais do modelo"] --> C["Resposta em frequência · referência 0 dB"]
-    C --> G["Curva do gráfico"]
-    C --> M["Média em dB de cada faixa"]
-    M --> I["Uma bolinha ativa: recuo, neutro ou realce"]
+    F["Model tone filters"] --> C["Frequency response · 0 dB reference"]
+    C --> G["Graph curve"]
+    C --> M["Average dB for each band"]
+    M --> I["Active marker: cut, neutral, or boost"]
 ```
 
 </details>
 
-A redução global de volume para reservar headroom fica fora dessa resposta e não deve ser compensada outra vez nos indicadores. Volume, mute e equalizadores externos da cadeia também não aparecem nesta curva.
+Global volume reduction for headroom is outside this response and should not be applied to the indicators again. Volume, mute, and external equalizers elsewhere in the chain are also not shown by this curve.
 
-## Exemplos da interface
+## Interface examples
 
-### Perfil neutro
+### Neutral profile
 
-![Kuba Disco 2: curva plana em 0 dB e as três bolinhas centrais neutras](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/assinatura-neutra.png)
+![Kuba Disco 2: flat 0 dB curve and three centered neutral indicators](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/assinatura-neutra.png)
 
-O Kuba Disco 2 não acrescenta coloração tonal: a curva é plana e os três indicadores ficam no centro.
+The Kuba Disco 2 adds no tonal coloration: its curve is flat and all three indicators stay centered.
 
-### Presença nos médios
+### Midrange presence
 
-![Aberto · Cúpula: médios e agudos com realce leve na média](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/assinatura-medios.png)
+![Open · Dome: midrange and treble have mild average boosts](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/assinatura-medios.png)
 
-O Aberto · Cúpula apresenta picos localizados. As bolinhas consideram a faixa inteira; por isso, a altura de um pico não determina sozinha o estado do indicador.
+Open · Dome has localized peaks. The indicators use the full frequency band, so the height of one peak does not determine the marker by itself.
 
-### Realce forte dos agudos
+### Strong treble boost
 
-![Bookshelf · Tweeter Superior: indicador de agudos à direita, acompanhando o reforço da curva](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/assinatura-agudos.png)
+![Bookshelf · Upper Tweeter: treble marker to the right, following the boosted curve](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/assinatura-agudos.png)
 
-Na Bookshelf · Tweeter Superior, o reforço se estende pela faixa de agudos e a média ultrapassa +4 dB. A queda dos graves mais profundos aparece na curva sem tornar forte o recuo médio em 60–200 Hz.
+On Bookshelf · Upper Tweeter, boost extends through the treble band and its average exceeds +4 dB. The deep-bass dip appears in the curve without making the average cut across 60–200 Hz strong.
 
-## Comparar com outros painéis
+## Compare related panels
 
-| Painel | O que representa |
+| Panel | What it represents |
 | --- | --- |
-| Assinatura sonora | Perfil tonal fixo de caixa ou fone; cinco posições por faixa |
-| Comportamento sonoro | Resumo do modelo de amplificação; sete posições para graves/agudos, saturação e harmônicos |
-| Espectro | Energia do sinal em reprodução por frequência no ponto observado |
-| Medidores L/R | Nível instantâneo/eficaz conforme o instrumento, com resposta visual própria |
+| Sound signature | Fixed tonal profile of a speaker or headphone; five positions per band |
+| Sonic behavior | Amplifier-model summary; seven positions for bass/treble, saturation, and harmonics |
+| Spectrum | Frequency energy of the playing signal at the observed point |
+| L/R meters | Instantaneous or effective level, depending on the instrument, with its own visual response |
 
-Compare com a mesma fonte e volumes semelhantes. Valores próximos ao limite entre dois estados podem variar ligeiramente com a taxa de amostragem dos filtros.
+Compare using the same source and similar levels. Values near the boundary between states may vary slightly with filter sample rate.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

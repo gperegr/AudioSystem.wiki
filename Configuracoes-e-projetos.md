@@ -1,115 +1,113 @@
-# Configurações e projetos
+# Settings and projects
 
-## Apresentação e navegação
+## Presentation and navigation
 
-Em **Configurações**, ajuste o tema e a grade da área de montagem. Ao arrastar, o equipamento acompanha o cursor com uma sombra discreta. A roda do mouse aproxima ou afasta mantendo o ponto sob o cursor. **Ajustar seleção** (**C**) enquadra os equipamentos selecionados ou todos, quando não há seleção, com uma transição suave.
+Use **Settings** to choose the canvas theme and grid. While dragging, a device follows the pointer with a subtle shadow. The mouse wheel zooms around the pointer. **Fit selection** (**C**) smoothly frames selected devices, or all devices when none are selected.
 
-O catálogo à esquerda fica sempre visível; no celular, usa uma coluna. Selecionar um único aparelho abre suas propriedades em um painel flutuante limitado pelo canvas, sem cobrir a barra superior ou o catálogo. Deselecionar ou selecionar vários aparelhos fecha o painel. Os equipamentos selecionados recebem um contorno de destaque; passar o mouse usa outra cor. A busca encontra equipamentos por nome, função, conector ou sinal e permanece aberta enquanto houver texto. Em dispositivos de toque, pressione e segure um equipamento para movê-lo, ou ative **Modo Touch** para arrastar imediatamente.
+The left catalog stays visible, using one column on phones. Selecting one device opens its floating properties panel within the canvas, without covering the top bar or catalog. Deselecting or multi-selecting closes it. Selected equipment gets a highlight outline; hovering uses a different color. Search matches name, function, connector, or signal and stays open while it contains text. On touch screens, press and hold to move a device or enable **Touch Mode** to drag immediately.
 
-Em **Escuta → Ambiente sonoro**, os três botões de ícone escolhem **Audição próxima**, **Sala pequena** e **Sala ampla**. Os nomes aparecem ao passar o mouse, e a opção ativa fica destacada. O controle **Intensidade** ajusta a reverberação do ambiente escolhido.
+Under **Listening → Room acoustics**, three icon buttons choose **Near-field listening**, **Small Room**, and **Large Room**. Hover to see their names; the selected option is highlighted. **Intensity** adjusts reverberation for the selected environment.
 
-Os menus mantêm a rolagem nativa por toque e também oferecem suavidade e inércia com a roda do mouse. Nas extremidades, os itens acompanham um leve recuo elástico antes de retornar ao lugar.
+Menus retain native touch scrolling and add smooth, inertial mouse-wheel scrolling. At either end, items give a small elastic response before returning.
 
-Novas montagens usam **Cenário** como fundo, **Loft industrial** como ambiente, **Fim de tarde** como hora do dia e grade de **Pontos**. Em **Configurações → Fundo**, os outros fundos são **Claro**, **Grafite**, **Azul noturno** e **Sépia**. Ao escolher **Cenário**, aparecem os menus **Cenário** e **Hora do dia**. Há três ambientes: **Estúdio**, **Sala de audição** e **Loft industrial**. Cada um pode usar **Nascer do dia**, **Fim de tarde** ou **Noite**. O piso faz parte da imagem do cenário: carpete no estúdio, madeira na sala de audição e concreto no loft. Os cenários salvos em projetos antigos abrem nas opções ilustradas correspondentes.
+New assemblies use **Room** for the background, **Industrial Loft** for the room, **Late afternoon** for time of day, and the **Dots** grid. In **Settings → Appearance → Background**, the other backgrounds are **Light**, **Graphite**, **Midnight blue**, and **Sepia**. Selecting **Room** reveals a room selector and **Time of day**. Choose **Studio**, **Listening room**, or **Industrial loft**, each with **Dawn**, **Late afternoon**, or **Night**. The floor is part of the scene artwork: carpet in the studio, wood in the listening room, and concrete in the loft. Older saved scenes open as their corresponding illustrated options.
 
-Cada ambiente usa uma imagem WebP ilustrada, com detalhes e texturas suavizados para manter os equipamentos em destaque. As imagens fotográficas anteriores continuam nos assets, mas não aparecem no menu. Não há móveis nem equipamentos de áudio desenhados no fundo: o usuário os adiciona ao canvas. Janelas dos cenários geram fontes virtuais invisíveis que participam da iluminação e das sombras dinâmicas. Ao amanhecer predomina a luz das janelas; no fim de tarde ela é quente; à noite, as janelas escurecem e as luminárias adicionadas pelo usuário definem a atmosfera. Partículas flutuantes ficam maiores e mais numerosas nos fachos ao nascer do dia e no fim de tarde. Knobs, teclas, sliders e plugues usam alturas distintas e sombras de contato. Prateleiras e laterais escurecem o interior dos móveis; aparelhos nos vãos permanecem visualmente à frente do fundo do rack. Móveis e equipamentos próximos do piso projetam sombras suaves sobre ele. O efeito é visual e mantém a vista frontal e as conexões de áudio.
+Each room uses an illustrated WebP image with softened detail and texture so the equipment remains prominent. Earlier photographic images remain in the assets but are not in the menu. The background contains no fixed furniture or audio equipment; add those on the canvas. Invisible virtual light sources aligned with room windows contribute to device lighting and dynamic shadows. At dawn the window light is strongest; late-afternoon light is warm; at night the windows darken and user-added lamps shape the room. Floating particles are larger and more numerous in beams at dawn and late afternoon. Knobs, keys, sliders, and plugs have distinct heights and contact shadows. Shelves and furniture sides shade their interiors, while devices in openings stay visually in front of the rack background. Furniture and equipment near the floor cast soft shadows onto it. The effect is visual; the view stays frontal and audio connections do not depend on it.
 
-O visual combina materiais mid-century com ilustração de jogo indie, iluminação âmbar e profundidade discreta. O fundo mantém contraste e nitidez menores que os equipamentos para destacar knobs, botões e displays. Ao trocar cenário ou hora do dia, a nova imagem aparece gradualmente sobre a anterior em aproximadamente um segundo.
+The art direction combines mid-century materials with indie-game illustration, warm amber light, and subtle depth. The background has less contrast and sharpness than the equipment. When the scene or time changes, the new image fades in over about one second.
 
-Ao deslocar ou ampliar o canvas, a imagem do cenário acompanha a navegação em velocidade diferente dos equipamentos. O movimento do cursor sozinho não altera essa paralaxe. A arte da sala cobre uma área maior para permitir zoom-out de 50% em telas amplas, sem alterar as dimensões dos móveis e equipamentos. O piso encontra a parede sem desaparecer em um degradê; os equipamentos podem avançar um pouco sobre ele, mas permanecem dentro dos limites da área de montagem.
+As you pan or zoom the canvas, scene art moves at a different rate from equipment. Pointer movement alone does not change parallax. The room artwork extends far enough to support 50% zoom on wide screens without changing furniture or equipment dimensions. The floor meets the wall without fading away; devices can extend slightly onto it while remaining in the assembly area.
 
-A categoria **DEBUG** fica oculta por padrão. Ative **Configurações → Modo desenvolvedor** para mostrar **Modelo · Controles** no catálogo. O controle é lembrado neste navegador. Os pontos de luz virtuais dos cenários funcionam sem objetos de teste no canvas. Fundo, cenário, hora do dia, grade, zoom e posição do canvas também ficam lembrados para a próxima visita no mesmo navegador e endereço; projetos salvos preservam as escolhas de apresentação.
+The **DEBUG** category is hidden by default. Enable **Settings → Developer mode** to show **Controls · Demo** in the catalog. This preference is remembered in the browser. Virtual scene lights work without test objects on the canvas. Background, scene, time, grid, zoom, and canvas position are also remembered in the same browser and address; saved projects retain their presentation choices.
 
-Em **Configurações**, desative **Orientação de conexões** para experimentar conexões incompatíveis sem dicas ou realces. Isso não remove a barreira física que impede conectar plugues diferentes. Com a ajuda ativa, as explicações de mouseover aparecem após um segundo sobre o item; ao navegar pelo teclado, elas aparecem ao focar o controle.
+Turn off **Connection guidance** in Settings to explore incompatible connections without hints or highlights. This does not remove the physical rule that different plug formats cannot connect. When guidance is enabled, hover explanations appear after one second; keyboard focus shows them immediately.
 
-## Controles dos aparelhos
+## Device controls
 
-Os knobs de ajuste mantêm dez passos fixos. A rotação entre os passos tem uma transição curta e suave; o valor numérico aparece durante o ajuste. A marca de centro ajuda a reconhecer o ponto neutro dos controles de tonalidade e balanço. Seletores de entrada e sintonia preservam seus passos específicos.
+Adjustment knobs use ten fixed steps. The knob moves smoothly between steps and shows its numeric value while adjusting. A center mark helps identify neutral tone and balance settings. Input selectors and tuners retain their own step counts.
 
-**RESTAURAR CONFIGURAÇÕES** aparece apenas nos equipamentos com ajustes restauráveis. Caixas passivas e outros modelos sem ajustes próprios não exibem esse botão. Os controles de escuta **SOLO**, **MUTE** e **LIMPAR SOLO E MUTE** continuam disponíveis nas saídas compatíveis.
+**RESTORE SETTINGS** appears only on devices with restorable adjustments. Passive speakers and other models without their own settings do not show it. **SOLO**, **MUTE**, and **CLEAR SOLO AND MUTE** remain available on supported listening outputs.
 
-O painel de propriedades usa **espaçamento compacto fixo**, inclusive em telas menores. O topo mostra o nome do equipamento selecionado; alimentação e estado ligado/desligado ficam identificados no botão do aparelho. O painel fecha ao deselecionar e não tem botão X.
+The properties panel has **fixed compact spacing**, including on smaller screens. Its header shows the selected device name; power and on/off state are indicated by the device's own button. Deselect to close the panel. It has no X button.
 
-## Móveis e bancadas
+## Furniture and audio desks
 
-Na categoria **Móveis**, adicione um rack, nicho ou a **Mesa de Áudio**. Posicione os equipamentos nas prateleiras ou no tampo. Não há atração magnética dos móveis: mantenha o espaço desejado para os pés, respeitando a grade. Os aparelhos compatíveis exibem pezinhos automáticos somente quando há um pequeno espaço entre a base do equipamento e a superfície de apoio. A altura dos pezinhos acompanha esse espaço, sempre atrás do aparelho. Ao encostar na superfície, os pezinhos automáticos desaparecem imediatamente. O posicionamento ocorre sem animação de descida. Nos toca-discos, os pés originais reaparecem; quando o apoio automático é necessário, ele começa no gabinete, sem deixar um vão entre o aparelho e os pés.
+From **Furniture**, add a rack, shelf, or **Audio Desk**. Place equipment on shelves or the desktop. Furniture does not magnetically attract devices: position them with the intended clearance and grid in mind. Compatible equipment displays automatic feet only when there is a small gap between its base and the supporting surface. The feet height follows that gap and stays behind the device. Automatic feet disappear as soon as the device touches the surface. Placement has no drop animation. Turntables restore their original feet; when automatic support is needed, it starts at the cabinet so no gap appears above the feet.
 
-**Rack de Áudio** e **Rack com 6 Prateleiras** oferecem vãos livres de 194 px, adequados para equipamentos baixos e médios. **Rack com Vãos Altos** tem quatro vãos livres de 244 px, e **Rack com Vãos Altos · 6 Prateleiras** oferece seis vãos dessa altura para equipamentos médios e altos. **Rack Vintage · Alfinete** tem dois vãos centrais e capas de disco nos laterais; **Rack para Discos · 1 Coluna** e **3 Colunas** combinam espaço para aparelhos e discos. Os móveis aparecem em ordem alfabética no catálogo. Os três racks de madeira têm fundos opacos e sombreados.
+The **Audio Rack** and **6-Shelf Rack** have 194 px clear openings for low and medium devices. The **Tall-Bay Rack** has four 244 px openings; the **Tall-Bay 6-Shelf Rack** has six openings of that height for medium and tall equipment. Furniture appears alphabetically in the catalog. The wooden racks have opaque, shaded backs.
 
-Ao arrastar um móvel, todos os aparelhos inteiramente dentro dos vãos ou apoiados nas superfícies acompanham o grupo, incluindo contato direto e espaços de até 20 px. As pilhas sobre esses aparelhos também acompanham o movimento, mesmo com vários níveis. Nichos apoiados em outro móvel levam seu próprio conteúdo. As distâncias relativas são preservadas ao mover e nos limites da área de trabalho; aparelhos próximos sem vínculo de apoio ficam no lugar.
+Dragging a piece of furniture carries devices fully within its openings or supported by its surfaces, including direct contact and gaps up to 20 px. Stacks on those devices move too, even across several levels. Shelves supported by another piece of furniture carry their contents. Relative distances remain stable while moving and at the work-area edges; nearby devices without a support relationship stay in place.
 
-Para personalizar a bancada:
+Customize the desk:
 
-1. Selecione a **Mesa de Áudio** e abra **Ambiente da bancada** no painel lateral.
-2. Em **Superfície**, escolha **Madeira**, **Feltro** ou **Estúdio**. O controle **Material** continua disponível para a estrutura do móvel.
-3. Marque **Painel acústico** se quiser adicioná-lo; a mesa começa sem esse painel.
-4. Ative separadamente **Discos**, **Capas**, **CDs** e **Luminária**; é possível combinar os objetos ou deixar a bancada sem decoração.
+1. Select **Audio Desk** and open **Desk environment** in the side panel.
+2. Under **Surface**, choose **Wood**, **Felt**, or **Studio**. **Material** still changes the furniture structure.
+3. Enable **Acoustic panel** if desired; the desk starts without one.
+4. Independently toggle **Records**, **Sleeves**, **CDs**, and **Lamp**. Combine them or keep the desk clear.
 
-O acessório **Discos** mostra um LP, e **Capas** traz capas de tamanho correspondente. **CDs** mostra um disco menor em estojo transparente; a **Luminária** tem base e haste articulada. Os objetos ficam apoiados visualmente no tampo. Ao ativar a Luminária, ela emite uma luz amarela intensa que acompanha a mesa e afeta reflexos e sombras dos equipamentos; ao removê-la, a fonte de luz desaparece.
+**Records** adds an LP; **Sleeves** adds correctly sized covers. **CDs** shows a smaller disc in a clear case. The **Lamp** has a base and articulated arm. Accessories sit visually on the desktop. The lamp emits strong yellow light and affects equipment reflections and shadows; removing it removes its light source.
 
-A decoração acompanha o móvel e não captura os cliques ou arrastes destinados aos equipamentos. As escolhas da bancada são incluídas no salvamento automático e na exportação do projeto. **RESTAURAR CONFIGURAÇÕES** retorna à superfície de madeira, sem painel acústico nem objetos decorativos.
+Decoration follows the furniture and does not intercept clicks or drags intended for equipment. Desk choices are included in autosave and project export. **RESTORE SETTINGS** returns to wood without an acoustic panel or decorative objects.
 
-Na categoria **Móveis**, a **Luminária pendente** acompanha o teto com um cabo que se ajusta à sua posição. A lâmpada de filamento emite luz amarela intensa, enquanto a cúpula bloqueia a incidência fora da abertura inferior. As três arandelas de parede — **industrial**, **de prato** e **de filamento** — também iluminam equipamentos e cenário. Essas luminárias podem ser reposicionadas e são salvas com o projeto.
+The **Pendant light**, in **Furniture**, follows the ceiling with a cable that adjusts to its position. Its filament bulb emits strong yellow light; the shade blocks light above its lower opening. Three wall sconces—**Industrial**, **Dish**, and **Filament**—also light equipment and the scene. These lights can be repositioned and are saved with the project.
 
-## Movimentos dos aparelhos
+## Device motion
 
-Os movimentos ficam concentrados nos componentes dos aparelhos: ponteiros com inércia, rolos de fita em reprodução e prato do toca-discos com partida e parada graduais. Os LEDs usam brilho discreto e a interface inteira não pulsa com a música.
+Motion stays on device components: inertia on needles, tape reels during playback, and gradual turntable start/stop. LEDs glow subtly; the full interface does not pulse to music.
 
-A preferência de **movimento reduzido** do sistema ou navegador é respeitada: a rotação decorativa é suspensa e os ponteiros continuam indicando o nível, sem a transição de inércia.
+System or browser **reduced motion** is respected: decorative rotation pauses, while needles continue to indicate the level without the inertia animation.
 
-## Som e ambiente
+## Sound and listening environment
 
-O controle **Sons de interação** ajusta os efeitos de botões, encaixes e movimentos ou os silencia. Ao rolar o catálogo com mouse ou toque, um som leve de engrenamento acompanha a velocidade: os cliques aceleram com a lista e se espaçam e suavizam durante a desaceleração e a inércia. O efeito para quando a lista para e fica silencioso com o volume de interação em zero. O nível inicial desses efeitos foi elevado. O volume geral de reprodução também foi aumentado; use o volume e os ganhos dos equipamentos para ajustar a escuta da montagem.
+**Interaction sounds** adjusts or mutes button, connection, and movement effects. Scrolling the catalog by mouse or touch adds a subtle gear sound that follows scroll speed: clicks accelerate with the list and spread out and soften as it slows and coasts. The effect stops when scrolling stops and is silent at zero interaction volume. Its initial level has been raised. Overall playback is also louder; use device volume and gain to set listening level.
 
-O **Ambiente sonoro** acrescenta reverberação à escuta final. Com intensidade zero, esse efeito fica ausente. Ele não é uma previsão acústica de uma sala real.
+**Room acoustics** adds reverberation to the final listening output. At zero intensity, the effect is absent. This is not a prediction of a real room's acoustics.
 
-## Salvamento automático
+## Autosave
 
-Quando o navegador permite, a montagem é guardada localmente. Confira a mensagem de salvamento. Os dados pertencem ao navegador e ao endereço usado para abrir a aplicação; não há sincronização automática entre navegadores ou computadores.
+When the browser allows it, the assembly is saved locally. Check the save status. Data belongs to the browser and address used to open the app; it is not automatically synchronized between browsers or computers.
 
-Limpar dados de navegação, usar uma sessão privada ou abrir arquivos locais pode limitar a persistência. Guarde cópias exportadas dos projetos importantes.
+Clearing browser data, using a private session, or opening local files may limit persistence. Keep exported copies of important projects.
 
-## Exportar projeto
+## Export a project
 
-Use **Exportar projeto** para baixar uma cópia da montagem. Ela inclui posições, conexões, ajustes e os arquivos de áudio carregados que estiverem disponíveis. Músicas grandes aumentam o tamanho do arquivo.
+Choose **Export project** to download a copy of the assembly. It includes positions, connections, settings, and available loaded audio files. Large music files increase the export size.
 
-Antes de compartilhar, considere que a exportação pode conter suas músicas. Compartilhe apenas conteúdo que você tem permissão para distribuir.
+Before sharing, remember the export may contain your music. Share only material you are allowed to distribute.
 
-## Abrir projeto
+## Open a project
 
-Use **Abrir projeto** e escolha uma cópia exportada. A montagem aberta substitui a atual: exporte antes o que desejar preservar. Depois da restauração, as fontes ficam pausadas; retome a reprodução quando estiver pronto.
+Choose **Open project** and select an exported file. This replaces the current assembly, so export anything you want to keep first. Sources are paused after restoration; resume playback when ready.
 
-Se aparecer um aviso sobre áudio ou conexões, confira a fonte, os cabos e o nome do arquivo carregado. Uma cópia que não contém um áudio necessário pode exigir que você o carregue novamente.
+If an audio or connection warning appears, check the source, cables, and loaded filename. If the project copy does not include a required audio file, you may need to load it again.
 
-## Cabos e histórico de posições
+## Cables and movement history
 
-Selecione um cabo para abrir **Organizar cabo**: atribua uma etiqueta e uma cor, escolha visibilidade e selecione folga **Esticado**, **Normal** ou **Solto**. Ocultar muda apenas a aparência; a ligação continua transportando áudio. Os ajustes acompanham o projeto.
+Select a cable to open **Organize cable**. Set a label and color, choose visibility, and set slack to **Taut**, **Normal**, or **Loose**. Hiding changes its appearance only; the connection continues to carry audio. Cable settings are saved with the project.
 
-![Controles reais de etiqueta, cor, visibilidade e folga do cabo](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/organizar-cabo.png)
+![Cable panel with label, color, visibility, and slack controls](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/organizar-cabo.png)
 
-As setas **Desfazer movimento** e **Refazer movimento** da barra superior restauram posições, incluindo o grupo transportado por um móvel. Atalhos: **Ctrl/Cmd + Z**, **Ctrl/Cmd + Shift + Z**; **Ctrl + Y** também refaz. Esse histórico não desfaz ajustes de áudio, remoções ou todas as edições do projeto.
+The top-bar **Undo movement** and **Redo movement** arrows restore positions, including groups carried by furniture. Shortcuts: **Ctrl/Cmd + Z**, **Ctrl/Cmd + Shift + Z**; **Ctrl + Y** also redoes. This history does not undo audio settings, deletions, or every project edit.
 
-## Escolher onde guardar a montagem
-
-![Diagrama de Configuracoes e projetos](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/configuracoes-e-projetos-01.png)
+## Where your assembly is saved
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the project-storage diagram</summary>
 
 ```mermaid
 flowchart TD
-    M["Montagem e ajustes"] -->|"Salvamento automático"| N["Mesmo navegador e endereço"]
-    M -->|"Exportar projeto"| F["Arquivo de projeto e áudios disponíveis"]
-    F -->|"Abrir projeto"| R["Substitui a montagem atual"]
-    R --> P["Fontes pausadas: iniciar manualmente"]
+    M["Assembly and settings"] -->|"Autosave"| N["Same browser and address"]
+    M -->|"Export project"| F["Project file and available audio"]
+    F -->|"Open project"| R["Replaces current assembly"]
+    R --> P["Sources paused: start manually"]
 ```
 
 </details>
 
-O status de salvamento informa quando não foi possível confirmar o áudio armazenado. A exportação é a cópia que você pode guardar fora do navegador; mudar apenas o endereço da aplicação não transfere o armazenamento local.
+Save status reports when the app could not confirm stored audio. Export is the copy you can keep outside the browser; changing only the app address does not transfer local storage.
 
-![Menu atual de Configurações e ações de projeto](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/configuracoes.png)
+![Audio Lab Settings menu and project actions in English](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/configuracoes.png)
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

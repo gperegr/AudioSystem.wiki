@@ -1,58 +1,56 @@
-# Geradores e medidores
+# Generators and meters
 
-## Geradores de sinais
+## Signal generators
 
-![Gerador de Sinais Vintage com visor, tipo de sinal e frequência](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/gerador-vintage.png)
+![Vintage signal generator with display, signal type, and frequency controls](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/gerador-vintage.png)
 
-Os geradores permitem experimentar sem depender de uma música. Conecte suas saídas de linha a um equipamento adequado, mantenha o nível baixo e inicie a reprodução.
+Generators let you experiment without relying on music. Connect their line outputs to suitable equipment, keep the level low, and start playback.
 
-- **Senoide:** concentra o teste em uma frequência. Altere a frequência para explorar a resposta da cadeia.
-- **Varredura:** percorre uma faixa de frequências ao longo do tempo. É útil para observar mudanças nos medidores e no espectro.
-- **Ruído rosa:** distribui energia de uma forma útil para observar o equilíbrio em diferentes regiões.
+- **Sine:** focuses the test on one frequency. Change frequency to explore the response of the signal chain.
+- **Sweep:** moves through a frequency range over time. Use it to observe changes in meters and spectrum.
+- **Pink noise:** distributes energy in a useful way for checking balance across frequency regions.
 
-Selecione o canal L, R ou ambos para conferir o caminho estéreo. Ajuste o nível no gerador e o volume na etapa de escuta; um sinal de teste pode ser desconfortável em volume alto.
+Select channel L, R, or both to check stereo routing. Adjust the generator level and the listening-stage volume; a test signal can be uncomfortable at high levels.
 
-Sons muito graves ou agudos podem não ser percebidos. Isso depende da audição e dos equipamentos reais usados para ouvir o computador, além da simulação.
+Very low or high frequencies may not be audible. This depends on hearing and on the real equipment used to listen to the computer, as well as on the simulation.
 
-## Medidores de bancada e visores dos aparelhos
+## Bench meters and device displays
 
-Os medidores incorporados aos aparelhos ajudam a acompanhar nível, canais e espectro. Observe a mudança ao ajustar um equalizador ou trocar a fonte. Compare a mesma passagem musical ou o mesmo sinal de teste.
+Built-in meters help track level, channels, and spectrum. Observe how readings change when you adjust an equalizer or switch sources. Compare the same musical passage or test signal.
 
-**CLIP**, sobrecarga ou nível elevado indicam que vale reduzir o sinal da etapa anterior. A posição de um ponteiro e o brilho de um visor não devem ser tratados como volume acústico real.
+**CLIP**, overload, or high-level warnings indicate that you may need to reduce the signal at the previous stage. A meter needle or a bright display is not a measure of acoustic loudness.
 
-Os ponteiros têm inércia: sobem suavemente com o sinal e retornam mais devagar quando o nível cai. Por isso, uma agulha pode levar um breve intervalo para repousar após pausar a fonte. Com movimento reduzido ativado no sistema ou navegador, a indicação acompanha o nível sem essa transição visual.
+Needles have inertia: they rise smoothly with the signal and return more slowly as the level falls. A needle may take a moment to settle after playback stops. With system or browser reduced motion enabled, the reading follows the level without that visual transition.
 
-## Espectro e correlação
+## Spectrum and correlation
 
-O espectro mostra a distribuição do conteúdo por frequência. Uma região com pouca energia pode estar ausente na fonte; não significa necessariamente falha na caixa.
+The spectrum shows the frequency distribution of the signal at the point being measured. A region with little energy may be absent from the source; it does not necessarily indicate a speaker fault.
 
-A correlação ajuda a observar a relação entre L e R. Valores próximos de +1 indicam sinais mais semelhantes; valores negativos podem indicar oposição entre canais. Ela não substitui uma avaliação completa da montagem e da escuta.
+Correlation helps show the relationship between L and R. Values near +1 mean the channels are more alike; negative values can indicate opposing signals. This does not replace checking the full assembly and listening path.
 
-Os medidores de linha observam o sinal nesse ponto. O visor de potência observa a etapa amplificada correspondente. Leituras em pontos diferentes não são diretamente equivalentes.
+Line meters observe the signal at their location. A power amplifier display observes its corresponding amplified stage. Readings from different points are not directly equivalent.
 
-## Um teste que pode ser repetido
-
-![Diagrama de Geradores e medidores](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/geradores-e-medidores-01.png)
+## A repeatable test
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the signal-path diagram</summary>
 
 ```mermaid
 flowchart LR
-    G["Gerador: senoide ou varredura"] -->|"Linha L/R"| EQ["EQ ou processamento em teste"]
-    EQ -->|"Linha L/R"| M["Medidor de bancada"]
-    M -->|"Linha L/R"| A["Amplificação e escuta"]
+    G["Generator: sine or sweep"] -->|"Line L/R"| EQ["EQ or processing under test"]
+    EQ -->|"Line L/R"| M["Bench meter"]
+    M -->|"Line L/R"| A["Amplification and listening"]
 ```
 
 </details>
 
-1. Comece com nível baixo; a configuração inicial do gerador é **2/10**.
-2. Em **Senoide**, selecione uma frequência e teste **Somente L**, depois **Somente R**.
-3. Em **Varredura**, escolha 10, 20, 30 ou 60 segundos: o percurso é logarítmico de 20 Hz a 20 kHz e se repete.
-4. Observe os níveis antes e depois do processamento, mantendo os ajustes de escuta iguais.
+1. Start with a low level; the generator's initial setting is **2/10**.
+2. In **Sine**, choose a frequency and test **Left only**, then **Right only**.
+3. In **Sweep**, choose 10, 20, 30, or 60 seconds. The logarithmic sweep from 20 Hz to 20 kHz repeats.
+4. Observe levels before and after processing while keeping listening settings unchanged.
 
-O medidor de bancada oferece passagem de linha para continuar a cadeia; confira IN/OUT L/R. A prévia de onda do gerador é ilustrativa. O espectro do medidor observa o sinal; a [Assinatura sonora](Assinatura-sonora) observa o perfil tonal do modelo, mesmo sem música.
+The bench meter provides line-through connections for the rest of the chain; check IN/OUT L/R. The generator's waveform preview is illustrative. The meter spectrum observes the signal; [Sound signature](Assinatura-sonora) describes a model's tonal profile, even when no music is playing.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

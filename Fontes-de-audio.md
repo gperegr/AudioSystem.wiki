@@ -1,96 +1,94 @@
-# Fontes de áudio
+# Audio sources
 
-Uma fonte origina o som. Ela precisa de um caminho adequado até uma caixa ativa, amplificador ou sistema de fones.
+A source creates or supplies audio. It needs a suitable path to an active speaker, amplifier, or headphone system.
 
-![CD Player do simulador, com saídas de áudio](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/cd-player.png)
+![CD player in Audio Lab, showing its audio outputs](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/cd-player.png)
 
-## Escolha a fonte
+## Choose a source
 
-| Equipamento | Uso e cuidados |
+| Equipment | Use and notes |
 | --- | --- |
-| CD Player | Fonte de linha estéreo para ligar a LINE de um integrado, receiver, pré ou processador. |
-| Streamer | Fonte digital com saídas de linha. As opções RCA e AUX mantêm funções de conexão indicadas no aparelho. |
-| Toca-discos | Permite comparar LINE com PHONO. A escolha muda a entrada de destino adequada. |
-| Tape Deck | Oferece reprodução e ajustes característicos do modelo, como nível e efeitos de fita. |
-| Receiver com FM | Selecione FM e ajuste a sintonia. Selecionar uma entrada de linha muda a origem ouvida. |
-| Receptor Bluetooth | Recebe o pareamento virtual compatível e encaminha sinal de linha. |
+| CD Player | Stereo line source for an integrated amp, receiver, preamp, or processor LINE input. |
+| Streamer | Digital source with line outputs. RCA and AUX choices retain the connection roles printed on the device. |
+| Turntable | Lets you compare LINE and PHONO output modes; each requires the appropriate destination. |
+| Tape deck | Provides playback and model-specific controls such as output level and tape effects. |
+| FM receiver | Select FM and tune a station. Selecting a line input changes the source being heard. |
+| Bluetooth receiver | Receives compatible virtual pairing and sends a line-level signal. |
 
-## Música própria
+## Your own music
 
-Selecione uma fonte musical e abra **Música própria → CARREGAR ÁUDIO**. Escolha um arquivo do seu dispositivo e inicie a reprodução. Formatos como MP3 e WAV são boas opções; a compatibilidade depende do navegador.
+Select a music source and open **My music → LOAD AUDIO**. Choose a file on your device and start playback. MP3 and WAV are common options; compatibility depends on the browser.
 
-Se houver um arquivo carregado, o painel mostra seu nome. Use **REMOVER ARQUIVO** para retirá-lo. O arquivo precisa estar disponível para ser incluído na exportação do projeto.
+When a file is loaded, its name appears in the panel. Choose **REMOVE FILE** to unload it. The file must still be available to be included when you export the project.
 
-## Toca-discos: LINE ou PHONO?
+## Turntable output: LINE or PHONO?
 
-- **LINE:** use uma entrada de linha. O pré de phono interno já prepara o sinal.
-- **PHONO:** use uma entrada Phono ou um conversor **PHONO → LINHA** antes de chegar a LINE.
+- **LINE:** connect to a line input. The turntable's built-in phono preamp has already prepared the signal.
+- **PHONO:** connect to a phono input or place a **PHONO → LINE** converter before a line input.
 
-PHONO em LINE tende a produzir áudio fraco e tonalidade inadequada. LINE em PHONO pode sobrecarregar a entrada. Um adaptador de plugue não corrige essa diferença.
+PHONO into LINE is typically quiet and tonally incorrect. LINE into PHONO can overload the input. A plug adapter does not resolve this difference.
 
-## Vista e tampa dos toca-discos
+## Turntable view and dust cover
 
-Os modelos de braço articulado são vistos totalmente de frente: o prato e o disco aparecem em perfil, com o braço visível acima deles. O slider **PITCH** fica no painel frontal, junto aos botões; as saídas RCA também ficam na frente.
+The pivot-arm models are shown from the front: platter and record appear in profile, with the tonearm visible above them. The **PITCH** slider and buttons are on the front panel; RCA outputs are also on the front.
 
-O **PITCH** ajusta a velocidade de reprodução entre −8% e +8%. Arraste o cursor ou use as setas do teclado com o controle em foco. Um duplo clique retorna a 0%.
+**PITCH** changes playback speed from −8% to +8%. Drag the slider or use the keyboard arrows while it is focused. Double-click it to return to 0%.
 
-Use o botão **Abrir tampa**, no canto superior direito do aparelho, para levantar a tampa de acrílico para trás, a partir das dobradiças na borda traseira. O mesmo botão passa a indicar **Fechar tampa**. A posição da tampa acompanha o projeto salvo.
+Use **Open cover** in the device's upper-right corner to raise the acrylic cover backward from the rear hinges. The same button then reads **Close cover**. The cover position is saved with the project.
 
-## Toca-discos Tangencial
+## Linear tracking turntable
 
-![Toca-discos Tangencial em vista totalmente frontal](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/toca-discos-tangencial-frontal.png)
+![Linear tracking turntable shown from the front](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/toca-discos-tangencial-frontal.png)
 
-A vista totalmente frontal mostra o prato e o disco em perfil, o carro sobre a guia horizontal e as extremidades dos dois braços paralelos: leitura e detecção. Os comandos e os ajustes finos ficam na face vertical de alumínio escovado, com moldura de madeira. O aro do prato indica a rotação discretamente, sem girar o perfil do disco. Escolha **30 cm · LP**, **17 cm · Single** ou **Sem disco** no painel lateral. INICIAR detecta o diâmetro simulado, escolhe 33⅓ ou 45 rpm e baixa a agulha antes de liberar áudio. Sem disco, o braço retorna sem tocar.
+The frontal view shows the platter and record in profile, the carriage on its horizontal guide, and the ends of two parallel arms for playback and sensing. Controls and fine adjustments are on the vertical brushed-aluminum face with a wood frame. The platter rim subtly indicates rotation without spinning the record's profile. Choose **30 cm · LP**, **17 cm · Single**, or **No record** in the side panel. **START** detects the simulated record size, chooses 33⅓ or 45 rpm, and lowers the stylus before enabling audio. With no record, the arm returns without touching the platter.
 
-As teclas de velocidade alteram a rotação; os ajustes finos frontais guardam correções independentes de até ±3%. Elevar a agulha pausa a leitura, mantendo o prato girando. Segure as setas para mover o carro; Shift acelera. Baixar retoma a escuta. PARAR ou o fim da faixa eleva e retorna o braço e para o motor. A tampa abre para trás. Disco, velocidade, ajustes e tampa são salvos; a restauração mantém o aparelho em repouso.
+Speed keys change platter speed; the front fine adjustments keep independent corrections up to ±3%. Raising the stylus pauses playback while the platter keeps spinning. Hold the arrows to move the carriage; Shift moves it faster. Lowering the stylus resumes playback. **STOP** or the end of a track raises and returns the arm, then stops the motor. The cover opens backward. Record, speed, fine adjustments, and cover position are saved; a restored device remains idle.
 
-## Streamer com amplificação
+## Streamer with built-in amplification
 
-O **Streamer Integrado** fica em **Amplificadores integrados**. Usa demonstração ou arquivo próprio e pode alimentar caixas passivas diretamente. A tela exibe metadados e capa de MP3/FLAC quando presentes, progresso, tempo e volume. Consulte [Amplificação](Amplificacao) para entradas, saídas e operação.
+The **Integrated Streamer** is in **Integrated Amplifiers**. It plays a demo or a personal file and can drive passive speakers directly. Its display shows available MP3/FLAC metadata and cover art, progress, time, and volume. See [Amplification](Amplificacao) for inputs, outputs, and operation.
 
-## Movimento do prato e dos rolos
+## Platter and tape-reel motion
 
-O prato do toca-discos acelera ao iniciar e desacelera gradualmente ao parar. Esse breve movimento após a parada é visual; não significa que a fonte continua reproduzindo áudio.
+The turntable platter accelerates at playback start and slows gradually at stop. Its brief motion after stopping is visual; the source is no longer playing audio.
 
-No tape deck, os rolos giram durante a reprodução e acompanham o avanço da fita. A preferência de movimento reduzido do sistema ou navegador suspende a rotação decorativa.
+Tape reels turn during playback and follow tape transport. The system or browser's reduced-motion preference suspends decorative rotation.
 
-## Bluetooth e rádio
+## Bluetooth and radio
 
-O pareamento Bluetooth ocorre entre os equipamentos virtuais compatíveis. Não é o pareamento do computador com um dispositivo físico. A sintonia FM faz parte da experiência simulada; não pressupõe a recepção de emissoras reais pelo computador.
+Bluetooth pairing works only between compatible virtual devices. It does not pair the computer with physical equipment. FM tuning is part of the simulation and does not receive real broadcasts through the computer.
 
-Para sons de teste, consulte [Geradores e medidores](Geradores-e-medidores).
+For test sounds, see [Generators and meters](Geradores-e-medidores).
 
-## Ícones de ruído e oscilação
+## Noise and wow icons
 
-Nos três toca-discos, **Ruído do vinil** oferece quatro botões: sem ruído, baixo, médio e alto. A densidade do desenho aumenta com o nível. O padrão é médio; ele controla a textura de ruído da reprodução.
+On all three turntables, **Vinyl noise** offers four buttons: none, low, medium, and high. The illustration becomes denser at higher levels. Medium is the default and controls playback noise texture.
 
-![Quatro ícones de ruído do vinil com o nível médio selecionado](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/vinil-ruido.png)
+![Four vinyl-noise icons with the medium level selected](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/vinil-ruido.png)
 
-No tape deck, **Ruído de fita** usa quatro ícones equivalentes. **Oscilação da fita** oferece três ondas de amplitude crescente: baixa, média e alta. Oscilação altera a estabilidade da reprodução e não é o mesmo controle que o ruído. Os níveis iniciais de ambos são médios. O nível de saída tem ajuste próprio e começa em 80%.
+The tape deck's **Tape noise** uses four equivalent icons. **Tape wow** offers three waves of increasing amplitude: low, medium, and high. Wow affects playback stability and is separate from noise. Both default to medium. Output level has its own control and starts at 80%.
 
-![Tape deck: nível de saída e grupos de ícones de ruído e oscilação](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/tape-controles.png)
+![Tape deck controls for output level, tape noise, and wow](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/tape-controles.png)
 
-O botão ativo fica iluminado. Passe o mouse ou navegue pelo teclado para identificar o nome de cada nível. Os ajustes acompanham o projeto e podem ser restaurados pelo painel.
+The active button is highlighted. Hover or use the keyboard to identify each level. Settings are saved with the project and can be restored from the panel.
 
-## Dois caminhos corretos para vinil
-
-![Diagrama de Fontes de audio](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/fontes-de-audio-01.png)
+## Two correct vinyl signal paths
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the signal-path diagram</summary>
 
 ```mermaid
 flowchart LR
-    L["Toca-discos em LINE"] -->|"Linha"| IL["Entrada LINE"]
-    P["Toca-discos em PHONO"] -->|"Phono"| IP["Entrada PHONO com RIAA"]
-    P -->|"Phono"| C["Conversor PHONO → LINHA"]
-    C -->|"Linha"| IL
+    L["Turntable set to LINE"] -->|"Line level"| IL["LINE input"]
+    P["Turntable set to PHONO"] -->|"Phono level"| IP["PHONO input with RIAA"]
+    P -->|"Phono level"| C["PHONO-to-LINE converter"]
+    C -->|"Line level"| IL
 ```
 
 </details>
 
-Ao abrir um projeto, a reprodução volta pausada. No tangencial, disco, tampa e ajustes são preservados, mas o transporte é restaurado em repouso.
+Playback is paused when a project is opened. On the linear tracking model, the record, cover, and adjustments are saved, but transport is restored idle.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

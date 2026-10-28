@@ -1,65 +1,63 @@
-# Glossário
+# Glossary
 
-| Termo | Significado para usar o simulador |
+| Term | Meaning in Audio Lab |
 | --- | --- |
-| Assinatura sonora | Perfil tonal do modelo; curva e indicadores por faixa compartilham a referência de 0 dB. |
-| Comportamento sonoro | Resumo relativo de graves, agudos, saturação e harmônicos do modelo de amplificação. |
-| dBFS | Nível digital relativo à escala completa; não é uma leitura de pressão sonora da sala. |
-| Espectro | Distribuição por frequência do sinal observado em um ponto da cadeia. |
-| Mute | Silencia a escuta de uma saída sem desconectar sua carga elétrica. |
-| Neutro | Referência de 0 dB; nos indicadores de assinatura, média entre −1 e +1 dB. |
-| Oscilação da fita | Variação simulada da estabilidade temporal da reprodução; diferente do ruído de fita. |
-| Solo | Restringe a escuta às saídas marcadas, respeitando os demais controles. |
-| A/B | Identificação de caminhos ou saídas alternativas em seletores. |
-| Ativa | Caixa com amplificação própria; recebe o sinal apropriado à sua entrada de linha. |
-| Balanço | Ajuste da relação entre os canais esquerdo e direito. |
-| Clipping | Distorção associada ao limite de uma etapa. |
-| Coaxial | Arranjo em que transdutores compartilham um eixo; não descreve um tipo de entrada elétrica da caixa. |
-| Crossover | Divide o sinal em faixas de frequência. |
-| dB | Unidade de relação de nível. Um aumento em dB não é uma quantidade fixa de watts. |
-| EQ | Equalizador; ajusta regiões de frequência. |
-| Estéreo | Dois canais, L e R, que podem carregar informações diferentes. |
-| Ganho | Relação de nível entre entrada e saída de uma etapa. |
-| Headroom | Margem disponível antes de uma etapa atingir seu limite. |
-| Hz / kHz | Frequência: ciclos por segundo; 1 kHz corresponde a 1.000 Hz. |
-| Impedância | Carga elétrica apresentada à saída, indicada em ohms. |
-| Integrado | Aparelho que combina controle e amplificação para caixas. |
-| L / R | Left e Right: canais esquerdo e direito. |
-| LFE / SUB | Identificação de função de graves; confira o nível e a entrada de destino. |
-| Linha / LINE | Nível usado entre fontes, prés, processadores e entradas de caixas ativas. |
-| Mono | Um canal de áudio. |
-| Passiva | Caixa que precisa receber sinal amplificado. |
-| PHONES | Saída destinada a fones. |
-| Phono | Sinal de toca-discos que exige ganho e preparação tonal adequados antes da linha. |
-| Potência | Etapa que entrega energia a caixas passivas; também é a grandeza indicada em W. |
-| Pré-amplificador | Controla ou prepara o sinal antes da etapa seguinte. |
-| RCA, P2 e P10 | Formatos de conectores; não definem sozinhos o tipo de sinal. |
-| Receiver | Amplificação e seleção de fontes com recursos de rádio. |
-| RIAA | Preparação tonal associada à reprodução de discos de vinil. |
-| RMS | Forma de expressar um valor eficaz de um sinal variável, útil em leituras de tensão e potência. |
-| Saturação | Região em que uma etapa já não reproduz aumentos de nível de forma proporcional. |
-| Tweeter | Transdutor destinado principalmente às frequências altas. |
-| Varredura | Sinal cuja frequência percorre uma faixa ao longo do tempo. |
-| Woofer | Transdutor destinado principalmente às frequências baixas. |
+| Sound signature | A model's tonal profile; its curve and band indicators share a 0 dB reference. |
+| Sonic behavior | Relative summary of bass, treble, saturation, and harmonics in an amplifier model. |
+| dBFS | Digital level relative to full scale; it is not a room sound-pressure reading. |
+| Spectrum | Frequency distribution of the signal at a point in the chain. |
+| Mute | Silences an output without disconnecting its electrical load. |
+| Neutral | The 0 dB reference; sound-signature indicators use a band average from −1 to +1 dB. |
+| Tape wow | Simulated variation in playback timing stability; separate from tape noise. |
+| Solo | Restricts listening to marked outputs while respecting other controls. |
+| A/B | Labels for alternate paths or outputs on selectors. |
+| Active speaker | A speaker with its own amplification; it receives the signal supported by its line input. |
+| Balance | Control for the relative level of left and right channels. |
+| Clipping | Distortion associated with a stage reaching its limit. |
+| Coaxial | Driver arrangement with transducers sharing an axis; it does not describe an electrical speaker input. |
+| Crossover | Divides a signal into frequency bands. |
+| dB | A unit for level ratio. A change in dB is not a fixed amount of watts. |
+| EQ | Equalizer; adjusts frequency regions. |
+| Stereo | Two channels, L and R, which can carry different information. |
+| Gain | Level ratio between the input and output of a stage. |
+| Headroom | Margin available before a stage reaches its limit. |
+| Hz / kHz | Frequency in cycles per second; 1 kHz is 1,000 Hz. |
+| Impedance | Electrical load presented to an output, measured in ohms. |
+| Integrated amplifier | Device combining control functions and amplification for speakers. |
+| L / R | Left and right audio channels. |
+| LFE / SUB | Bass-function label; check the signal level and destination input. |
+| Line / LINE | Level used between sources, preamps, processors, and active-speaker inputs. |
+| Mono | One audio channel. |
+| Passive speaker | Speaker that needs an amplified input. |
+| PHONES | Output intended for headphones. |
+| Phono | Turntable signal that needs appropriate gain and tonal preparation before line level. |
+| Power amplifier | Stage that supplies energy to passive speakers; power is also expressed in watts. |
+| Preamplifier | Controls or prepares a signal before the next stage. |
+| RCA, P2, and P10 | Connector formats; they do not determine signal type by themselves. |
+| Receiver | Amplification and source selection with radio features. |
+| RIAA | Tonal preparation associated with vinyl record playback. |
+| RMS | A way to express an effective value of a varying signal, useful for voltage and power readings. |
+| Saturation | A region where a stage no longer reproduces increases in level proportionally. |
+| Tweeter | Driver mainly intended for high frequencies. |
+| Sweep | Signal whose frequency traverses a range over time. |
+| Woofer | Driver mainly intended for low frequencies. |
 
-## Da fonte à escuta
-
-![Diagrama de Glossario](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/glossario-01.png)
+## From source to listening
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the signal-path diagram</summary>
 
 ```mermaid
 flowchart LR
-    F["Fonte: origina o sinal"] --> P["Pré ou processamento: controla linha"]
-    P --> A["Amplificação: atende a carga"]
-    A --> E["Escuta: caixas ou fones"]
+    F["Source: provides the signal"] --> P["Preamp or processing: controls line level"]
+    P --> A["Amplification: drives the load"]
+    A --> E["Listening: speakers or headphones"]
 ```
 
 </details>
 
-Um integrado reúne etapas; caixas ativas já têm amplificação própria. Para escolher portas e sinais, veja [Sinais e conexões](Sinais-e-conexoes).
+An integrated amplifier combines stages; active speakers already contain amplification. For signal types and ports, see [Signals and connections](Sinais-e-conexoes).
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

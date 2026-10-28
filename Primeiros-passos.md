@@ -1,56 +1,56 @@
-# Primeiros passos
+# Getting started
 
-## Abrir o simulador
+## Open the app
 
-Se você recebeu um endereço da aplicação, abra-o em um navegador atualizado. Para usar a cópia do GitHub, escolha **Code → Download ZIP**, extraia todo o conteúdo e abra **index.html**, mantendo as pastas juntas. Chrome ou Edge atualizados são boas opções. Mantenha internet disponível para os estilos e as fontes externas da interface.
+If you have the app URL, open it in an up-to-date browser. To use the GitHub copy, choose **Code → Download ZIP**, extract the entire archive, and open **index.html**, keeping its folders together. Current Chrome or Edge are good options. Keep an internet connection available for interface styles and externally hosted interface fonts.
 
-Uma tela ampla facilita montar sistemas maiores. O catálogo permanece visível; selecione um equipamento para consultar suas propriedades.
+A wide screen makes larger assemblies easier. The catalog stays visible; select a device to inspect its properties.
 
-## Celular e tablet
+## Phones and tablets
 
-No celular, o catálogo fica visível à esquerda em uma coluna. Toque no nome para adicionar o aparelho ou arraste pelo ícone para escolher a posição. O botão de **Propriedades** abre os ajustes do equipamento selecionado. O painel ocupa apenas o espaço do canvas, preservando as barras superior e esquerda. A busca também aceita função, conector e tipo de sinal.
+On a phone, the catalog stays visible on the left in a single column. Tap an item name to add it or drag its icon to choose a position. The **Properties** button opens settings for the selected device. The panel is confined to the canvas, leaving the top and left bars clear. Search also matches function, connector, and signal type.
 
-Use dois dedos para mover e dar zoom. Para mover um equipamento no toque, pressione-o por um instante e só então arraste; um movimento iniciado antes desse tempo fica disponível para passar fios sem pegar o aparelho. **Modo Touch** ativa o arraste imediato e também aparece em computadores com tela sensível ao toque. Seu ícone fica aceso quando ativo e apagado quando desligado. A barra de ferramentas, as configurações e os painéis se adaptam a retrato, paisagem e à altura disponível quando o teclado abre. Os campos de busca e ajustes têm tamanho adequado ao toque. Tablets com tela de toque também usam esses painéis em paisagem. No desktop, o catálogo é permanente e as propriedades aparecem em um painel flutuante dentro do canvas, sem cobrir as barras superior e esquerda.
+Use two fingers to pan and zoom. To move a device with touch, press and hold it briefly before dragging. A gesture started before that delay remains available for drawing cables without picking up the device. **Touch Mode** enables immediate dragging and is also available on computers with touch screens. Its icon is lit when enabled. The toolbar, settings, and panels adapt to portrait, landscape, and the available height when the keyboard is open. Search and adjustment fields are sized for touch. Touch-screen tablets use the same panels in landscape. On desktop, the catalog stays visible and properties appear in a floating panel inside the canvas without covering the top or left bars.
 
-## Conheça a tela
+## The workspace
 
-| Área | Como usar |
+| Area | How to use it |
 | --- | --- |
-| Catálogo | Busque por nome, função, conector ou sinal e arraste aparelhos para a montagem. No toque, toque no nome para adicionar. |
-| Área de montagem | Organize os aparelhos e arraste entre conectores para criar cabos. |
-| Propriedades | Selecione um único aparelho: o título mostra seu nome, e os ajustes aparecem em um painel flutuante. |
-| Configurações | Escolha fundo, cenário, hora do dia, grade, sons de interação e ajuda de conexões; acesse os recursos de projeto. |
+| Catalog | Search by name, function, connector, or signal, then drag devices into the assembly. On touch screens, tap a name to add it. |
+| Assembly | Arrange devices and drag between ports to create cables. |
+| Properties | Select one device. Its name appears in the panel header, with its controls below. |
+| Settings | Choose the background, scene, time of day, grid, interaction sounds, and connection guidance; access project tools. |
 
-Knobs e faders podem ser arrastados. Os controles compatíveis aceitam teclado quando estão em foco. Comece com ajustes baixos e altere um parâmetro de cada vez.
+Knobs and faders can be dragged. Supported controls also work with the keyboard while focused. Start with low levels and change one parameter at a time.
 
-## Faça o primeiro som
+## Make your first sound
 
-1. Adicione um CD Player, um **Integrado · Visores Azuis** e duas Caixas Passivas Vintage.
-2. Conecte **RCA OUT L/R** do CD à entrada **LINE 1 L/R** do integrado.
-3. Conecte **SPEAKERS L** e **SPEAKERS R** a uma caixa cada.
-4. Ligue os aparelhos, selecione **LINE 1** e inicie a reprodução no CD.
-5. Aumente gradualmente o volume do integrado.
+1. Add a CD Player, an **Integrated · Blue Meters**, and two Vintage Passive Speakers.
+2. Connect the CD player's **RCA OUT L/R** to the integrated amp's **LINE 1 L/R** input.
+3. Connect **SPEAKERS L** and **SPEAKERS R** to one speaker each.
+4. Turn on the devices, select **LINE 1**, and start playback on the CD player.
+5. Raise the integrated amp's volume gradually.
 
-![Amplificador integrado com entradas de linha e saídas para caixas](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/integrado.png)
+![Integrated amplifier with line inputs and speaker outputs](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/integrado.png)
 
-As fontes musicais usam um som de demonstração quando não há arquivo próprio. Para ouvir sua música, selecione a fonte e use **Música própria → CARREGAR ÁUDIO**.
+Music sources use a demo when no personal file is loaded. To play your own music, select a source and choose **My music → LOAD AUDIO**.
 
-## Organize e navegue
+## Arrange and navigate
 
-Use zoom e **Ajustar seleção** (**C**) para enquadrar os selecionados ou, sem seleção, todos os aparelhos. **Shift + clique/arraste** permite selecionar vários; o painel de propriedades fica fechado durante a seleção múltipla. Móveis e racks ajudam a organizar a apresentação; eles não substituem as conexões de áudio.
+Use zoom and **Fit selection** (**C**) to frame selected devices, or all devices when nothing is selected. **Shift + click/drag** selects multiple devices; the properties panel stays closed during multi-selection. Furniture and racks help organize the presentation but do not replace audio connections.
 
-Para explorar outras cadeias de áudio, veja os [exemplos de montagem](Exemplos-de-montagem).
+Explore other signal chains in [Setup examples](Exemplos-de-montagem).
 
-## A tela atual
+## Current interface
 
-![Audio Lab com catálogo permanente e montagem estéreo conectada](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
+![Audio Lab with its permanent catalog and a connected stereo assembly](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
 
-O estado ligado/desligado aparece no botão do aparelho. O painel não repete um cartão de equipamento: seu nome já está no topo. Na barra superior ficam a marca Audio Lab, Configurações e as ferramentas da montagem.
+The device's own button indicates its power state. The properties panel does not repeat an equipment card: the device name is already at the top. The Audio Lab brand, Settings, and assembly tools are on the top bar.
 
-<img src="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/painel-mobile.png" alt="Painel direito aberto no celular" width="320">
+<img src="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/painel-mobile.png" alt="Audio Lab properties panel open on a phone" width="320">
 
-O painel fecha ao deselecionar o equipamento. [Configurações e projetos](Configuracoes-e-projetos) detalha cabos, atalhos e salvamento.
+Deselect a device to close its panel. [Settings and projects](Configuracoes-e-projetos) covers cables, shortcuts, and saving.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

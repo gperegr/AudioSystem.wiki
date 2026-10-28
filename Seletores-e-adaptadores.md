@@ -1,55 +1,53 @@
-# Seletores e adaptadores
+# Selectors and adapters
 
-## Seletores RCA e de caixas
+## RCA and speaker selectors
 
-Um seletor muda o caminho do áudio. O **seletor RCA** trabalha com os sinais recebidos em suas conexões de interligação. O **seletor de caixas** encaminha uma saída amplificada para o par A ou B de caixas.
+A selector changes the audio path. The **RCA selector** routes signals at its interconnects. The **speaker selector** routes an amplified output to speaker pair A or B.
 
-Os botões iluminados indicam a seleção: verde nos modelos modernos e âmbar nos vintage. Escolher outra saída muda o caminho; o seletor não cria potência nem corrige um nível inadequado.
+Illuminated buttons indicate the selection: green on modern models and amber on vintage models. Choosing another output changes the path; a selector does not create power or correct an unsuitable level.
 
-## Matrizes RCA
+## RCA matrices
 
-![Matriz RCA com seleção de entradas e saídas](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/seletor-rca.png)
+![RCA matrix with input and output selection](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/seletor-rca.png)
 
-A matriz permite escolher uma das três entradas e ativar as saídas desejadas entre quatro destinos. Há seleção de entrada e habilitação de saídas: acompanhe as luzes de ambos os grupos.
+The matrix selects one of three inputs and enables the desired outputs among four destinations. It has separate input selection and output enable controls; watch the indicators for both groups.
 
-Uma aplicação é comparar a mesma fonte em diferentes cadeias. Se várias escutas estiverem ativas, o resultado ouvido pode incluir mais de um destino. Isole a cadeia que deseja avaliar.
+One use is comparing the same source across different chains. If multiple listening outputs are active, you may hear more than one destination. Isolate the path you want to evaluate.
 
-## Adaptar plugues não é converter níveis
+## Adapting plugs does not convert levels
 
-| Recurso | O que faz | O que não faz |
+| Feature | What it does | What it does not do |
 | --- | --- | --- |
-| RCA ↔ P2 ou P10 estéreo | Adapta a apresentação dos canais L/R. | Não acrescenta amplificação nem correção Phono. |
-| P2 ↔ P10 | Adapta o formato do conector. | Não aumenta a capacidade da saída para alimentar fones. |
-| PHONO → LINHA | Aplica preparação de phono e entrega linha. | Não serve como amplificador de caixas. |
-| AMPLIFICADO → LINHA | Atenua potência para um sinal de linha adequado à simulação. | Não é um adaptador direto para fones. |
+| RCA ↔ stereo P2 or P10 | Adapts connector presentation for L/R channels. | Does not add amplification or phono correction. |
+| P2 ↔ P10 | Adapts connector format. | Does not increase the output's ability to drive headphones. |
+| PHONO → LINE | Applies phono preparation and produces line level. | Does not amplify passive speakers. |
+| AMPLIFIED → LINE | Attenuates power signal to a line level suitable for the simulation. | Is not a direct headphone adapter. |
 
-Um cabo que encaixa pode transportar o sinal errado para a entrada. Confira a origem antes e depois dos adaptadores; eles não escondem o risco de uma ligação incompatível.
+A plug can fit while carrying the wrong signal for an input. Check the source before and after adapters; they do not hide the risk of an incompatible connection.
 
-Leia também [Sinais e conexões](Sinais-e-conexoes).
+See also [Signals and connections](Sinais-e-conexoes).
 
-## Escolher a peça pelo trecho da cadeia
-
-![Diagrama de Seletores e adaptadores](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/seletores-e-adaptadores-01.png)
+## Choose a device for the signal path
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the routing diagram</summary>
 
 ```mermaid
 flowchart LR
-    F["Fonte de linha"] --> S["Seletor RCA A/B"]
-    S -->|"A · linha"| A["Cadeia de amplificação A"]
-    S -->|"B · linha"| B["Cadeia de amplificação B"]
-    P["Saída SPEAKERS"] --> SC["Seletor de caixas"]
-    SC -->|"A · amplificado"| CA["Par de caixas A"]
-    SC -->|"B · amplificado"| CB["Par de caixas B"]
+    F["Line source"] --> S["RCA A/B selector"]
+    S -->|"A · line"| A["Amplification chain A"]
+    S -->|"B · line"| B["Amplification chain B"]
+    P["SPEAKERS output"] --> SC["Speaker selector"]
+    SC -->|"A · amplified"| CA["Speaker pair A"]
+    SC -->|"B · amplified"| CB["Speaker pair B"]
 ```
 
 </details>
 
-O seletor não converte o nível recebido: use o RCA no trecho de interligação e o seletor de caixas no trecho amplificado. Na matriz, habilitar várias saídas pode tornar várias escutas audíveis; use SOLO/MUTE para isolar a comparação.
+The selector does not convert the received level: use the RCA selector for line interconnects and the speaker selector on an amplified path. Enabling several matrix outputs may make several listening paths audible; use SOLO/MUTE to isolate a comparison.
 
-Para organizar uma cadeia maior, nomeie e colore os cabos em [Configurações e projetos](Configuracoes-e-projetos). Ocultar um cabo não desliga a ligação.
+To organize a larger chain, label and color cables in [Settings and projects](Configuracoes-e-projetos). Hiding a cable does not disconnect it.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

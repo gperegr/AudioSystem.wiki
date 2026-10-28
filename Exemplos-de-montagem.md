@@ -1,149 +1,106 @@
-# Exemplos de montagem
+# Setup examples
 
-Os diagramas identificam o sinal em cada trecho. Um bloco com L/R representa o par de canais; conecte as portas correspondentes separadamente quando forem RCA. Comece com todos os níveis baixos. Em cada montagem, preserve L/R, selecione a entrada correspondente e ligue os aparelhos antes de iniciar a reprodução.
+The diagrams identify the signal on each segment. A block marked L/R represents both channels; when using RCA, connect each corresponding port separately. Begin with low levels. Keep L/R aligned, select the matching input, and power on the equipment before starting playback.
 
-## 1. Sistema estéreo com integrado
+## 1. Stereo system with an integrated amplifier
 
-![Diagrama de Exemplos de montagem](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/exemplos-de-montagem-01.png)
-
-<details>
-<summary>Ver o código Mermaid do diagrama</summary>
+![Connected Audio Lab stereo assembly: CD player, integrated amplifier, and two passive speakers](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
 
 ```mermaid
 flowchart LR
-    F["CD Player ou Streamer"] -->|"RCA L/R · linha"| I["Integrado · LINE"]
-    I -->|"SPEAKERS L"| L["Caixa passiva L"]
-    I -->|"SPEAKERS R"| R["Caixa passiva R"]
+    F["CD player or streamer"] -->|"RCA L/R · line"| I["Integrated amp · LINE"]
+    I -->|"SPEAKERS L"| L["Left passive speaker"]
+    I -->|"SPEAKERS R"| R["Right passive speaker"]
 ```
 
-</details>
+This is a good first setup. The integrated amplifier combines source selection and volume. Each speaker receives one amplified channel; do not connect a passive speaker directly to the CD player.
 
-![Montagem real: CD Player, integrado e duas caixas passivas](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
-
-
-É a melhor primeira montagem. O integrado reúne seleção e volume. Cada caixa recebe um canal amplificado; ela não deve ser conectada diretamente ao CD.
-
-## 2. Sistema com caixas ativas
-
-![Diagrama de Exemplos de montagem](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/exemplos-de-montagem-02.png)
-
-<details>
-<summary>Ver o código Mermaid do diagrama</summary>
+## 2. System with active speakers
 
 ```mermaid
 flowchart LR
-    F["Fonte de linha"] --> PRE["Pré-amplificador"]
-    PRE -->|"LINE OUT L"| L["Caixa ativa · canal L"]
-    PRE -->|"LINE OUT R"| R["Caixa ativa · canal R"]
+    F["Line source"] --> PRE["Preamplifier"]
+    PRE -->|"LINE OUT L"| L["Active speaker · channel L"]
+    PRE -->|"LINE OUT R"| R["Active speaker · channel R"]
 ```
 
-</details>
+The preamp provides centralized control. Active speakers contain their own amplification and must be powered. If a speaker input is mono, route one channel to each unit.
 
-O pré permite controle centralizado. As caixas têm amplificação própria e precisam estar ligadas. Quando a entrada da caixa é mono, encaminhe um canal para cada unidade.
+## 3. Turntable and phono
 
-## 3. Toca-discos e Phono
+Choose one of these signal paths:
 
-Escolha um dos caminhos:
+- **Turntable set to LINE → integrated amp LINE input.**
+- **Turntable set to PHONO → integrated amp PHONO input.**
+- **Turntable set to PHONO → PHONO-to-LINE converter → LINE input.**
 
-- **Toca-discos em LINE → entrada LINE do integrado.**
-- **Toca-discos em PHONO → entrada PHONO do integrado.**
-- **Toca-discos em PHONO → conversor PHONO → LINHA → entrada LINE.**
+Do not apply phono preparation a second time to a signal already at LINE. Keep the destination input correct when comparing these paths.
 
-Não aplique novamente a preparação Phono a um sinal que já está em LINE. Compare os caminhos mantendo a entrada correta em cada caso.
-
-## 4. Equalização antes da amplificação
-
-![Diagrama de Exemplos de montagem](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/exemplos-de-montagem-03.png)
-
-<details>
-<summary>Ver o código Mermaid do diagrama</summary>
+## 4. Equalization before amplification
 
 ```mermaid
 flowchart LR
-    F["Fonte"] -->|"Linha"| EQ["Equalizador"]
-    EQ -->|"Linha L/R"| I["Integrado"]
-    I -->|"Amplificado L/R"| C["Caixas passivas"]
+    F["Source"] -->|"Line"| EQ["Equalizer"]
+    EQ -->|"Line L/R"| I["Integrated amplifier"]
+    I -->|"Amplified L/R"| C["Passive speakers"]
 ```
 
-</details>
+Start with faders centered. Play familiar music and change one band at a time. Adjust LEVEL if boosts make the signal excessive.
 
-Coloque os faders inicialmente no centro. Reproduza uma música conhecida e altere uma banda por vez. Ajuste LEVEL se os reforços deixarem o sinal excessivo.
-
-## 5. Mixagem de duas fontes
-
-![Diagrama de Exemplos de montagem](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/exemplos-de-montagem-04.png)
-
-<details>
-<summary>Ver o código Mermaid do diagrama</summary>
+## 5. Mixing two sources
 
 ```mermaid
 flowchart LR
-    F1["Fonte 1"] -->|"Linha · canal 1"| M["Mixer"]
-    F2["Fonte 2"] -->|"Linha · canal 2"| M
-    M -->|"LINE OUT L/R"| I["Integrado"]
-    I -->|"Amplificado"| C["Caixas"]
+    F1["Source 1"] -->|"Line · channel 1"| M["Mixer"]
+    F2["Source 2"] -->|"Line · channel 2"| M
+    M -->|"LINE OUT L/R"| I["Integrated amplifier"]
+    I -->|"Amplified"| C["Speakers"]
 ```
 
-</details>
+Begin with low faders and raise each channel gradually. Their sum can overload the next stage even if each source is clean on its own.
 
-Comece com os faders baixos e aumente cada canal aos poucos. A soma pode saturar a próxima etapa mesmo sem problemas quando cada fonte é ouvida isoladamente.
-
-## 6. Fones com amplificação própria
-
-![Diagrama de Exemplos de montagem](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/exemplos-de-montagem-05.png)
-
-<details>
-<summary>Ver o código Mermaid do diagrama</summary>
+## 6. Headphones with a dedicated amplifier
 
 ```mermaid
 flowchart LR
-    F["Fonte de linha"] --> A["Amplificador de fones"]
-    A -->|"PHONES · estéreo"| H["Fones com entrada compatível"]
+    F["Line source"] --> A["Headphone amplifier"]
+    A -->|"PHONES · stereo"| H["Headphones with compatible input"]
 ```
 
-</details>
+Set volume before listening. Use a suitable adapter if the plug format differs; it does not replace a headphone amplifier.
 
-Ajuste o volume antes de ouvir. Use o adaptador adequado caso o formato do plugue seja diferente; ele não substitui o amplificador de fones.
-
-## 7. Adicionar subwoofer ativo
-
-![Diagrama de Exemplos de montagem](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/exemplos-de-montagem-06.png)
-
-<details>
-<summary>Ver o código Mermaid do diagrama</summary>
+## 7. Add an active subwoofer
 
 ```mermaid
 flowchart LR
-    F["Fonte de linha"] --> I["Integrado com SUB OUT"]
-    I -->|"SPEAKERS L/R"| C["Caixas passivas principais"]
-    I -->|"SUB OUT · linha mono"| S["Subwoofer ativo"]
+    F["Line source"] --> I["Integrated amplifier with SUB OUT"]
+    I -->|"SPEAKERS L/R"| C["Main passive speakers"]
+    I -->|"SUB OUT · mono line"| S["Active subwoofer"]
 ```
 
-</details>
+Keep the main-speaker chain and add the subwoofer. Adjust its volume and crossover gradually. Without a suitable SUB output, review the selected preamp or crossover; do not treat SPEAKERS as a line output.
 
-Mantenha a cadeia das caixas principais e acrescente o sub. Ajuste volume e corte gradualmente. Sem saída SUB apropriada, reveja os recursos do pré ou crossover escolhido; não use SPEAKERS como se fosse LINE.
+## 8. Compare signal paths with a selector
 
-## 8. Comparar caminhos com um seletor
+Route a source to an RCA selector and connect its outputs to two line-level chains. Switch between A/B and keep levels similar so the comparison is not dominated by volume difference.
 
-Encaminhe uma fonte para um seletor RCA e conecte as saídas a duas cadeias de linha. Alterne A/B e mantenha níveis semelhantes para que a comparação não seja dominada pela diferença de volume.
+To compare passive speakers, use a speaker selector on the amplified segment. Watch the amplifier's load and warnings.
 
-Para comparar caixas passivas, use o seletor de caixas no trecho amplificado. Observe a carga e os avisos do amplificador.
+## Investigate a setup
 
-## Como investigar uma montagem
+1. Confirm sound through the simplest chain.
+2. Add one device at a time.
+3. Check both ends of each cable and the selected input.
+4. Observe meters before raising volume.
+5. Export a copy when you find a setup you want to keep.
 
-1. Confirme o som na cadeia mais simples.
-2. Adicione apenas um equipamento.
-3. Confira as duas pontas de cada cabo e a entrada selecionada.
-4. Observe os indicadores antes de aumentar o volume.
-5. Exporte uma cópia quando encontrar uma configuração que queira preservar.
+## Before comparing
 
-## Conferência antes de comparar
-
-- Ganho inicial das potências: **5/10**, sem equivalência direta com watts.
-- Compare a mesma passagem e mantenha volumes próximos.
-- Use SOLO/MUTE para ouvir uma saída de cada vez; eles não removem a carga do amplificador.
-- Consulte [Assinatura sonora](Assinatura-sonora) para interpretar curvas e indicadores sem confundi-los com o espectro da música.
+- Power amplifiers start at **5/10 gain**, which is not directly equivalent to watts.
+- Compare the same passage at similar levels.
+- Use SOLO/MUTE to listen to one output at a time; they do not remove the amplifier load.
+- See [Sound signature](Assinatura-sonora) to interpret curves and indicators without confusing them with the music spectrum.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

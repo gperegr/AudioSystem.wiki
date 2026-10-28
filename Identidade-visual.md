@@ -1,22 +1,22 @@
-# Identidade visual Audio Lab
+# Audio Lab brand identity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/audio-lab-logo-inverse.svg">
-  <img src="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/audio-lab-logo.svg" alt="Audio Lab — um A integrado a uma onda sonora" width="400">
+  <img src="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/audio-lab-logo.svg" alt="Audio Lab — an A integrated with a sound wave" width="400">
 </picture>
 
-**Audio Lab** é o nome do programa. O símbolo combina a letra A com uma onda sonora e acompanha o nome em Inter Bold.
+**Audio Lab** is the application's name. Its symbol combines the letter A with a sound wave, alongside an Inter Bold wordmark.
 
-## Arquivos da marca
+## Brand files
 
-| Arquivo | Uso |
+| File | Use |
 | --- | --- |
-| [Logo principal](https://github.com/gperegr/AudioSystem/blob/main/assets/brand/audio-lab-logo.svg) | Assinatura horizontal sobre fundos claros |
-| [Logo para fundos escuros](https://github.com/gperegr/AudioSystem/blob/main/assets/brand/audio-lab-logo-inverse.svg) | Assinatura horizontal com nome claro |
-| [Símbolo](https://github.com/gperegr/AudioSystem/blob/main/assets/brand/audio-lab-mark.svg) | Favicon e espaços pequenos |
+| [Primary logo](https://github.com/gperegr/AudioSystem/blob/main/assets/brand/audio-lab-logo.svg) | Horizontal wordmark on light backgrounds |
+| [Logo for dark backgrounds](https://github.com/gperegr/AudioSystem/blob/main/assets/brand/audio-lab-logo-inverse.svg) | Horizontal wordmark with a light name |
+| [Symbol](https://github.com/gperegr/AudioSystem/blob/main/assets/brand/audio-lab-mark.svg) | Favicon and compact spaces |
 
-Os SVGs são vetores editáveis e podem ser importados no Figma. O nome foi convertido em curvas para preservar a tipografia.
+The SVGs are editable vectors and can be imported into Figma. The wordmark is converted to outlines to preserve its typography.
 
-Na aplicação, as cores do símbolo e do nome acompanham a paleta da interface. No celular, o cabeçalho mostra apenas o símbolo e preserva o nome acessível. A marca também aparece no título da aba, nos diálogos, no player Spotify e no nome dos novos arquivos exportados.
+In the application, the symbol and name follow the current interface palette. On phones, the header shows only the symbol while keeping the accessible name. The identity also appears in the browser tab, dialogs, Spotify player, and filenames for newly exported projects.
 
-[Início da Wiki](Home) · [README do projeto](https://github.com/gperegr/AudioSystem#readme)
+[Wiki home](Home) · [Project README](https://github.com/gperegr/AudioSystem#readme)

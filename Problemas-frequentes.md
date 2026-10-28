@@ -1,90 +1,88 @@
-# Problemas frequentes
+# Troubleshooting
 
-## Não há som
+## There is no sound
 
-1. Clique ou toque na aplicação e inicie a reprodução. O navegador pode bloquear áudio até a primeira interação.
-2. Confira a saída de áudio e o volume de mídia do dispositivo, além de verificar se a aba está silenciada.
-3. Veja se fonte, amplificador e caixas ativas estão ligados.
-4. Confira volume, ganho, mute e entrada selecionada.
-5. Siga o percurso da fonte à escuta. Procure conexões ausentes, sinais inadequados e avisos de proteção.
+1. Click or tap the app and start playback. The browser may block audio until the first interaction.
+2. Check the device's audio output and media volume, and make sure the browser tab is not muted.
+3. Check that the source, amplifier, and active speakers are powered on.
+4. Check volume, gain, mute, and selected input.
+5. Follow the signal path from source to listening output. Look for missing connections, incompatible signals, and protection warnings.
 
-## Safari no iPhone ou iPad
+## Safari on iPhone or iPad
 
-Toque em **Reproduzir** na fonte para ativar o áudio. O desbloqueio responde ao fim do toque, clique e teclado e funciona mesmo com os sons de interação desligados. A aplicação solicita uma sessão de reprodução de mídia no Safari compatível; versões antigas usam um áudio silencioso local para selecionar a mesma rota de mídia, sem alterar o circuito de som da montagem.
+Tap **Play** on a source to enable audio. Audio activation responds to the end of touch, click, and keyboard interactions, and works with interaction sounds muted. Compatible Safari versions request a media playback session; older versions use a local silent audio element to select the same media route without changing the assembly's audio circuit.
 
-Ao voltar de outra aba ou desbloquear a tela, a aplicação tenta retomar a sessão se ela já tinha sido ativada. Se o sistema mantiver o áudio bloqueado, toque novamente em Reproduzir. Confira o volume de mídia e se a saída selecionada está nos alto-falantes, fones ou em outro dispositivo Bluetooth/AirPlay. As fontes de um projeto restaurado começam pausadas.
+When you return from another tab or unlock the screen, the app attempts to resume if the session was already activated. If the system still blocks audio, tap **Play** again. Check media volume and whether output is routed to the device speakers, headphones, or another Bluetooth/AirPlay device. Sources in restored projects start paused.
 
-## Só um lado toca
+## Only one side plays
 
-Confira os cabos L e R, o balanço e os ganhos por canal. Uma caixa com entrada mono deve receber o canal destinado a ela. Use um sinal de teste em L e depois R para investigar separadamente.
+Check L/R cables, balance, and per-channel gain. A speaker with a mono input must receive its intended channel. Use a test signal on L and then R to isolate the issue.
 
-## O toca-discos está muito baixo ou com som estranho
+## The turntable is too quiet or sounds wrong
 
-Confira se a saída está em LINE ou PHONO e se o destino corresponde. PHONO exige a preparação adequada; LINE não deve passar novamente por uma entrada Phono.
+Check whether its output is set to LINE or PHONO, and whether the destination matches. PHONO needs appropriate preparation; LINE should not pass through another phono input.
 
-## O som distorce ou fica carregado
+## The sound distorts or feels overloaded
 
-Reduza o nível na fonte ou etapa anterior. Confira ganho, volume, reforços do EQ e soma dos canais do mixer. Verifique alertas de carga e distorção antes de compensar aumentando outro controle.
+Lower the source or previous stage. Check gain, volume, EQ boosts, and mixer channel summing. Review load and distortion warnings before trying to compensate with another control.
 
-## Há um cabo compatível com o plugue, mas a ligação é recusada
+## The plug fits but the connection is rejected
 
-O formato do conector não define o nível do sinal. Verifique o sentido de entrada/saída e se o destino aceita linha, phono, fones ou sinal amplificado. Adaptadores passivos não convertem esses níveis.
+Connector format does not define signal level. Check input/output direction and whether the destination accepts line, phono, headphone, or amplified signal. Passive adapters do not convert these levels.
 
-## Um aparelho aparece danificado
+## A device appears damaged
 
-O dano simulado pode ocorrer após confirmar uma ligação incompatível no aviso. Substitua o equipamento pelo catálogo e refaça o caminho correto. Abrir e fechar o projeto não elimina esse estado.
+Simulated damage may occur after confirming an incompatible-connection warning. Replace the device from the catalog and build a compatible path. Opening and closing a project does not clear this state.
 
-## A música própria não abre
+## Personal music will not load
 
-Tente outro formato aceito pelo navegador, como MP3 ou WAV. Confira se o arquivo está íntegro e observe a mensagem no painel da fonte.
+Try a different format supported by your browser, such as MP3 or WAV. Check that the file is intact and read the source panel's message.
 
-## Minha montagem desapareceu
+## My assembly disappeared
 
-O armazenamento é local e depende do navegador e endereço usados. Confira se abriu a aplicação no mesmo lugar. Para preservar e transferir montagens, use Exportar projeto e guarde o arquivo baixado.
+Storage is local and tied to the browser and address used. Reopen the app from the same location. To preserve or transfer assemblies, export a project and keep the downloaded file.
 
-## A tela está sem formatação
+## The interface has no styling
 
-Verifique o acesso à internet e se as pastas da aplicação foram mantidas juntas ao extrair o ZIP. A interface usa recursos externos de estilo, enquanto as fontes dos equipamentos e as texturas também dependem dos arquivos que acompanham o programa.
+Check internet access and make sure the app folders stayed together after extracting the ZIP. The interface uses external styling resources; device fonts and textures also rely on files included with the app.
 
-## Posso usar os números como medição de um aparelho real?
+## Can I use these values as measurements of real equipment?
 
-Não. As leituras pertencem ao simulador. Elas ajudam a entender relações e comportamentos; não substituem medições, especificações do fabricante ou projeto de instalação.
+No. Readings belong to the simulator. They illustrate relationships and behavior; they do not replace measurements, manufacturer specifications, or installation design.
 
-## Diagnóstico visual de falta de som
-
-![Diagrama de Problemas frequentes](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/problemas-frequentes-01.png)
+## Visual checks for a silent system
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the troubleshooting diagram</summary>
 
 ```mermaid
 flowchart TD
-    A{"Fonte em reprodução?"} -->|"Não"| B["Clique/toque e inicie a fonte"]
-    A -->|"Sim"| C{"Medidores mostram sinal?"}
-    C -->|"Não"| D["Confira entrada, energia, cabos e arquivo"]
-    C -->|"Sim"| E{"Escuta sem mute e sem proteção?"}
-    E -->|"Não"| F["Revise SOLO/MUTE, carga e avisos"]
-    E -->|"Sim"| G["Confira volume, saída do dispositivo e aba"]
+    A{"Is the source playing?"} -->|"No"| B["Click/tap and start the source"]
+    A -->|"Yes"| C{"Do meters show a signal?"}
+    C -->|"No"| D["Check input, power, cables, and file"]
+    C -->|"Yes"| E{"Is listening enabled without mute or protection?"}
+    E -->|"No"| F["Review SOLO/MUTE, load, and warnings"]
+    E -->|"Yes"| G["Check volume, device output, and browser tab"]
 ```
 
 </details>
 
-## O menu direito sumiu ou mudou de título
+## A panel is missing or its title changed
 
-A seta ao lado de **Configurações** recolhe/reabre o painel no desktop. O topo usa o nome do aparelho selecionado; não procure um cartão separado chamado Equipamento. No celular, use o ícone de Propriedades. O painel usa espaçamento compacto fixo.
+The floating properties panel opens when one device is selected and closes when it is deselected. It stays within the canvas and leaves the top and left bars unobstructed. Multi-selection keeps it closed. The selected device name appears in the panel header; on phones, use the Properties icon.
 
-## As bolinhas parecem diferentes de um pico do gráfico
+## Sound-signature markers differ from a graph peak
 
-Em **Assinatura sonora**, cada bolinha representa a média de uma faixa, não seu pico. Graves usam 60–200 Hz, médios 300–2.500 Hz e agudos 5.000–12.000 Hz. A linha e as bolinhas compartilham a referência de 0 dB, sem compensação global de volume. Consulte os [exemplos visuais](Assinatura-sonora).
+Each **Sound signature** marker represents the average across a frequency band, not its highest peak. Bass uses 60–200 Hz, midrange 300–2,500 Hz, and treble 5,000–12,000 Hz. Curve and markers share the 0 dB reference and do not include global volume compensation. See the [visual examples](Assinatura-sonora).
 
-## Os botões de ruído não têm texto
+## Noise controls have no text
 
-Os desenhos escolhem o nível: quatro ícones de ruído, do silencioso ao alto, e três ondas de oscilação, da baixa à alta. Passe o mouse ou navegue pelo teclado para identificar cada botão; o ativo fica iluminado.
+The icons represent levels: four noise buttons, from none to high, and three wow waves, from low to high. Hover or navigate by keyboard to identify each button. The active choice is highlighted.
 
-## Desfazer não restaura um ajuste de áudio
+## Undo does not restore an audio setting
 
-O histórico da barra é **Desfazer/Refazer movimento**. Ele restaura posições, incluindo grupos apoiados em móveis. Para voltar ajustes de um aparelho ao padrão, use **Restaurar Configurações**; para preservar a montagem inteira, exporte uma cópia.
+The toolbar history is **Undo/Redo movement**. It restores positions, including groups carried by furniture. Use **Restore Settings** to reset a device's supported adjustments; export a project to preserve an entire assembly.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

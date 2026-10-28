@@ -1,61 +1,54 @@
-# Wiki do Audio Lab
+# Audio Lab
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/audio-lab-logo-inverse.svg">
-  <img src="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/audio-lab-logo.svg" alt="Audio Lab" width="360">
+  <img src="https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/audio-lab-logo.svg" alt="Audio Lab — an A integrated with a sound wave" width="360">
 </picture>
 
-Monte sistemas virtuais, compare equipamentos e acompanhe o caminho do áudio da fonte até caixas ou fones. Os guias abaixo usam a interface atual e capturas do próprio programa.
+Build virtual systems, compare equipment, and follow audio from a source to speakers or headphones. These guides describe the current interface and use captures from the app.
 
-![Audio Lab com catálogo permanente e montagem estéreo conectada](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
+![Audio Lab with its permanent catalog and a connected stereo assembly](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/visao-geral.png)
 
-## Comece por aqui
+## Start here
 
-1. [Primeiros passos](Primeiros-passos): abrir, navegar e ouvir sua primeira montagem.
-2. [Sinais e conexões](Sinais-e-conexoes): identificar níveis, canais e conectores.
-3. [Exemplos de montagem](Exemplos-de-montagem): percursos completos com diagramas.
-
-![Diagrama de Home](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/home-01.png)
-
-<details>
-<summary>Ver o código Mermaid do diagrama</summary>
+1. [Getting started](Primeiros-passos): open the app, navigate, and hear your first setup.
+2. [Signals and connections](Sinais-e-conexoes): identify levels, channels, and connectors.
+3. [Setup examples](Exemplos-de-montagem): follow complete signal paths in diagrams.
 
 ```mermaid
 flowchart LR
-    F["Fonte"] -->|"Linha"| I["Integrado ou receiver"]
-    I -->|"Amplificado L/R"| C["Caixas passivas"]
-    F -->|"Linha"| H["Amplificador de fones"]
-    H -->|"PHONES"| O["Fones"]
+    F["Source"] -->|"Line"| I["Integrated amplifier or receiver"]
+    I -->|"Amplified L/R"| C["Passive speakers"]
+    F -->|"Line"| H["Headphone amplifier"]
+    H -->|"PHONES"| O["Headphones"]
 ```
 
-</details>
+## Equipment
 
-## Equipamentos
-
-| Guia | Conteúdo |
+| Guide | Topics |
 | --- | --- |
-| [Fontes de áudio](Fontes-de-audio) | Toca-discos, CD, streamer, tape, FM e Bluetooth virtual |
-| [Amplificação](Amplificacao) | Prés, integrados, receivers, potências e amplificadores de fones |
-| [Caixas, subwoofers e fones](Caixas-subwoofers-e-fones) | Ativos/passivos, conexões, grades e modelos de fones |
-| [Processadores de áudio](Processadores-de-audio) | Equalizadores de sete bandas, mixers e crossovers |
-| [Seletores e adaptadores](Seletores-e-adaptadores) | A/B, matriz RCA, adaptação de plugues e conversão de níveis |
-| [Geradores e medidores](Geradores-e-medidores) | Sinais de teste, espectro, níveis e canais |
+| [Audio sources](Fontes-de-audio) | Turntables, CD, streamers, tape, FM, and virtual Bluetooth |
+| [Amplification](Amplificacao) | Preamps, integrated amps, receivers, power amps, and headphone amplifiers |
+| [Speakers, subwoofers, and headphones](Caixas-subwoofers-e-fones) | Active/passive connections, grilles, headphone models, and impedance |
+| [Audio processors](Processadores-de-audio) | Seven-band equalizers, mixers, and crossovers |
+| [Selectors and adapters](Seletores-e-adaptadores) | A/B paths, RCA matrices, plug adapters, and level conversion |
+| [Generators and meters](Geradores-e-medidores) | Test signals, spectrum, levels, and channels |
 
-## Interface e conceitos
+## Interface and concepts
 
-- [Assinatura sonora: indicadores e gráficos](Assinatura-sonora)
-- [Potência, impedância e limites](Potencia-e-impedancia)
-- [Configurações, móveis e projetos](Configuracoes-e-projetos)
-- [Problemas frequentes](Problemas-frequentes)
-- [Glossário](Glossario)
-- [Identidade visual e arquivos do logo](Identidade-visual)
+- [Sound signature: indicators and graphs](Assinatura-sonora)
+- [Power, impedance, and limits](Potencia-e-impedancia)
+- [Settings, furniture, and projects](Configuracoes-e-projetos)
+- [Troubleshooting](Problemas-frequentes)
+- [Glossary](Glossario)
+- [Brand identity and logo files](Identidade-visual)
 
-O catálogo à esquerda fica sempre visível. Selecionar um único aparelho abre suas propriedades em um painel flutuante dentro do canvas; deselecionar ou selecionar vários aparelhos fecha esse painel. **Ajustar seleção** (**C**) enquadra os equipamentos selecionados ou, sem seleção, todos os equipamentos.
+The left catalog stays visible. Selecting one device opens its properties in a floating panel inside the canvas. Deselecting it or selecting multiple devices closes the panel. **Fit selection** (**C**) frames selected devices, or all devices when nothing is selected.
 
-O fundo **Cenário** oferece três salas em imagens ilustradas: Estúdio, Sala de audição e Loft industrial. Cada sala inclui seu piso e iluminação para Nascer do dia, Fim de tarde e Noite. Equipamentos e móveis conservam a vista frontal, com profundidade nos controles e sombras. O cenário responde ao deslocamento e ao zoom do canvas com paralaxe. Consulte [Configurações e projetos](Configuracoes-e-projetos).
+The **Room** background offers three illustrated rooms: Studio, Listening Room, and Industrial Loft. Each room has its own floor and lighting for Dawn, Late afternoon, and Night. Equipment and furniture retain the frontal view, with dimensional controls and shadows. The room responds to canvas movement and zoom with parallax. See [Settings and projects](Configuracoes-e-projetos).
 
-## Como interpretar a simulação
+## Understanding the simulation
 
-Os aparelhos têm comportamentos aproximados. Os números não medem equipamentos físicos nem preveem o volume acústico da sala. Comece com o volume do computador baixo e use as especificações dos fabricantes ao montar um sistema real.
+Equipment behavior is approximate. Values are not measurements of physical products and do not predict acoustic volume in a room. Start with your computer volume low, and consult manufacturer specifications when building a real system.
 
-As capturas de visão geral, configurações e celular foram atualizadas em **28 de outubro de 2026** com a marca Audio Lab. As demais capturas são de **22 de outubro de 2026** e podem mostrar a identidade anterior. Os diagramas representam caminhos de sinal, não instruções de fiação de equipamentos físicos. Para voltar ao projeto, abra o [README](https://github.com/gperegr/AudioSystem#readme).
+The overview, settings, and mobile captures were updated on October 28, 2026, with the Audio Lab identity and the English interface. Other equipment-only captures show the device artwork without app navigation. Diagrams show signal paths; they are not wiring instructions for physical equipment. Return to the project [README](https://github.com/gperegr/AudioSystem#readme).

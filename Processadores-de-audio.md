@@ -1,63 +1,61 @@
-# Equalizadores, mixers e crossovers
+# Equalizers, mixers, and crossovers
 
-Estes equipamentos modificam ou organizam o sinal entre a fonte e a escuta. As conexões de linha entram antes da amplificação de potência.
+These devices adjust or organize the signal between the source and listening output. Their line-level connections go before power amplification.
 
-## Equalizadores
+## Equalizers
 
-![Equalizador Vintage com sete faders e rótulos de frequência](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/equalizador-vintage.png)
+![Vintage equalizer with seven frequency faders](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/equalizador-vintage.png)
 
-Os dois equalizadores têm sete bandas: **63, 160 e 400 Hz; 1, 2,5, 6,3 e 16 kHz**. Cada fader reforça ou reduz a região indicada. No centro, o ajuste da banda é neutro; isso não garante neutralidade de toda a cadeia.
+Both equalizers have seven bands: **63, 160, and 400 Hz; 1, 2.5, 6.3, and 16 kHz**. Each fader boosts or cuts its labeled region. The center setting is neutral for that band; it does not guarantee that the whole chain is neutral.
 
-| Região | O que observar ao experimentar |
+| Band | What to listen for |
 | --- | --- |
-| 63 Hz | Peso dos graves, conforme a capacidade das caixas ou fones. |
-| 160 Hz | Corpo e calor; excesso pode deixar o som carregado. |
-| 400 Hz | Médios baixos e sensação de espessura. |
-| 1 kHz | Região central de vozes e instrumentos. |
-| 2,5 kHz | Presença e definição. |
-| 6,3 kHz | Brilho, ataque e possível aspereza. |
-| 16 kHz | Agudos mais altos; a percepção depende do conteúdo, escuta e reprodução. |
+| 63 Hz | Bass weight, within the ability of the speakers or headphones. |
+| 160 Hz | Body and warmth; too much can sound heavy. |
+| 400 Hz | Lower midrange and thickness. |
+| 1 kHz | Central range for voices and instruments. |
+| 2.5 kHz | Presence and definition. |
+| 6.3 kHz | Brightness, attack, and possible harshness. |
+| 16 kHz | Highest treble; perception depends on the source, listener, and playback gear. |
 
-Comece com todos os faders no centro e altere uma banda por vez. Reforçar várias bandas aumenta o nível e pode causar saturação; reduzir o controle **LEVEL** pode ajudar a preservar a margem.
+Start with all faders centered and change one band at a time. Boosting several bands raises level and can cause saturation; reducing **LEVEL** can help preserve headroom.
 
 ## Mixers
 
-![Mixer com três canais de entrada e saída estéreo](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/mixer.png)
+![Three-channel mixer with stereo output](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/mixer.png)
 
-Os mixers reúnem três entradas estéreo de linha. Conecte uma fonte por canal, ajuste cada fader e leve a saída LINE OUT à próxima etapa.
+Mixers combine three stereo line inputs. Connect one source per channel, set each fader, and connect LINE OUT to the next stage.
 
-A soma de fontes pode ultrapassar o nível confortável da etapa seguinte mesmo quando cada fonte isolada parece adequada. Comece com os canais baixos e acrescente-os gradualmente.
+Summed sources can exceed a comfortable level for the next stage even if each source sounds fine by itself. Begin with low channel levels and raise them gradually.
 
 ## Crossovers
 
-Um crossover divide o sinal em regiões de frequência. Cada saída deve seguir para a amplificação ou caixa ativa correspondente. Ele não substitui um amplificador para caixas passivas.
+A crossover divides the signal into frequency regions. Route each output to its matching amplifier or active speaker. It does not replace an amplifier for passive speakers.
 
-Confira os nomes das saídas e os ajustes no painel lateral. Frequência de corte é uma transição, não uma separação perfeitamente abrupta entre graves e agudos.
+Check the output names and settings in the side panel. A crossover frequency is a transition, not a perfectly abrupt split between bass and treble.
 
-Para um exemplo com equalizador, veja [Exemplos de montagem](Exemplos-de-montagem).
+For an equalizer example, see [Setup examples](Exemplos-de-montagem).
 
-## Onde inserir o processamento
-
-![Diagrama de Processadores de audio](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/processadores-de-audio-01.png)
+## Where processing belongs
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the signal-path diagram</summary>
 
 ```mermaid
 flowchart LR
-    A["Fonte 1"] -->|"Linha · canal 1"| M["Mixer"]
-    B["Fonte 2"] -->|"Linha · canal 2"| M
-    M -->|"Linha L/R"| EQ["Equalizador"]
-    EQ -->|"Linha L/R"| I["Integrado"]
-    I -->|"Amplificado"| C["Caixas passivas"]
+    A["Source 1"] -->|"Line · channel 1"| M["Mixer"]
+    B["Source 2"] -->|"Line · channel 2"| M
+    M -->|"Line L/R"| EQ["Equalizer"]
+    EQ -->|"Line L/R"| I["Integrated amplifier"]
+    I -->|"Amplified"| C["Passive speakers"]
 ```
 
 </details>
 
-Não coloque uma saída SPEAKERS na entrada do EQ ou mixer: esses equipamentos trabalham em linha. O ganho de um fader de EQ não é o ganho da potência. Ao somar fontes ou reforçar frequências, confira os níveis antes da etapa seguinte.
+Do not connect a SPEAKERS output to an EQ or mixer input; these devices work at line level. An EQ fader's gain is not the power amplifier's gain. Check levels after summing sources or boosting frequencies.
 
-Nos crossovers, as saídas **GRAVES**, **MÉDIOS** e **AGUDOS** são caminhos de linha separados. A divisão indicada no painel é abaixo de 250 Hz, entre 250 Hz e 2,5 kHz e acima de 2,5 kHz. Cada caminho exige amplificação ou caixa ativa compatível; as transições de filtro não são cortes abruptos. Não confunda esse processador com o crossover passivo interno de uma caixa de três vias.
+On the crossover, **BASS**, **MID**, and **TREBLE** are separate line-level paths: below 250 Hz, 250 Hz–2.5 kHz, and above 2.5 kHz. Each path requires compatible amplification or active speakers. Filter transitions are not abrupt cuts. This is different from the passive crossover inside a three-way speaker.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

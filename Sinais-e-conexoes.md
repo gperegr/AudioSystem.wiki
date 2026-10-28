@@ -1,63 +1,61 @@
-# Sinais e conexões
+# Signals and connections
 
-## A regra principal
+## The main rule
 
-**Identifique o tipo de sinal, depois escolha a entrada e o conector.** O encaixe físico do plugue não garante compatibilidade elétrica.
+**Identify the signal type, then choose the input and connector.** A plug fitting does not guarantee electrical compatibility.
 
-| Sinal | Origem típica | Destino apropriado |
+| Signal | Typical source | Suitable destination |
 | --- | --- | --- |
-| Linha | CD, streamer, pré, EQ ou saída LINE. | LINE, processadores e caixas ativas. |
-| Phono | Toca-discos em modo PHONO. | Entrada PHONO ou conversor PHONO → LINHA. |
-| Fones | Saída PHONES. | Fones compatíveis; outras ligações exigem atenção ao nível. |
-| Amplificado | Saída SPEAKERS de uma potência ou integrado. | Caixa passiva, sub passivo ou seletor de caixas apropriado. |
+| Line | CD player, streamer, preamp, EQ, or LINE output | LINE inputs, processors, and active speakers |
+| Phono | Turntable in PHONO mode | PHONO input or PHONO-to-LINE converter |
+| Headphone | PHONES output | Compatible headphones; other connections require careful level matching |
+| Amplified | SPEAKERS output from a power or integrated amplifier | Passive speaker, passive subwoofer, or suitable speaker selector |
 
-## Preserve L e R
+## Keep L and R matched
 
-RCA esquerdo e direito são conexões separadas. Leve L à entrada L e R à entrada R. Trocar esses canais muda a imagem estéreo.
+Left and right RCA are separate connections. Connect L to input L and R to input R. Swapping them changes the stereo image.
 
-Conectores P2/P10 estéreo podem reunir os dois canais. Existem entradas mono: a P10 da Caixa Ativa Precisão é um exemplo. Observe a identificação do equipamento, não apenas o formato.
+Stereo P2/P10 connectors may carry both channels. Some inputs are mono: the Precision Active Speaker's P10 is one example. Check the device label, not just the connector shape.
 
-## Fluxo de uma montagem
-
-![Diagrama de Sinais e conexoes](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/diagramas/sinais-e-conexoes-01.png)
+## Signal flow in a setup
 
 <details>
-<summary>Ver o código Mermaid do diagrama</summary>
+<summary>Show the signal-path diagram</summary>
 
 ```mermaid
 flowchart LR
-    F[Fonte de áudio] --> P[Controle ou processamento de linha]
-    P --> A[Amplificação]
-    A --> C[Caixas passivas]
-    P --> AT[Caixas ativas]
+    F["Audio source"] --> P["Line control or processing"]
+    P --> A["Amplification"]
+    A --> C["Passive speakers"]
+    P --> AT["Active speakers"]
 ```
 
 </details>
 
-A etapa de controle ou processamento pode estar reunida com a amplificação em um integrado ou receiver. Nem toda montagem precisa de aparelhos separados para cada bloco.
+Control or processing may be combined with amplification in an integrated amplifier or receiver. A setup does not need a separate device for every stage.
 
-## Ligações que merecem atenção
+## Connections that need care
 
-- **PHONO em LINE:** sinal fraco e resposta tonal incorreta sem a preparação adequada.
-- **LINE em PHONO:** risco de sobrecarga e distorção pela sensibilidade da entrada.
-- **LINE direto em fones:** pode faltar capacidade para a carga, mesmo com um adaptador.
-- **SPEAKERS em entrada sensível:** ligação incompatível, com risco simulado de dano.
-- **Saída em saída, entrada em entrada ou realimentação:** caminho incorreto; o programa bloqueia conexões incompatíveis.
+- **PHONO into LINE:** weak signal and incorrect tonal response without proper preparation.
+- **LINE into PHONO:** overload and distortion risk due to the input's sensitivity.
+- **LINE directly into headphones:** may not be able to drive the load, even with an adapter.
+- **SPEAKERS into a sensitive input:** incompatible signal, with simulated damage risk.
+- **Output into output, input into input, or feedback loop:** invalid path; the app blocks incompatible connections.
 
-Ao aparecer um aviso, leia a explicação antes de confirmar. A simulação explícita de dano pode inutilizar o equipamento virtual; para recuperá-lo, substitua-o por outro do catálogo.
+When a warning appears, read it before confirming. Explicit simulated damage can disable the virtual device; replace it from the catalog to recover.
 
-No mundo físico, faça as conexões conforme o manual dos aparelhos. Os avisos do simulador não substituem instruções de instalação.
+For physical equipment, follow its manufacturer's manual. Simulator warnings do not replace installation guidance.
 
-## Refazer e identificar cabos
+## Reconnect and label cables
 
-Arraste a partir de uma porta ocupada para refazer a ligação. Com a ajuda habilitada, os realces indicam portas livres e compatíveis. Selecionar um cabo abre seu painel de organização; o resumo informa o sinal transportado e o esperado no destino.
+Drag from an occupied port to reroute the connection. With guidance enabled, highlights show free compatible ports. Selecting a cable opens its organization panel; the summary identifies the carried signal and what the destination expects.
 
-![Painel Organizar cabo, incluindo o resumo de compatibilidade](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/organizar-cabo.png)
+![Cable organization panel with compatibility summary](https://raw.githubusercontent.com/wiki/gperegr/AudioSystem/imagens/organizar-cabo.png)
 
-A porta de entrada e a de saída já ocupadas não devem ser usadas como um distribuidor improvisado. Para encaminhar uma fonte a destinos alternativos, use os seletores ou matrizes apropriados.
+Do not use an occupied input and output as an improvised splitter. Use an appropriate selector or matrix to route a source to alternative destinations.
 
-Fones → LINE pode ser aceito com aviso e ajuste de volume. LINE → fones pode ter nível reduzido pela carga; adaptar o plugue não cria a capacidade de corrente de uma saída PHONES. [Potência e impedância](Potencia-e-impedancia) explica a interação com a carga.
+Headphone → LINE may be accepted with a warning and a level adjustment. LINE → headphones may be attenuated by the load; changing the plug does not provide the current capacity of a PHONES output. [Power and impedance](Potencia-e-impedancia) explains the load interaction.
 
 ---
 
-[Início da Wiki](Home) · [Exemplos de montagem](Exemplos-de-montagem) · [Problemas frequentes](Problemas-frequentes)
+[Wiki home](Home) · [Setup examples](Exemplos-de-montagem) · [Troubleshooting](Problemas-frequentes)

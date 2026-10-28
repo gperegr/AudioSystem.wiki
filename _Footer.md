@@ -1,1 +1,1 @@
-[Audio Lab](Home) · [Código e arquivos do programa](https://github.com/gperegr/AudioSystem) · [Logo e identidade visual](Identidade-visual)
+[Audio Lab](Home) · [Application source](https://github.com/gperegr/AudioSystem) · [Brand identity and logo](Identidade-visual)
